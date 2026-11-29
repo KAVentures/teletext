@@ -1,187 +1,119 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "editions": {
     "en": {
-      "updatedAt": "2026-11-28T09:06:59.585Z",
+      "updatedAt": "2026-11-29T07:57:31.145Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising concern",
-        "Talks stalled",
-        "Weather impact",
-        "Election watch",
-        "Rescue claims",
-        "Trade watch"
+        "Race reports",
+        "Fan engagement",
+        "Game promo",
+        "Event shares"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Conflict",
-          "headline": "Kyiv warns of new Russian strike wave",
+          "category": "Sports",
+          "headline": "Ombudsman claims Japan Cup",
           "paragraphs": [
-            "X posts say Zelenskyy warned that Russia is preparing a new mass strike on Ukraine. An analyst says Kyiv may face a hard stretch by mid-December.",
-            "These are claims on X, not proof. They have not been independently checked here."
+            "Netkeiba posts Ombudsman first in the Japan Cup.",
+            "It claims a 2400m first for Europe's top horse. Unverified beyond the post."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising concern",
+          "trend": "Race reports",
           "sources": [
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
+              "label": "netkeiba post",
+              "url": "https://x.com/netkeiba/status/2126940962282934564"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "id": "101-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
+              "text": "netkeiba post",
+              "url": "https://x.com/netkeiba/status/2126940962282934564"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europe",
-          "headline": "Posts say EU budget summit collapsed",
+          "category": "Music",
+          "headline": "TXT thanks fans on X",
           "paragraphs": [
-            "Accounts on X report that an EU budget summit collapsed and Ukraine aid was set aside. One post cites a large multi-year package.",
-            "Treat the sums and the collapse as unconfirmed social claims."
+            "TXT official account thanked MOA after Inkigayo.",
+            "Post tags Perfect Storm. Artist promo, not a news event."
           ],
-          "highlightParagraph": 0,
-          "trend": "Talks stalled",
+          "highlightParagraph": 1,
+          "trend": "Fan engagement",
           "sources": [
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "label": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2126446293585203601"
+              "label": "TXT official",
+              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "id": "102-1",
-              "text": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2126446293585203601"
+              "text": "TXT official",
+              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Americas",
-          "headline": "Storm disrupts US Thanksgiving travel",
+          "category": "Entertainment",
+          "headline": "Game teases new swordsmen",
           "paragraphs": [
-            "Posts on X, citing news outlets, say a severe East Coast storm cut power for many and snarled flights over Thanksgiving.",
-            "One account says the Macy's parade was postponed to Saturday. Confirm with official updates."
+            "Touken puzzle account showed two new silhouettes.",
+            "Actor Umetsu guessed possible names. Promo for Dec update."
           ],
           "highlightParagraph": 0,
-          "trend": "Weather impact",
+          "trend": "Game promo",
           "sources": [
             {
-              "label": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "label": "Umetsu comment",
+              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
             },
             {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "label": "Official teaser",
+              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "text": "Umetsu comment",
+              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
             },
             {
               "id": "103-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "text": "Official teaser",
+              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politics",
-          "headline": "NZ count leaves coalition short of majority",
+          "category": "Entertainment",
+          "headline": "Starlympics clips shared",
           "paragraphs": [
-            "A post on X says New Zealand's special votes left the National-ACT-NZ First coalition at 65 seats, one short of a majority.",
-            "The Opportunity Party is called a kingmaker. This is a circulating claim, not an official result here."
+            "Posts show GMMTV Starlympics 2026 moments.",
+            "Artists shared videos and photos. Event fandom content."
           ],
           "highlightParagraph": 0,
-          "trend": "Election watch",
+          "trend": "Event shares",
           "sources": [
             {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "label": "dunknatachai",
+              "url": "https://x.com/dunknatachai/status/2126944962281656458"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Asia",
-          "headline": "Indonesia mine flood: deaths claimed",
-          "paragraphs": [
-            "A world roundup on X says 13 miners were found dead in a flooded pit in West Java, with 13 still missing.",
-            "The toll is a social-media claim and is not verified in this bulletin."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Rescue claims",
-          "sources": [
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Trade",
-          "headline": "X posts claim new US tariffs",
-          "paragraphs": [
-            "An X account, citing BBC, says the US announced new tariffs on countries including China, the EU and India.",
-            "This bulletin has not checked the report. Treat it as a claim shared on X."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Trade watch",
-          "sources": [
-            {
-              "label": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "text": "dunknatachai",
+              "url": "https://x.com/dunknatachai/status/2126944962281656458"
             }
           ]
         }
@@ -189,186 +121,118 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-11-28T09:06:59.585Z",
+      "updatedAt": "2026-11-29T07:57:31.145Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising concern",
-        "Talks stalled",
-        "Weather impact",
-        "Election watch",
-        "Rescue claims",
-        "Trade watch"
+        "Race reports",
+        "Fan engagement",
+        "Game promo",
+        "Event shares"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Konflikt",
-          "headline": "Kyiv varnar för ny rysk attackvåg",
+          "category": "Sport",
+          "headline": "Ombudsman tar Japan Cup",
           "paragraphs": [
-            "Inlägg på X säger att Zelenskyj varnat för att Ryssland förbereder en ny massiv attack mot Ukraina. En analytiker säger att Kyiv kan få ett hårt läge i mitten av december.",
-            "Detta är påståenden på X, inte bevis. De har inte kontrollerats oberoende här."
+            "Netkeiba skriver att Ombudsman vann Japan Cup.",
+            "Kontot hävdar första 2400m för Europas topphäst. Ej verifierat utöver inlägget."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising concern",
+          "trend": "Race reports",
           "sources": [
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
+              "label": "netkeiba post",
+              "url": "https://x.com/netkeiba/status/2126940962282934564"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "id": "101-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
+              "text": "netkeiba post",
+              "url": "https://x.com/netkeiba/status/2126940962282934564"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europa",
-          "headline": "Inlägg: EU:s budgettoppmöte föll",
+          "category": "Musik",
+          "headline": "TXT tackar fans på X",
           "paragraphs": [
-            "Konton på X uppger att ett EU-budgettoppmöte kollapsade och att Ukrainastödet sköts åt sidan. Ett inlägg nämner ett stort flerårigt paket.",
-            "Summorna och kollapsen ska ses som obekräftade påståenden i sociala medier."
+            "TXT:s officiella konto tackade MOA efter Inkigayo.",
+            "Inlägget taggar Perfect Storm. Artistpromo, inte en nyhetshändelse."
           ],
-          "highlightParagraph": 0,
-          "trend": "Talks stalled",
+          "highlightParagraph": 1,
+          "trend": "Fan engagement",
           "sources": [
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "label": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2126446293585203601"
+              "label": "TXT official",
+              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "id": "102-1",
-              "text": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2126446293585203601"
+              "text": "TXT official",
+              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Amerika",
-          "headline": "Storm stör USA:s thanksgivingresor",
+          "category": "Underhållning",
+          "headline": "Spel visar nya silhuetter",
           "paragraphs": [
-            "Inlägg på X, som hänvisar till nyhetsmedier, säger att en svår storm på östkusten slog ut el och störde flyg under thanksgiving.",
-            "Ett konto säger att Macy's-paraden sköts upp till lördag. Bekräfta med officiella uppgifter."
+            "Touken-pusselkontot visade två nya silhuetter.",
+            "Skådespelaren Umetsu gissade namn. Promo för dec-uppdatering."
           ],
           "highlightParagraph": 0,
-          "trend": "Weather impact",
+          "trend": "Game promo",
           "sources": [
             {
-              "label": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "label": "Umetsu comment",
+              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
             },
             {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "label": "Official teaser",
+              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "text": "Umetsu comment",
+              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
             },
             {
               "id": "103-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "text": "Official teaser",
+              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politik",
-          "headline": "NZ-räkning: koalition utan majoritet",
+          "category": "Underhållning",
+          "headline": "Starlympics-klipp delas",
           "paragraphs": [
-            "Ett inlägg på X säger att Nya Zeelands slutröster lämnade koalitionen National-ACT-NZ First på 65 mandat, ett under majoritet.",
-            "Opportunity Party kallas vågmästare. Det är ett cirkulerande påstående, inte ett officiellt resultat här."
+            "Inlägg visar ögonblick från GMMTV Starlympics 2026.",
+            "Artister delade videor och foton. Event-fandominnehåll."
           ],
           "highlightParagraph": 0,
-          "trend": "Election watch",
+          "trend": "Event shares",
           "sources": [
             {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "label": "dunknatachai",
+              "url": "https://x.com/dunknatachai/status/2126944962281656458"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Asien",
-          "headline": "Gruvflod i Indonesien: dödsfall uppges",
-          "paragraphs": [
-            "En världssammanfattning på X säger att 13 gruvarbetare hittats döda i en översvämmad gruva i Västra Java och att 13 saknas.",
-            "Dödstalet är ett påstående i sociala medier och är inte verifierat i denna bulletin."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Rescue claims",
-          "sources": [
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Handel",
-          "headline": "Inlägg på X: nya USA-tullar uppges",
-          "paragraphs": [
-            "Ett konto på X, som hänvisar till BBC, säger att USA aviserat nya tullar mot länder som Kina, EU och Indien.",
-            "Denna bulletin har inte kontrollerat rapporten. Se det som ett påstående delat på X."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Trade watch",
-          "sources": [
-            {
-              "label": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "text": "dunknatachai",
+              "url": "https://x.com/dunknatachai/status/2126944962281656458"
             }
           ]
         }
@@ -376,186 +240,118 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-11-28T09:06:59.585Z",
+      "updatedAt": "2026-11-29T07:57:31.145Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising concern",
-        "Talks stalled",
-        "Weather impact",
-        "Election watch",
-        "Rescue claims",
-        "Trade watch"
+        "Race reports",
+        "Fan engagement",
+        "Game promo",
+        "Event shares"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Konflikt",
-          "headline": "Kyjiw warnt vor neuer Angriffswelle",
+          "category": "Sport",
+          "headline": "Ombudsman holt Japan Cup",
           "paragraphs": [
-            "Beiträge auf X sagen, Selenskyj habe vor einem neuen russischen Massenangriff auf die Ukraine gewarnt. Ein Analyst sieht für Kyjiw bis Mitte Dezember eine harte Lage.",
-            "Das sind Behauptungen auf X, kein Beweis. Hier nicht unabhängig geprüft."
+            "Netkeiba meldet Ombudsman als Sieger des Japan Cup.",
+            "Es behauptet ersten 2400m-Sieg für Europas Top-Pferd. Nicht über den Post hinaus geprüft."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising concern",
+          "trend": "Race reports",
           "sources": [
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
+              "label": "netkeiba post",
+              "url": "https://x.com/netkeiba/status/2126940962282934564"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "id": "101-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
+              "text": "netkeiba post",
+              "url": "https://x.com/netkeiba/status/2126940962282934564"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europa",
-          "headline": "Posts: EU-Haushaltsgipfel gescheitert",
+          "category": "Musik",
+          "headline": "TXT dankt Fans auf X",
           "paragraphs": [
-            "Konten auf X berichten, ein EU-Haushaltsgipfel sei gescheitert und Ukraine-Hilfe zurückgestellt worden. Ein Post nennt ein großes Mehrjahrespaket.",
-            "Summen und Scheitern gelten hier als unbestätigte Behauptungen in sozialen Medien."
+            "TXT-Offizialkonto dankte MOA nach Inkigayo.",
+            "Post taggt Perfect Storm. Künstlerpromo, kein Nachrichtenereignis."
           ],
-          "highlightParagraph": 0,
-          "trend": "Talks stalled",
+          "highlightParagraph": 1,
+          "trend": "Fan engagement",
           "sources": [
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "label": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2126446293585203601"
+              "label": "TXT official",
+              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "id": "102-1",
-              "text": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2126446293585203601"
+              "text": "TXT official",
+              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Amerika",
-          "headline": "Sturm stört US-Reisen zu Thanksgiving",
+          "category": "Unterhaltung",
+          "headline": "Spiel zeigt neue Silhouetten",
           "paragraphs": [
-            "Posts auf X, die Medien zitieren, sprechen von einem schweren Ostküstensturm mit Stromausfällen und Flugchaos an Thanksgiving.",
-            "Ein Konto sagt, die Macy's-Parade sei auf Samstag verschoben worden. Offizielle Meldungen prüfen."
+            "Touken-Puzzle-Konto zeigte zwei neue Silhouetten.",
+            "Schauspieler Umetsu riet Namen. Promo für Dez-Update."
           ],
           "highlightParagraph": 0,
-          "trend": "Weather impact",
+          "trend": "Game promo",
           "sources": [
             {
-              "label": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "label": "Umetsu comment",
+              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
             },
             {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "label": "Official teaser",
+              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "text": "Umetsu comment",
+              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
             },
             {
               "id": "103-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "text": "Official teaser",
+              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politik",
-          "headline": "NZ-Auszählung: Koalition ohne Mehrheit",
+          "category": "Unterhaltung",
+          "headline": "Starlympics-Clips geteilt",
           "paragraphs": [
-            "Ein Post auf X sagt, Neuseelands Sonderstimmen ließen die Koalition National-ACT-NZ First bei 65 Sitzen, einen unter der Mehrheit.",
-            "Die Opportunity Party gilt als Zünglein an der Waage. Umlaufende Behauptung, hier kein amtliches Ergebnis."
+            "Posts zeigen Momente der GMMTV Starlympics 2026.",
+            "Künstler teilten Videos und Fotos. Event-Fandom-Inhalt."
           ],
           "highlightParagraph": 0,
-          "trend": "Election watch",
+          "trend": "Event shares",
           "sources": [
             {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "label": "dunknatachai",
+              "url": "https://x.com/dunknatachai/status/2126944962281656458"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Asien",
-          "headline": "Grubenflut Indonesien: Tote gemeldet",
-          "paragraphs": [
-            "Eine Weltrundschau auf X sagt, 13 Bergleute seien in einer überfluteten Grube in Westjava tot gefunden worden, 13 würden noch vermisst.",
-            "Die Zahl ist eine Social-Media-Behauptung und hier nicht geprüft."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Rescue claims",
-          "sources": [
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Handel",
-          "headline": "Posts auf X: neue US-Zölle behauptet",
-          "paragraphs": [
-            "Ein X-Konto, das die BBC zitiert, sagt, die USA hätten neue Zölle gegen Länder wie China, die EU und Indien angekündigt.",
-            "Dieser Bericht wurde hier nicht geprüft. Als auf X geteilte Behauptung behandeln."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Trade watch",
-          "sources": [
-            {
-              "label": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "text": "dunknatachai",
+              "url": "https://x.com/dunknatachai/status/2126944962281656458"
             }
           ]
         }
@@ -563,186 +359,118 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-11-28T09:06:59.585Z",
+      "updatedAt": "2026-11-29T07:57:31.145Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising concern",
-        "Talks stalled",
-        "Weather impact",
-        "Election watch",
-        "Rescue claims",
-        "Trade watch"
+        "Race reports",
+        "Fan engagement",
+        "Game promo",
+        "Event shares"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Conflicto",
-          "headline": "Kiev alerta de nueva oleada rusa",
+          "category": "Deportes",
+          "headline": "Ombudsman gana la Japan Cup",
           "paragraphs": [
-            "Publicaciones en X dicen que Zelenski advirtió que Rusia prepara un nuevo ataque masivo contra Ucrania. Un analista sitúa a Kiev en una fase dura hacia mediados de diciembre.",
-            "Son afirmaciones en X, no pruebas. No se han verificado de forma independiente aquí."
+            "Netkeiba publica que Ombudsman ganó la Japan Cup.",
+            "Afirma primera victoria en 2400m para el mejor caballo europeo. No verificado más allá del post."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising concern",
+          "trend": "Race reports",
           "sources": [
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
+              "label": "netkeiba post",
+              "url": "https://x.com/netkeiba/status/2126940962282934564"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "id": "101-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
+              "text": "netkeiba post",
+              "url": "https://x.com/netkeiba/status/2126940962282934564"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europa",
-          "headline": "Posts: fracasa cumbre presupuestaria UE",
+          "category": "Música",
+          "headline": "TXT agradece a fans en X",
           "paragraphs": [
-            "Cuentas en X informan de que una cumbre del presupuesto de la UE fracasó y la ayuda a Ucrania quedó apartada. Un post cita un gran paquete plurianual.",
-            "Las cifras y el fracaso son afirmaciones sociales no confirmadas."
+            "La cuenta oficial de TXT agradeció a MOA tras Inkigayo.",
+            "El post etiqueta Perfect Storm. Promo de artista, no un hecho noticioso."
           ],
-          "highlightParagraph": 0,
-          "trend": "Talks stalled",
+          "highlightParagraph": 1,
+          "trend": "Fan engagement",
           "sources": [
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "label": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2126446293585203601"
+              "label": "TXT official",
+              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "id": "102-1",
-              "text": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2126446293585203601"
+              "text": "TXT official",
+              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
             }
           ]
         },
         {
           "page": 103,
-          "category": "América",
-          "headline": "Tormenta altera viajes de Acción de Gracias",
+          "category": "Entretenimiento",
+          "headline": "Juego muestra nuevas siluetas",
           "paragraphs": [
-            "Posts en X, que citan medios, dicen que una fuerte tormenta en la costa este dejó sin luz a muchos y alteró vuelos en Acción de Gracias.",
-            "Una cuenta dice que el desfile de Macy's se aplazó al sábado. Confirme con avisos oficiales."
+            "La cuenta del puzzle Touken mostró dos siluetas nuevas.",
+            "El actor Umetsu adivinó nombres. Promo para actualización de dic."
           ],
           "highlightParagraph": 0,
-          "trend": "Weather impact",
+          "trend": "Game promo",
           "sources": [
             {
-              "label": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "label": "Umetsu comment",
+              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
             },
             {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "label": "Official teaser",
+              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "text": "Umetsu comment",
+              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
             },
             {
               "id": "103-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "text": "Official teaser",
+              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Política",
-          "headline": "Recuento NZ: coalición sin mayoría",
+          "category": "Entretenimiento",
+          "headline": "Se comparten clips de Starlympics",
           "paragraphs": [
-            "Un post en X dice que el recuento especial de Nueva Zelanda dejó a la coalición National-ACT-NZ First en 65 escaños, uno bajo la mayoría.",
-            "Se llama al Opportunity Party árbitro. Es un reclamo en circulación, no un resultado oficial aquí."
+            "Posts muestran momentos de GMMTV Starlympics 2026.",
+            "Artistas compartieron videos y fotos. Contenido de fandom del evento."
           ],
           "highlightParagraph": 0,
-          "trend": "Election watch",
+          "trend": "Event shares",
           "sources": [
             {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "label": "dunknatachai",
+              "url": "https://x.com/dunknatachai/status/2126944962281656458"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Asia",
-          "headline": "Inundación minera en Indonesia: muertes",
-          "paragraphs": [
-            "Un resumen mundial en X dice que 13 mineros fueron hallados muertos en un pozo inundado en Java Occidental y que 13 siguen desaparecidos.",
-            "La cifra es una afirmación en redes y no está verificada en este boletín."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Rescue claims",
-          "sources": [
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Comercio",
-          "headline": "Posts en X afirman nuevos aranceles de EE.UU.",
-          "paragraphs": [
-            "Una cuenta en X, que cita a la BBC, dice que EE.UU. anunció nuevos aranceles a países como China, la UE e India.",
-            "Este boletín no ha comprobado el informe. Trátelo como una afirmación compartida en X."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Trade watch",
-          "sources": [
-            {
-              "label": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "text": "dunknatachai",
+              "url": "https://x.com/dunknatachai/status/2126944962281656458"
             }
           ]
         }
@@ -750,186 +478,118 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-11-28T09:06:59.585Z",
+      "updatedAt": "2026-11-29T07:57:31.145Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising concern",
-        "Talks stalled",
-        "Weather impact",
-        "Election watch",
-        "Rescue claims",
-        "Trade watch"
+        "Race reports",
+        "Fan engagement",
+        "Game promo",
+        "Event shares"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Conflit",
-          "headline": "Kyiv alerte sur une nouvelle vague russe",
+          "category": "Sport",
+          "headline": "Ombudsman remporte la Japan Cup",
           "paragraphs": [
-            "Des posts sur X disent que Zelensky a averti que la Russie prépare une nouvelle frappe massive sur l'Ukraine. Un analyste évoque une situation dure à Kyiv d'ici mi-décembre.",
-            "Ce sont des affirmations sur X, pas des preuves. Non vérifiées ici de façon indépendante."
+            "Netkeiba indique qu'Ombudsman a gagné la Japan Cup.",
+            "Il affirme une première sur 2400m pour le meilleur cheval européen. Non vérifié au-delà du post."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising concern",
+          "trend": "Race reports",
           "sources": [
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
+              "label": "netkeiba post",
+              "url": "https://x.com/netkeiba/status/2126940962282934564"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "id": "101-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
+              "text": "netkeiba post",
+              "url": "https://x.com/netkeiba/status/2126940962282934564"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europe",
-          "headline": "Posts: sommet budgétaire UE échoue",
+          "category": "Musique",
+          "headline": "TXT remercie les fans sur X",
           "paragraphs": [
-            "Des comptes sur X rapportent qu'un sommet budgétaire de l'UE a échoué et que l'aide à l'Ukraine a été mise de côté. Un post cite un vaste paquet pluriannuel.",
-            "Montants et échec restent des affirmations sociales non confirmées."
+            "Le compte officiel de TXT a remercié MOA après Inkigayo.",
+            "Le post tague Perfect Storm. Promo d'artiste, pas un événement d'actualité."
           ],
-          "highlightParagraph": 0,
-          "trend": "Talks stalled",
+          "highlightParagraph": 1,
+          "trend": "Fan engagement",
           "sources": [
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "label": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2126446293585203601"
+              "label": "TXT official",
+              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2126316266436612423"
-            },
-            {
-              "id": "102-1",
-              "text": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2126446293585203601"
+              "text": "TXT official",
+              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Amériques",
-          "headline": "Tempête perturbe les voyages US",
+          "category": "Divertissement",
+          "headline": "Jeu montre de nouvelles silhouettes",
           "paragraphs": [
-            "Des posts sur X, citant des médias, disent qu'une forte tempête sur la côte est a coupé le courant et perturbé les vols à Thanksgiving.",
-            "Un compte dit que la parade de Macy's a été reportée à samedi. À confirmer officiellement."
+            "Le compte puzzle Touken a montré deux nouvelles silhouettes.",
+            "L'acteur Umetsu a deviné des noms. Promo pour mise à jour de déc."
           ],
           "highlightParagraph": 0,
-          "trend": "Weather impact",
+          "trend": "Game promo",
           "sources": [
             {
-              "label": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "label": "Umetsu comment",
+              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
             },
             {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "label": "Official teaser",
+              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "text": "Umetsu comment",
+              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
             },
             {
               "id": "103-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "text": "Official teaser",
+              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politique",
-          "headline": "NZ: coalition sans majorité selon un post",
+          "category": "Divertissement",
+          "headline": "Clips Starlympics partagés",
           "paragraphs": [
-            "Un post sur X dit que le décompte spécial en Nouvelle-Zélande laisse la coalition National-ACT-NZ First à 65 sièges, un sous la majorité.",
-            "L'Opportunity Party est présenté comme faiseur de roi. Affirmation en circulation, pas un résultat officiel ici."
+            "Des posts montrent des moments des GMMTV Starlympics 2026.",
+            "Des artistes ont partagé vidéos et photos. Contenu fan de l'événement."
           ],
           "highlightParagraph": 0,
-          "trend": "Election watch",
+          "trend": "Event shares",
           "sources": [
             {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
+              "label": "dunknatachai",
+              "url": "https://x.com/dunknatachai/status/2126944962281656458"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2126173519755059412"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Asie",
-          "headline": "Mine inondée en Indonésie: morts cités",
-          "paragraphs": [
-            "Un tour du monde sur X dit que 13 mineurs ont été retrouvés morts dans un puits inondé à Java occidental, 13 étant encore portés disparus.",
-            "Le bilan est une affirmation sur les réseaux, non vérifiée dans ce bulletin."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Rescue claims",
-          "sources": [
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126146576771146050"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Commerce",
-          "headline": "Des posts X évoquent de nouveaux tarifs US",
-          "paragraphs": [
-            "Un compte X, citant la BBC, dit que les États-Unis ont annoncé de nouveaux tarifs visant notamment la Chine, l'UE et l'Inde.",
-            "Ce bulletin n'a pas vérifié le reportage. À traiter comme une affirmation partagée sur X."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Trade watch",
-          "sources": [
-            {
-              "label": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@92security",
-              "url": "https://x.com/92security/status/2126301987151270354"
+              "text": "dunknatachai",
+              "url": "https://x.com/dunknatachai/status/2126944962281656458"
             }
           ]
         }
