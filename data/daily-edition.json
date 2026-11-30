@@ -1,119 +1,149 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "editions": {
     "en": {
-      "updatedAt": "2026-11-29T07:57:31.145Z",
+      "updatedAt": "2026-11-30T06:47:08.572Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Race reports",
-        "Fan engagement",
-        "Game promo",
-        "Event shares"
+        "Multiple unverified reports",
+        "Official claims on X",
+        "Seismic reports shared",
+        "Crash details circulating",
+        "Election summaries on X"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Sports",
-          "headline": "Ombudsman claims Japan Cup",
+          "category": "Conflict",
+          "headline": "Myanmar strikes kill dozens at wedding, school",
           "paragraphs": [
-            "Netkeiba posts Ombudsman first in the Japan Cup.",
-            "It claims a 2400m first for Europe's top horse. Unverified beyond the post."
+            "X posts report airstrikes killed at least 21 at a Shan State wedding hall and about 20 at a Magway school. Tolls cited from rescue teams and opposition.",
+            "Posts note the figures lack independent verification."
           ],
           "highlightParagraph": 0,
-          "trend": "Race reports",
+          "trend": "Multiple unverified reports",
           "sources": [
             {
-              "label": "netkeiba post",
-              "url": "https://x.com/netkeiba/status/2126940962282934564"
+              "label": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            },
+            {
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+            },
+            {
+              "label": "@Tanvir95442",
+              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "netkeiba post",
-              "url": "https://x.com/netkeiba/status/2126940962282934564"
+              "text": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            },
+            {
+              "id": "101-1",
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+            },
+            {
+              "id": "101-2",
+              "text": "@Tanvir95442",
+              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Music",
-          "headline": "TXT thanks fans on X",
+          "category": "Security",
+          "headline": "Afghan school blast kills 10, injures 110",
           "paragraphs": [
-            "TXT official account thanked MOA after Inkigayo.",
-            "Post tags Perfect Storm. Artist promo, not a news event."
+            "An X post cites officials saying a blast at a school in Kunar province killed 10 and injured 110, mostly children."
           ],
-          "highlightParagraph": 1,
-          "trend": "Fan engagement",
+          "highlightParagraph": 0,
+          "trend": "Official claims on X",
           "sources": [
             {
-              "label": "TXT official",
-              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "TXT official",
-              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Entertainment",
-          "headline": "Game teases new swordsmen",
+          "category": "Natural",
+          "headline": "Mag 5 quake shakes Los Angeles area",
           "paragraphs": [
-            "Touken puzzle account showed two new silhouettes.",
-            "Actor Umetsu guessed possible names. Promo for Dec update."
+            "X posts describe a magnitude 5 earthquake in Los Angeles, called its strongest in 12 years, with no major injuries reported."
           ],
           "highlightParagraph": 0,
-          "trend": "Game promo",
+          "trend": "Seismic reports shared",
           "sources": [
             {
-              "label": "Umetsu comment",
-              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
-            },
-            {
-              "label": "Official teaser",
-              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Umetsu comment",
-              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
-            },
-            {
-              "id": "103-1",
-              "text": "Official teaser",
-              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Entertainment",
-          "headline": "Starlympics clips shared",
+          "category": "Accident",
+          "headline": "Honduras bus crash kills at least nine",
           "paragraphs": [
-            "Posts show GMMTV Starlympics 2026 moments.",
-            "Artists shared videos and photos. Event fandom content."
+            "An X post reports at least nine dead and 28 injured after a bus from Tegucigalpa fell into a ravine. Circumstances under investigation."
           ],
           "highlightParagraph": 0,
-          "trend": "Event shares",
+          "trend": "Crash details circulating",
           "sources": [
             {
-              "label": "dunknatachai",
-              "url": "https://x.com/dunknatachai/status/2126944962281656458"
+              "label": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "dunknatachai",
-              "url": "https://x.com/dunknatachai/status/2126944962281656458"
+              "text": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Politics",
+          "headline": "Spain snap vote, Vox seen as kingmaker",
+          "paragraphs": [
+            "An X news summary says Spain votes in a snap election with far-right Vox poised as a potential kingmaker."
+          ],
+          "highlightParagraph": null,
+          "trend": "Election summaries on X",
+          "sources": [
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2127031371042300355"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2127031371042300355"
             }
           ]
         }
@@ -121,118 +151,148 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-11-29T07:57:31.145Z",
+      "updatedAt": "2026-11-30T06:47:08.572Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Race reports",
-        "Fan engagement",
-        "Game promo",
-        "Event shares"
+        "Multiple unverified reports",
+        "Official claims on X",
+        "Seismic reports shared",
+        "Crash details circulating",
+        "Election summaries on X"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Sport",
-          "headline": "Ombudsman tar Japan Cup",
+          "category": "Konflikt",
+          "headline": "Myanmar-anfall dödar dussintals vid bröllop",
           "paragraphs": [
-            "Netkeiba skriver att Ombudsman vann Japan Cup.",
-            "Kontot hävdar första 2400m för Europas topphäst. Ej verifierat utöver inlägget."
+            "Inlägg på X rapporterar flyganfall som dödade minst 21 vid en bröllopssal i Shan och cirka 20 vid en skola i Magway. Siffror från räddningsteam och opposition.",
+            "Inläggen noterar att siffrorna saknar oberoende verifiering."
           ],
           "highlightParagraph": 0,
-          "trend": "Race reports",
+          "trend": "Multiple unverified reports",
           "sources": [
             {
-              "label": "netkeiba post",
-              "url": "https://x.com/netkeiba/status/2126940962282934564"
+              "label": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            },
+            {
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+            },
+            {
+              "label": "@Tanvir95442",
+              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "netkeiba post",
-              "url": "https://x.com/netkeiba/status/2126940962282934564"
+              "text": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            },
+            {
+              "id": "101-1",
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+            },
+            {
+              "id": "101-2",
+              "text": "@Tanvir95442",
+              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Musik",
-          "headline": "TXT tackar fans på X",
+          "category": "Säkerhet",
+          "headline": "Skolblast i Afghanistan dödar 10",
           "paragraphs": [
-            "TXT:s officiella konto tackade MOA efter Inkigayo.",
-            "Inlägget taggar Perfect Storm. Artistpromo, inte en nyhetshändelse."
+            "Ett inlägg på X citerar tjänstemän som säger att en explosion vid en skola i Kunar dödade 10 och skadade 110, mestadels barn."
           ],
-          "highlightParagraph": 1,
-          "trend": "Fan engagement",
+          "highlightParagraph": 0,
+          "trend": "Official claims on X",
           "sources": [
             {
-              "label": "TXT official",
-              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "TXT official",
-              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Underhållning",
-          "headline": "Spel visar nya silhuetter",
+          "category": "Natur",
+          "headline": "Mag 5-skalv skakar Los Angeles",
           "paragraphs": [
-            "Touken-pusselkontot visade två nya silhuetter.",
-            "Skådespelaren Umetsu gissade namn. Promo för dec-uppdatering."
+            "Inlägg på X beskriver en jordbävning av magnitud 5 i Los Angeles, kallad den starkaste på 12 år, utan större skador rapporterade."
           ],
           "highlightParagraph": 0,
-          "trend": "Game promo",
+          "trend": "Seismic reports shared",
           "sources": [
             {
-              "label": "Umetsu comment",
-              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
-            },
-            {
-              "label": "Official teaser",
-              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Umetsu comment",
-              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
-            },
-            {
-              "id": "103-1",
-              "text": "Official teaser",
-              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Underhållning",
-          "headline": "Starlympics-klipp delas",
+          "category": "Olycka",
+          "headline": "Busskrasch i Honduras dödar minst nio",
           "paragraphs": [
-            "Inlägg visar ögonblick från GMMTV Starlympics 2026.",
-            "Artister delade videor och foton. Event-fandominnehåll."
+            "Ett inlägg på X rapporterar minst nio döda och 28 skadade efter att en buss från Tegucigalpa föll i en ravin. Omständigheter utreds."
           ],
           "highlightParagraph": 0,
-          "trend": "Event shares",
+          "trend": "Crash details circulating",
           "sources": [
             {
-              "label": "dunknatachai",
-              "url": "https://x.com/dunknatachai/status/2126944962281656458"
+              "label": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "dunknatachai",
-              "url": "https://x.com/dunknatachai/status/2126944962281656458"
+              "text": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Politik",
+          "headline": "Spanien nyval, Vox ses som vågmästare",
+          "paragraphs": [
+            "En nyhetssammanfattning på X säger att Spanien röstar i ett nyval där högerextrema Vox kan bli vågmästare."
+          ],
+          "highlightParagraph": null,
+          "trend": "Election summaries on X",
+          "sources": [
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2127031371042300355"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2127031371042300355"
             }
           ]
         }
@@ -240,118 +300,148 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-11-29T07:57:31.145Z",
+      "updatedAt": "2026-11-30T06:47:08.572Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Race reports",
-        "Fan engagement",
-        "Game promo",
-        "Event shares"
+        "Multiple unverified reports",
+        "Official claims on X",
+        "Seismic reports shared",
+        "Crash details circulating",
+        "Election summaries on X"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Sport",
-          "headline": "Ombudsman holt Japan Cup",
+          "category": "Konflikt",
+          "headline": "Myanmar-Angriffe töten Dutzende bei Hochzeit",
           "paragraphs": [
-            "Netkeiba meldet Ombudsman als Sieger des Japan Cup.",
-            "Es behauptet ersten 2400m-Sieg für Europas Top-Pferd. Nicht über den Post hinaus geprüft."
+            "X-Beiträge berichten von Luftangriffen, die mindestens 21 in einer Hochzeitshalle in Shan und etwa 20 in einer Schule in Magway töteten. Zahlen von Rettungsteams und Opposition.",
+            "Beiträge merken an, dass die Zahlen keine unabhängige Verifizierung haben."
           ],
           "highlightParagraph": 0,
-          "trend": "Race reports",
+          "trend": "Multiple unverified reports",
           "sources": [
             {
-              "label": "netkeiba post",
-              "url": "https://x.com/netkeiba/status/2126940962282934564"
+              "label": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            },
+            {
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+            },
+            {
+              "label": "@Tanvir95442",
+              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "netkeiba post",
-              "url": "https://x.com/netkeiba/status/2126940962282934564"
+              "text": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            },
+            {
+              "id": "101-1",
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+            },
+            {
+              "id": "101-2",
+              "text": "@Tanvir95442",
+              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Musik",
-          "headline": "TXT dankt Fans auf X",
+          "category": "Sicherheit",
+          "headline": "Schul-Explosion in Afghanistan tötet 10",
           "paragraphs": [
-            "TXT-Offizialkonto dankte MOA nach Inkigayo.",
-            "Post taggt Perfect Storm. Künstlerpromo, kein Nachrichtenereignis."
+            "Ein X-Beitrag zitiert Beamte: Eine Explosion an einer Schule in Kunar tötete 10 und verletzte 110, meist Kinder."
           ],
-          "highlightParagraph": 1,
-          "trend": "Fan engagement",
+          "highlightParagraph": 0,
+          "trend": "Official claims on X",
           "sources": [
             {
-              "label": "TXT official",
-              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "TXT official",
-              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Unterhaltung",
-          "headline": "Spiel zeigt neue Silhouetten",
+          "category": "Natur",
+          "headline": "Mag 5-Beben erschüttert Los Angeles",
           "paragraphs": [
-            "Touken-Puzzle-Konto zeigte zwei neue Silhouetten.",
-            "Schauspieler Umetsu riet Namen. Promo für Dez-Update."
+            "X-Beiträge beschreiben ein Erdbeben der Stärke 5 in Los Angeles, das stärkste seit 12 Jahren, ohne größere Verletzungen."
           ],
           "highlightParagraph": 0,
-          "trend": "Game promo",
+          "trend": "Seismic reports shared",
           "sources": [
             {
-              "label": "Umetsu comment",
-              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
-            },
-            {
-              "label": "Official teaser",
-              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Umetsu comment",
-              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
-            },
-            {
-              "id": "103-1",
-              "text": "Official teaser",
-              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Unterhaltung",
-          "headline": "Starlympics-Clips geteilt",
+          "category": "Unfall",
+          "headline": "Busunglück in Honduras tötet mindestens neun",
           "paragraphs": [
-            "Posts zeigen Momente der GMMTV Starlympics 2026.",
-            "Künstler teilten Videos und Fotos. Event-Fandom-Inhalt."
+            "Ein X-Beitrag meldet mindestens neun Tote und 28 Verletzte, nachdem ein Bus aus Tegucigalpa in eine Schlucht stürzte. Umstände werden untersucht."
           ],
           "highlightParagraph": 0,
-          "trend": "Event shares",
+          "trend": "Crash details circulating",
           "sources": [
             {
-              "label": "dunknatachai",
-              "url": "https://x.com/dunknatachai/status/2126944962281656458"
+              "label": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "dunknatachai",
-              "url": "https://x.com/dunknatachai/status/2126944962281656458"
+              "text": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Politik",
+          "headline": "Spanien Neuwahl, Vox als Königsmacher",
+          "paragraphs": [
+            "Eine X-Nachrichtenzusammenfassung sagt, Spanien wählt in einer Neuwahl, wobei die rechtsextreme Vox als möglicher Königsmacher gilt."
+          ],
+          "highlightParagraph": null,
+          "trend": "Election summaries on X",
+          "sources": [
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2127031371042300355"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2127031371042300355"
             }
           ]
         }
@@ -359,118 +449,148 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-11-29T07:57:31.145Z",
+      "updatedAt": "2026-11-30T06:47:08.572Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Race reports",
-        "Fan engagement",
-        "Game promo",
-        "Event shares"
+        "Multiple unverified reports",
+        "Official claims on X",
+        "Seismic reports shared",
+        "Crash details circulating",
+        "Election summaries on X"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Deportes",
-          "headline": "Ombudsman gana la Japan Cup",
+          "category": "Conflicto",
+          "headline": "Ataques en Myanmar matan a decenas en boda",
           "paragraphs": [
-            "Netkeiba publica que Ombudsman ganó la Japan Cup.",
-            "Afirma primera victoria en 2400m para el mejor caballo europeo. No verificado más allá del post."
+            "Publicaciones en X informan de ataques aéreos que mataron al menos a 21 en un salón de bodas en Shan y unos 20 en una escuela en Magway. Cifras de rescate y oposición.",
+            "Las publicaciones señalan que las cifras carecen de verificación independiente."
           ],
           "highlightParagraph": 0,
-          "trend": "Race reports",
+          "trend": "Multiple unverified reports",
           "sources": [
             {
-              "label": "netkeiba post",
-              "url": "https://x.com/netkeiba/status/2126940962282934564"
+              "label": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            },
+            {
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+            },
+            {
+              "label": "@Tanvir95442",
+              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "netkeiba post",
-              "url": "https://x.com/netkeiba/status/2126940962282934564"
+              "text": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            },
+            {
+              "id": "101-1",
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+            },
+            {
+              "id": "101-2",
+              "text": "@Tanvir95442",
+              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Música",
-          "headline": "TXT agradece a fans en X",
+          "category": "Seguridad",
+          "headline": "Explosión escolar en Afganistán mata a 10",
           "paragraphs": [
-            "La cuenta oficial de TXT agradeció a MOA tras Inkigayo.",
-            "El post etiqueta Perfect Storm. Promo de artista, no un hecho noticioso."
+            "Una publicación en X cita a funcionarios: una explosión en una escuela de Kunar mató a 10 e hirió a 110, en su mayoría niños."
           ],
-          "highlightParagraph": 1,
-          "trend": "Fan engagement",
+          "highlightParagraph": 0,
+          "trend": "Official claims on X",
           "sources": [
             {
-              "label": "TXT official",
-              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "TXT official",
-              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Entretenimiento",
-          "headline": "Juego muestra nuevas siluetas",
+          "category": "Natural",
+          "headline": "Sismo mag 5 sacude Los Ángeles",
           "paragraphs": [
-            "La cuenta del puzzle Touken mostró dos siluetas nuevas.",
-            "El actor Umetsu adivinó nombres. Promo para actualización de dic."
+            "Publicaciones en X describen un terremoto de magnitud 5 en Los Ángeles, el más fuerte en 12 años, sin heridos graves reportados."
           ],
           "highlightParagraph": 0,
-          "trend": "Game promo",
+          "trend": "Seismic reports shared",
           "sources": [
             {
-              "label": "Umetsu comment",
-              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
-            },
-            {
-              "label": "Official teaser",
-              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Umetsu comment",
-              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
-            },
-            {
-              "id": "103-1",
-              "text": "Official teaser",
-              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Entretenimiento",
-          "headline": "Se comparten clips de Starlympics",
+          "category": "Accidente",
+          "headline": "Choque de bus en Honduras mata al menos a nueve",
           "paragraphs": [
-            "Posts muestran momentos de GMMTV Starlympics 2026.",
-            "Artistas compartieron videos y fotos. Contenido de fandom del evento."
+            "Una publicación en X informa al menos nueve muertos y 28 heridos tras caer un bus de Tegucigalpa a un barranco. Circunstancias en investigación."
           ],
           "highlightParagraph": 0,
-          "trend": "Event shares",
+          "trend": "Crash details circulating",
           "sources": [
             {
-              "label": "dunknatachai",
-              "url": "https://x.com/dunknatachai/status/2126944962281656458"
+              "label": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "dunknatachai",
-              "url": "https://x.com/dunknatachai/status/2126944962281656458"
+              "text": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Política",
+          "headline": "Elección anticipada en España, Vox como árbitro",
+          "paragraphs": [
+            "Un resumen de noticias en X dice que España vota en una elección anticipada con la ultraderecha Vox como posible árbitro."
+          ],
+          "highlightParagraph": null,
+          "trend": "Election summaries on X",
+          "sources": [
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2127031371042300355"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2127031371042300355"
             }
           ]
         }
@@ -478,118 +598,148 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-11-29T07:57:31.145Z",
+      "updatedAt": "2026-11-30T06:47:08.572Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Race reports",
-        "Fan engagement",
-        "Game promo",
-        "Event shares"
+        "Multiple unverified reports",
+        "Official claims on X",
+        "Seismic reports shared",
+        "Crash details circulating",
+        "Election summaries on X"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Sport",
-          "headline": "Ombudsman remporte la Japan Cup",
+          "category": "Conflit",
+          "headline": "Frappes au Myanmar tuent des dizaines",
           "paragraphs": [
-            "Netkeiba indique qu'Ombudsman a gagné la Japan Cup.",
-            "Il affirme une première sur 2400m pour le meilleur cheval européen. Non vérifié au-delà du post."
+            "Des posts sur X rapportent des frappes aériennes ayant tué au moins 21 dans une salle de mariage au Shan et environ 20 dans une école à Magway. Chiffres de secours et opposition.",
+            "Les posts notent que les chiffres manquent de vérification indépendante."
           ],
           "highlightParagraph": 0,
-          "trend": "Race reports",
+          "trend": "Multiple unverified reports",
           "sources": [
             {
-              "label": "netkeiba post",
-              "url": "https://x.com/netkeiba/status/2126940962282934564"
+              "label": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            },
+            {
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+            },
+            {
+              "label": "@Tanvir95442",
+              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "netkeiba post",
-              "url": "https://x.com/netkeiba/status/2126940962282934564"
+              "text": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            },
+            {
+              "id": "101-1",
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+            },
+            {
+              "id": "101-2",
+              "text": "@Tanvir95442",
+              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Musique",
-          "headline": "TXT remercie les fans sur X",
+          "category": "Sécurité",
+          "headline": "Explosion d'école en Afghanistan tue 10",
           "paragraphs": [
-            "Le compte officiel de TXT a remercié MOA après Inkigayo.",
-            "Le post tague Perfect Storm. Promo d'artiste, pas un événement d'actualité."
+            "Un post sur X cite des responsables : une explosion dans une école du Kunar a tué 10 et blessé 110, surtout des enfants."
           ],
-          "highlightParagraph": 1,
-          "trend": "Fan engagement",
+          "highlightParagraph": 0,
+          "trend": "Official claims on X",
           "sources": [
             {
-              "label": "TXT official",
-              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "TXT official",
-              "url": "https://x.com/TXT_bighit/status/2126946437422596199"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Divertissement",
-          "headline": "Jeu montre de nouvelles silhouettes",
+          "category": "Naturel",
+          "headline": "Séisme mag 5 secoue Los Angeles",
           "paragraphs": [
-            "Le compte puzzle Touken a montré deux nouvelles silhouettes.",
-            "L'acteur Umetsu a deviné des noms. Promo pour mise à jour de déc."
+            "Des posts sur X décrivent un séisme de magnitude 5 à Los Angeles, le plus fort en 12 ans, sans blessures majeures signalées."
           ],
           "highlightParagraph": 0,
-          "trend": "Game promo",
+          "trend": "Seismic reports shared",
           "sources": [
             {
-              "label": "Umetsu comment",
-              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
-            },
-            {
-              "label": "Official teaser",
-              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Umetsu comment",
-              "url": "https://x.com/MizukiUmetsu/status/2126942599961559259"
-            },
-            {
-              "id": "103-1",
-              "text": "Official teaser",
-              "url": "https://x.com/touken_puzzle/status/2126873797521465644"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Divertissement",
-          "headline": "Clips Starlympics partagés",
+          "category": "Accident",
+          "headline": "Accident de bus au Honduras tue au moins neuf",
           "paragraphs": [
-            "Des posts montrent des moments des GMMTV Starlympics 2026.",
-            "Des artistes ont partagé vidéos et photos. Contenu fan de l'événement."
+            "Un post sur X rapporte au moins neuf morts et 28 blessés après qu'un bus de Tegucigalpa est tombé dans un ravin. Circonstances sous enquête."
           ],
           "highlightParagraph": 0,
-          "trend": "Event shares",
+          "trend": "Crash details circulating",
           "sources": [
             {
-              "label": "dunknatachai",
-              "url": "https://x.com/dunknatachai/status/2126944962281656458"
+              "label": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "dunknatachai",
-              "url": "https://x.com/dunknatachai/status/2126944962281656458"
+              "text": "@RamEliBrandts",
+              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Politique",
+          "headline": "Élection anticipée en Espagne, Vox faiseur de roi",
+          "paragraphs": [
+            "Un résumé d'actualités sur X indique que l'Espagne vote lors d'une élection anticipée, l'extrême droite Vox pouvant faire le roi."
+          ],
+          "highlightParagraph": null,
+          "trend": "Election summaries on X",
+          "sources": [
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2127031371042300355"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2127031371042300355"
             }
           ]
         }
