@@ -1,149 +1,137 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "editions": {
     "en": {
-      "updatedAt": "2026-11-30T06:47:08.572Z",
+      "updatedAt": "2026-12-01T06:45:00.135Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Multiple unverified reports",
-        "Official claims on X",
-        "Seismic reports shared",
-        "Crash details circulating",
-        "Election summaries on X"
+        "Disputed",
+        "Reported",
+        "Unverified",
+        "Debated"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Conflict",
-          "headline": "Myanmar strikes kill dozens at wedding, school",
+          "category": "Asia",
+          "headline": "Japan posts split on station response",
           "paragraphs": [
-            "X posts report airstrikes killed at least 21 at a Shan State wedding hall and about 20 at a Magway school. Tolls cited from rescue teams and opposition.",
-            "Posts note the figures lack independent verification."
+            "NHK said a minister wants platform doors after a Bakurocho station incident.",
+            "A lawmaker replied that checks on arrivals from China should be tightened instead. These posts do not establish what occurred."
           ],
-          "highlightParagraph": 0,
-          "trend": "Multiple unverified reports",
+          "highlightParagraph": 1,
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "label": "@hezuruy",
+              "url": "https://x.com/hezuruy/status/2127640045595353575"
             },
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
-            },
-            {
-              "label": "@Tanvir95442",
-              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
+              "label": "@nhk_news",
+              "url": "https://x.com/nhk_news/status/2127617956796616714"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "text": "@hezuruy",
+              "url": "https://x.com/hezuruy/status/2127640045595353575"
             },
             {
               "id": "101-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
-            },
-            {
-              "id": "101-2",
-              "text": "@Tanvir95442",
-              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
+              "text": "@nhk_news",
+              "url": "https://x.com/nhk_news/status/2127617956796616714"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Security",
-          "headline": "Afghan school blast kills 10, injures 110",
+          "category": "Sport",
+          "headline": "Club mourns fan who died at stadium",
           "paragraphs": [
-            "An X post cites officials saying a blast at a school in Kunar province killed 10 and injured 110, mostly children."
+            "Galatasaray said Besiktas supporter Harun Gurel died after a heart attack at Tuprash Stadium.",
+            "The club offered condolences to his family, friends and the Besiktas community."
           ],
           "highlightParagraph": 0,
-          "trend": "Official claims on X",
+          "trend": "Reported",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "label": "@GalatasaraySK",
+              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "text": "@GalatasaraySK",
+              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Natural",
-          "headline": "Mag 5 quake shakes Los Angeles area",
+          "category": "Politics",
+          "headline": "Unverified claim about injured Indian MP",
           "paragraphs": [
-            "X posts describe a magnitude 5 earthquake in Los Angeles, called its strongest in 12 years, with no major injuries reported."
+            "A user claimed a Congress MP crashed en route to the airport and is in hospital.",
+            "The same post alleged officials are blocking visitors to secure numbers. This is an unverified claim, not established fact."
           ],
-          "highlightParagraph": 0,
-          "trend": "Seismic reports shared",
+          "highlightParagraph": 1,
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "label": "@abhijeet_dipke",
+              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "text": "@abhijeet_dipke",
+              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Accident",
-          "headline": "Honduras bus crash kills at least nine",
+          "category": "Sport",
+          "headline": "India Test slump sparks coaching row",
           "paragraphs": [
-            "An X post reports at least nine dead and 28 injured after a bus from Tegucigalpa fell into a ravine. Circumstances under investigation."
+            "Former players said India's Test results are poor and that management is in denial.",
+            "A quoted report said coach Gambhir dismissed some commentators. These are competing claims, not confirmed here."
           ],
-          "highlightParagraph": 0,
-          "trend": "Crash details circulating",
+          "highlightParagraph": 1,
+          "trend": "Debated",
           "sources": [
             {
-              "label": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "label": "@venkateshprasad",
+              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
+            },
+            {
+              "label": "@sanjaymanjrekar",
+              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
+            },
+            {
+              "label": "@karhacter",
+              "url": "https://x.com/karhacter/status/2127609251535405076"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Politics",
-          "headline": "Spain snap vote, Vox seen as kingmaker",
-          "paragraphs": [
-            "An X news summary says Spain votes in a snap election with far-right Vox poised as a potential kingmaker."
-          ],
-          "highlightParagraph": null,
-          "trend": "Election summaries on X",
-          "sources": [
+              "text": "@venkateshprasad",
+              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
+            },
             {
-              "label": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2127031371042300355"
-            }
-          ],
-          "sourcePosts": [
+              "id": "104-1",
+              "text": "@sanjaymanjrekar",
+              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
+            },
             {
-              "id": "105-0",
-              "text": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2127031371042300355"
+              "id": "104-2",
+              "text": "@karhacter",
+              "url": "https://x.com/karhacter/status/2127609251535405076"
             }
           ]
         }
@@ -151,148 +139,136 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-11-30T06:47:08.572Z",
+      "updatedAt": "2026-12-01T06:45:00.135Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Multiple unverified reports",
-        "Official claims on X",
-        "Seismic reports shared",
-        "Crash details circulating",
-        "Election summaries on X"
+        "Disputed",
+        "Reported",
+        "Unverified",
+        "Debated"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Konflikt",
-          "headline": "Myanmar-anfall dödar dussintals vid bröllop",
+          "category": "Asien",
+          "headline": "Japan oenig om stationssvar",
           "paragraphs": [
-            "Inlägg på X rapporterar flyganfall som dödade minst 21 vid en bröllopssal i Shan och cirka 20 vid en skola i Magway. Siffror från räddningsteam och opposition.",
-            "Inläggen noterar att siffrorna saknar oberoende verifiering."
+            "NHK uppgav att en minister vill ha plattformsdörrar efter en incident vid Bakurocho.",
+            "En lagstiftare svarade att kontroller av inresor från Kina bör skärpas i stället. Inläggen visar inte vad som hände."
           ],
-          "highlightParagraph": 0,
-          "trend": "Multiple unverified reports",
+          "highlightParagraph": 1,
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "label": "@hezuruy",
+              "url": "https://x.com/hezuruy/status/2127640045595353575"
             },
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
-            },
-            {
-              "label": "@Tanvir95442",
-              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
+              "label": "@nhk_news",
+              "url": "https://x.com/nhk_news/status/2127617956796616714"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "text": "@hezuruy",
+              "url": "https://x.com/hezuruy/status/2127640045595353575"
             },
             {
               "id": "101-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
-            },
-            {
-              "id": "101-2",
-              "text": "@Tanvir95442",
-              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
+              "text": "@nhk_news",
+              "url": "https://x.com/nhk_news/status/2127617956796616714"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Säkerhet",
-          "headline": "Skolblast i Afghanistan dödar 10",
+          "category": "Sport",
+          "headline": "Klubb sörjer fan som dog på stadion",
           "paragraphs": [
-            "Ett inlägg på X citerar tjänstemän som säger att en explosion vid en skola i Kunar dödade 10 och skadade 110, mestadels barn."
+            "Galatasaray uppgav att Besiktas-supportern Harun Gurel dog efter en hjärtattack på Tuprash Stadium.",
+            "Klubben framförde kondoleanser till familj, närstående och Besiktas-gemenskapen."
           ],
           "highlightParagraph": 0,
-          "trend": "Official claims on X",
+          "trend": "Reported",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "label": "@GalatasaraySK",
+              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "text": "@GalatasaraySK",
+              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Natur",
-          "headline": "Mag 5-skalv skakar Los Angeles",
+          "category": "Politik",
+          "headline": "Obekräftat påstående om skadad MP",
           "paragraphs": [
-            "Inlägg på X beskriver en jordbävning av magnitud 5 i Los Angeles, kallad den starkaste på 12 år, utan större skador rapporterade."
+            "En användare hävdade att en kongressledamot kraschade på väg till flygplatsen och ligger på sjukhus.",
+            "Samma inlägg påstod att myndigheter hindrar besök för att säkra röster. Det är ett obekräftat påstående, inte fastställt."
           ],
-          "highlightParagraph": 0,
-          "trend": "Seismic reports shared",
+          "highlightParagraph": 1,
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "label": "@abhijeet_dipke",
+              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "text": "@abhijeet_dipke",
+              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Olycka",
-          "headline": "Busskrasch i Honduras dödar minst nio",
+          "category": "Sport",
+          "headline": "Indiens testsvacka väcker tränartvist",
           "paragraphs": [
-            "Ett inlägg på X rapporterar minst nio döda och 28 skadade efter att en buss från Tegucigalpa föll i en ravin. Omständigheter utreds."
+            "Tidigare spelare skrev att Indiens testresultat är svaga och att ledningen förnekar problemen.",
+            "En citerad rapport sa att tränaren Gambhir avfärdade vissa kommentatorer. Det är motstridiga påståenden, inte bekräftat här."
           ],
-          "highlightParagraph": 0,
-          "trend": "Crash details circulating",
+          "highlightParagraph": 1,
+          "trend": "Debated",
           "sources": [
             {
-              "label": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "label": "@venkateshprasad",
+              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
+            },
+            {
+              "label": "@sanjaymanjrekar",
+              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
+            },
+            {
+              "label": "@karhacter",
+              "url": "https://x.com/karhacter/status/2127609251535405076"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Politik",
-          "headline": "Spanien nyval, Vox ses som vågmästare",
-          "paragraphs": [
-            "En nyhetssammanfattning på X säger att Spanien röstar i ett nyval där högerextrema Vox kan bli vågmästare."
-          ],
-          "highlightParagraph": null,
-          "trend": "Election summaries on X",
-          "sources": [
+              "text": "@venkateshprasad",
+              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
+            },
             {
-              "label": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2127031371042300355"
-            }
-          ],
-          "sourcePosts": [
+              "id": "104-1",
+              "text": "@sanjaymanjrekar",
+              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
+            },
             {
-              "id": "105-0",
-              "text": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2127031371042300355"
+              "id": "104-2",
+              "text": "@karhacter",
+              "url": "https://x.com/karhacter/status/2127609251535405076"
             }
           ]
         }
@@ -300,148 +276,136 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-11-30T06:47:08.572Z",
+      "updatedAt": "2026-12-01T06:45:00.135Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Multiple unverified reports",
-        "Official claims on X",
-        "Seismic reports shared",
-        "Crash details circulating",
-        "Election summaries on X"
+        "Disputed",
+        "Reported",
+        "Unverified",
+        "Debated"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Konflikt",
-          "headline": "Myanmar-Angriffe töten Dutzende bei Hochzeit",
+          "category": "Asien",
+          "headline": "Japan uneins über Bahnhofsreaktion",
           "paragraphs": [
-            "X-Beiträge berichten von Luftangriffen, die mindestens 21 in einer Hochzeitshalle in Shan und etwa 20 in einer Schule in Magway töteten. Zahlen von Rettungsteams und Opposition.",
-            "Beiträge merken an, dass die Zahlen keine unabhängige Verifizierung haben."
+            "NHK berichtete, ein Minister wolle nach einem Vorfall in Bakurocho Bahnsteigtüren.",
+            "Ein Abgeordneter forderte stattdessen schärfere Kontrollen für Einreisen aus China. Die Posts klären den Hergang nicht."
           ],
-          "highlightParagraph": 0,
-          "trend": "Multiple unverified reports",
+          "highlightParagraph": 1,
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "label": "@hezuruy",
+              "url": "https://x.com/hezuruy/status/2127640045595353575"
             },
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
-            },
-            {
-              "label": "@Tanvir95442",
-              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
+              "label": "@nhk_news",
+              "url": "https://x.com/nhk_news/status/2127617956796616714"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "text": "@hezuruy",
+              "url": "https://x.com/hezuruy/status/2127640045595353575"
             },
             {
               "id": "101-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
-            },
-            {
-              "id": "101-2",
-              "text": "@Tanvir95442",
-              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
+              "text": "@nhk_news",
+              "url": "https://x.com/nhk_news/status/2127617956796616714"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Sicherheit",
-          "headline": "Schul-Explosion in Afghanistan tötet 10",
+          "category": "Sport",
+          "headline": "Klub trauert um Fan-Tod im Stadion",
           "paragraphs": [
-            "Ein X-Beitrag zitiert Beamte: Eine Explosion an einer Schule in Kunar tötete 10 und verletzte 110, meist Kinder."
+            "Galatasaray teilte mit, Besiktas-Fan Harun Gurel sei nach einem Herzinfarkt im Tuprash-Stadion gestorben.",
+            "Der Klub sprach Familie, Angehörigen und der Besiktas-Gemeinschaft sein Beileid aus."
           ],
           "highlightParagraph": 0,
-          "trend": "Official claims on X",
+          "trend": "Reported",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "label": "@GalatasaraySK",
+              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "text": "@GalatasaraySK",
+              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Natur",
-          "headline": "Mag 5-Beben erschüttert Los Angeles",
+          "category": "Politik",
+          "headline": "Ungeprüfte Behauptung zu verletztem MP",
           "paragraphs": [
-            "X-Beiträge beschreiben ein Erdbeben der Stärke 5 in Los Angeles, das stärkste seit 12 Jahren, ohne größere Verletzungen."
+            "Ein Nutzer behauptete, ein Congress-Abgeordneter sei auf dem Weg zum Flughafen verunglückt und liege im Krankenhaus.",
+            "Derselbe Post warf Behörden vor, Besuche zu blockieren, um Mehrheiten zu sichern. Das ist ungeprüft, keine Tatsache."
           ],
-          "highlightParagraph": 0,
-          "trend": "Seismic reports shared",
+          "highlightParagraph": 1,
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "label": "@abhijeet_dipke",
+              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "text": "@abhijeet_dipke",
+              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Unfall",
-          "headline": "Busunglück in Honduras tötet mindestens neun",
+          "category": "Sport",
+          "headline": "Indiens Testschwäche löst Streit aus",
           "paragraphs": [
-            "Ein X-Beitrag meldet mindestens neun Tote und 28 Verletzte, nachdem ein Bus aus Tegucigalpa in eine Schlucht stürzte. Umstände werden untersucht."
+            "Ehemalige Spieler schrieben, Indiens Testergebnisse seien schwach und die Führung in Verleugnung.",
+            "Ein zitierter Bericht sagte, Trainer Gambhir habe manche Kommentatoren abgetan. Das sind widersprüchliche Angaben, hier nicht bestätigt."
           ],
-          "highlightParagraph": 0,
-          "trend": "Crash details circulating",
+          "highlightParagraph": 1,
+          "trend": "Debated",
           "sources": [
             {
-              "label": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "label": "@venkateshprasad",
+              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
+            },
+            {
+              "label": "@sanjaymanjrekar",
+              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
+            },
+            {
+              "label": "@karhacter",
+              "url": "https://x.com/karhacter/status/2127609251535405076"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Politik",
-          "headline": "Spanien Neuwahl, Vox als Königsmacher",
-          "paragraphs": [
-            "Eine X-Nachrichtenzusammenfassung sagt, Spanien wählt in einer Neuwahl, wobei die rechtsextreme Vox als möglicher Königsmacher gilt."
-          ],
-          "highlightParagraph": null,
-          "trend": "Election summaries on X",
-          "sources": [
+              "text": "@venkateshprasad",
+              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
+            },
             {
-              "label": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2127031371042300355"
-            }
-          ],
-          "sourcePosts": [
+              "id": "104-1",
+              "text": "@sanjaymanjrekar",
+              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
+            },
             {
-              "id": "105-0",
-              "text": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2127031371042300355"
+              "id": "104-2",
+              "text": "@karhacter",
+              "url": "https://x.com/karhacter/status/2127609251535405076"
             }
           ]
         }
@@ -449,148 +413,136 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-11-30T06:47:08.572Z",
+      "updatedAt": "2026-12-01T06:45:00.135Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Multiple unverified reports",
-        "Official claims on X",
-        "Seismic reports shared",
-        "Crash details circulating",
-        "Election summaries on X"
+        "Disputed",
+        "Reported",
+        "Unverified",
+        "Debated"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Conflicto",
-          "headline": "Ataques en Myanmar matan a decenas en boda",
+          "category": "Asia",
+          "headline": "Japón dividido por respuesta en estación",
           "paragraphs": [
-            "Publicaciones en X informan de ataques aéreos que mataron al menos a 21 en un salón de bodas en Shan y unos 20 en una escuela en Magway. Cifras de rescate y oposición.",
-            "Las publicaciones señalan que las cifras carecen de verificación independiente."
+            "NHK dijo que un ministro pide puertas de andén tras un incidente en Bakurocho.",
+            "Un legislador respondió que hay que endurecer los controles de llegada desde China. Estos posts no aclaran lo ocurrido."
           ],
-          "highlightParagraph": 0,
-          "trend": "Multiple unverified reports",
+          "highlightParagraph": 1,
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "label": "@hezuruy",
+              "url": "https://x.com/hezuruy/status/2127640045595353575"
             },
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
-            },
-            {
-              "label": "@Tanvir95442",
-              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
+              "label": "@nhk_news",
+              "url": "https://x.com/nhk_news/status/2127617956796616714"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "text": "@hezuruy",
+              "url": "https://x.com/hezuruy/status/2127640045595353575"
             },
             {
               "id": "101-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
-            },
-            {
-              "id": "101-2",
-              "text": "@Tanvir95442",
-              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
+              "text": "@nhk_news",
+              "url": "https://x.com/nhk_news/status/2127617956796616714"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Seguridad",
-          "headline": "Explosión escolar en Afganistán mata a 10",
+          "category": "Deporte",
+          "headline": "Club lamenta muerte de un aficionado",
           "paragraphs": [
-            "Una publicación en X cita a funcionarios: una explosión en una escuela de Kunar mató a 10 e hirió a 110, en su mayoría niños."
+            "Galatasaray dijo que el hincha del Besiktas Harun Gurel murió tras un infarto en el estadio Tuprash.",
+            "El club expresó condolencias a su familia, allegados y la comunidad del Besiktas."
           ],
           "highlightParagraph": 0,
-          "trend": "Official claims on X",
+          "trend": "Reported",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "label": "@GalatasaraySK",
+              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "text": "@GalatasaraySK",
+              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Natural",
-          "headline": "Sismo mag 5 sacude Los Ángeles",
+          "category": "Política",
+          "headline": "Afirmación no verificada sobre un diputado",
           "paragraphs": [
-            "Publicaciones en X describen un terremoto de magnitud 5 en Los Ángeles, el más fuerte en 12 años, sin heridos graves reportados."
+            "Un usuario afirmó que un diputado del Congreso chocó camino al aeropuerto y está hospitalizado.",
+            "El mismo post alegó que las autoridades impiden visitas para asegurar votos. Es una afirmación no verificada."
           ],
-          "highlightParagraph": 0,
-          "trend": "Seismic reports shared",
+          "highlightParagraph": 1,
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "label": "@abhijeet_dipke",
+              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "text": "@abhijeet_dipke",
+              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Accidente",
-          "headline": "Choque de bus en Honduras mata al menos a nueve",
+          "category": "Deporte",
+          "headline": "La mala racha de India abre disputa",
           "paragraphs": [
-            "Una publicación en X informa al menos nueve muertos y 28 heridos tras caer un bus de Tegucigalpa a un barranco. Circunstancias en investigación."
+            "Exjugadores dijeron que los resultados de India en Tests son pobres y que la dirección lo niega.",
+            "Un informe citado dijo que el entrenador Gambhir desestimó a algunos comentaristas. Son versiones opuestas, no confirmadas aquí."
           ],
-          "highlightParagraph": 0,
-          "trend": "Crash details circulating",
+          "highlightParagraph": 1,
+          "trend": "Debated",
           "sources": [
             {
-              "label": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "label": "@venkateshprasad",
+              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
+            },
+            {
+              "label": "@sanjaymanjrekar",
+              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
+            },
+            {
+              "label": "@karhacter",
+              "url": "https://x.com/karhacter/status/2127609251535405076"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Política",
-          "headline": "Elección anticipada en España, Vox como árbitro",
-          "paragraphs": [
-            "Un resumen de noticias en X dice que España vota en una elección anticipada con la ultraderecha Vox como posible árbitro."
-          ],
-          "highlightParagraph": null,
-          "trend": "Election summaries on X",
-          "sources": [
+              "text": "@venkateshprasad",
+              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
+            },
             {
-              "label": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2127031371042300355"
-            }
-          ],
-          "sourcePosts": [
+              "id": "104-1",
+              "text": "@sanjaymanjrekar",
+              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
+            },
             {
-              "id": "105-0",
-              "text": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2127031371042300355"
+              "id": "104-2",
+              "text": "@karhacter",
+              "url": "https://x.com/karhacter/status/2127609251535405076"
             }
           ]
         }
@@ -598,148 +550,136 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-11-30T06:47:08.572Z",
+      "updatedAt": "2026-12-01T06:45:00.135Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Multiple unverified reports",
-        "Official claims on X",
-        "Seismic reports shared",
-        "Crash details circulating",
-        "Election summaries on X"
+        "Disputed",
+        "Reported",
+        "Unverified",
+        "Debated"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Conflit",
-          "headline": "Frappes au Myanmar tuent des dizaines",
+          "category": "Asie",
+          "headline": "Le Japon divisé sur la réponse en gare",
           "paragraphs": [
-            "Des posts sur X rapportent des frappes aériennes ayant tué au moins 21 dans une salle de mariage au Shan et environ 20 dans une école à Magway. Chiffres de secours et opposition.",
-            "Les posts notent que les chiffres manquent de vérification indépendante."
+            "NHK a indiqué qu'un ministre veut des portes de quai après un incident à Bakurocho.",
+            "Un élu a répondu qu'il faut durcir les contrôles des arrivées depuis la Chine. Ces posts n'établissent pas les faits."
           ],
-          "highlightParagraph": 0,
-          "trend": "Multiple unverified reports",
+          "highlightParagraph": 1,
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "label": "@hezuruy",
+              "url": "https://x.com/hezuruy/status/2127640045595353575"
             },
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
-            },
-            {
-              "label": "@Tanvir95442",
-              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
+              "label": "@nhk_news",
+              "url": "https://x.com/nhk_news/status/2127617956796616714"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "text": "@hezuruy",
+              "url": "https://x.com/hezuruy/status/2127640045595353575"
             },
             {
               "id": "101-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
-            },
-            {
-              "id": "101-2",
-              "text": "@Tanvir95442",
-              "url": "https://x.com/Tanvir95442/status/2126991380211720484"
+              "text": "@nhk_news",
+              "url": "https://x.com/nhk_news/status/2127617956796616714"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Sécurité",
-          "headline": "Explosion d'école en Afghanistan tue 10",
+          "category": "Sport",
+          "headline": "Un club pleure un supporter mort",
           "paragraphs": [
-            "Un post sur X cite des responsables : une explosion dans une école du Kunar a tué 10 et blessé 110, surtout des enfants."
+            "Galatasaray a indiqué que le supporter du Besiktas Harun Gurel est mort d'une crise cardiaque au stade Tuprash.",
+            "Le club a présenté ses condoléances à sa famille, ses proches et la communauté du Besiktas."
           ],
           "highlightParagraph": 0,
-          "trend": "Official claims on X",
+          "trend": "Reported",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "label": "@GalatasaraySK",
+              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "text": "@GalatasaraySK",
+              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Naturel",
-          "headline": "Séisme mag 5 secoue Los Angeles",
+          "category": "Politique",
+          "headline": "Allégation non vérifiée sur un député",
           "paragraphs": [
-            "Des posts sur X décrivent un séisme de magnitude 5 à Los Angeles, le plus fort en 12 ans, sans blessures majeures signalées."
+            "Un utilisateur a affirmé qu'un député du Congrès a eu un accident vers l'aéroport et est hospitalisé.",
+            "Le même post allègue que les autorités bloquent les visites pour obtenir des voix. C'est non vérifié, pas un fait établi."
           ],
-          "highlightParagraph": 0,
-          "trend": "Seismic reports shared",
+          "highlightParagraph": 1,
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "label": "@abhijeet_dipke",
+              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2126871616663539883"
+              "text": "@abhijeet_dipke",
+              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Accident",
-          "headline": "Accident de bus au Honduras tue au moins neuf",
+          "category": "Sport",
+          "headline": "Le creux de l'Inde en Test divise",
           "paragraphs": [
-            "Un post sur X rapporte au moins neuf morts et 28 blessés après qu'un bus de Tegucigalpa est tombé dans un ravin. Circonstances sous enquête."
+            "D'anciens joueurs ont écrit que les résultats de l'Inde en Test sont faibles et que la direction nie.",
+            "Un compte cité a dit que l'entraîneur Gambhir a écarté certains commentateurs. Ce sont des versions opposées, non confirmées ici."
           ],
-          "highlightParagraph": 0,
-          "trend": "Crash details circulating",
+          "highlightParagraph": 1,
+          "trend": "Debated",
           "sources": [
             {
-              "label": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
+              "label": "@venkateshprasad",
+              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
+            },
+            {
+              "label": "@sanjaymanjrekar",
+              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
+            },
+            {
+              "label": "@karhacter",
+              "url": "https://x.com/karhacter/status/2127609251535405076"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@RamEliBrandts",
-              "url": "https://x.com/RamEliBrandts/status/2127040336664883591"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Politique",
-          "headline": "Élection anticipée en Espagne, Vox faiseur de roi",
-          "paragraphs": [
-            "Un résumé d'actualités sur X indique que l'Espagne vote lors d'une élection anticipée, l'extrême droite Vox pouvant faire le roi."
-          ],
-          "highlightParagraph": null,
-          "trend": "Election summaries on X",
-          "sources": [
+              "text": "@venkateshprasad",
+              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
+            },
             {
-              "label": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2127031371042300355"
-            }
-          ],
-          "sourcePosts": [
+              "id": "104-1",
+              "text": "@sanjaymanjrekar",
+              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
+            },
             {
-              "id": "105-0",
-              "text": "@News_v2_App",
-              "url": "https://x.com/News_v2_App/status/2127031371042300355"
+              "id": "104-2",
+              "text": "@karhacter",
+              "url": "https://x.com/karhacter/status/2127609251535405076"
             }
           ]
         }
