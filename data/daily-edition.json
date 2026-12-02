@@ -1,137 +1,128 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-01T06:45:00.135Z",
+      "updatedAt": "2026-12-02T06:43:57.500Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Disputed",
-        "Reported",
-        "Unverified",
-        "Debated"
+        "Heated",
+        "Political",
+        "Regional",
+        "Tribute"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Asia",
-          "headline": "Japan posts split on station response",
+          "category": "Crime",
+          "headline": "X users dispute Japan station killing reports",
           "paragraphs": [
-            "NHK said a minister wants platform doors after a Bakurocho station incident.",
-            "A lawmaker replied that checks on arrivals from China should be tightened instead. These posts do not establish what occurred."
+            "Users claim TV called a Bakurocho push an accident or fall. They say the Chinese suspect admitted intent to kill a woman.",
+            "Posts tie it to immigration policy. These are unverified claims on X, not official findings."
           ],
-          "highlightParagraph": 1,
-          "trend": "Disputed",
+          "highlightParagraph": 0,
+          "trend": "Heated",
           "sources": [
             {
-              "label": "@hezuruy",
-              "url": "https://x.com/hezuruy/status/2127640045595353575"
+              "label": "Hashimoto post",
+              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
             },
             {
-              "label": "@nhk_news",
-              "url": "https://x.com/nhk_news/status/2127617956796616714"
+              "label": "Kawai post",
+              "url": "https://x.com/migikatakawai/status/2128010187466543570"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@hezuruy",
-              "url": "https://x.com/hezuruy/status/2127640045595353575"
+              "text": "Hashimoto post",
+              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
             },
             {
               "id": "101-1",
-              "text": "@nhk_news",
-              "url": "https://x.com/nhk_news/status/2127617956796616714"
+              "text": "Kawai post",
+              "url": "https://x.com/migikatakawai/status/2128010187466543570"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Sport",
-          "headline": "Club mourns fan who died at stadium",
+          "category": "Politics",
+          "headline": "Golan vows action after Nazareth killing",
           "paragraphs": [
-            "Galatasaray said Besiktas supporter Harun Gurel died after a heart attack at Tuprash Stadium.",
-            "The club offered condolences to his family, friends and the Besiktas community."
+            "Yair Golan said a man about 50 was murdered in Nazareth at dawn. He blamed long government neglect of Arab citizens' safety.",
+            "He pledged to break crime groups and urged a new government now. Related posts call to remove Netanyahu."
           ],
           "highlightParagraph": 0,
-          "trend": "Reported",
+          "trend": "Political",
           "sources": [
             {
-              "label": "@GalatasaraySK",
-              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
+              "label": "Golan post",
+              "url": "https://x.com/YairGolan1/status/2128009189435813915"
+            },
+            {
+              "label": "Ben Shitrit post",
+              "url": "https://x.com/Rafielroei/status/2128006276172918992"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@GalatasaraySK",
-              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
+              "text": "Golan post",
+              "url": "https://x.com/YairGolan1/status/2128009189435813915"
+            },
+            {
+              "id": "102-1",
+              "text": "Ben Shitrit post",
+              "url": "https://x.com/Rafielroei/status/2128006276172918992"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politics",
-          "headline": "Unverified claim about injured Indian MP",
+          "category": "Elections",
+          "headline": "Account claims BJP sweep in Tripura polls",
           "paragraphs": [
-            "A user claimed a Congress MP crashed en route to the airport and is in hospital.",
-            "The same post alleged officials are blocking visitors to secure numbers. This is an unverified claim, not established fact."
+            "A news account posted local body trends: BJP at 298 of 307 seats counted in Tripura. Congress and Left were far behind.",
+            "It called the result a clean sweep. Official confirmation was not shown in the thread."
           ],
-          "highlightParagraph": 1,
-          "trend": "Unverified",
+          "highlightParagraph": 0,
+          "trend": "Regional",
           "sources": [
             {
-              "label": "@abhijeet_dipke",
-              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
+              "label": "News Algebra post",
+              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@abhijeet_dipke",
-              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
+              "text": "News Algebra post",
+              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Sport",
-          "headline": "India Test slump sparks coaching row",
+          "category": "Culture",
+          "headline": "Radio counselor Kato Taizo mourned on X",
           "paragraphs": [
-            "Former players said India's Test results are poor and that management is in denial.",
-            "A quoted report said coach Gambhir dismissed some commentators. These are competing claims, not confirmed here."
+            "Politician Kitamura Haruo noted the death of Kato Taizo. He praised the counselor's clear advice on a phone life-consultation show.",
+            "Fans recalled his insights. Posts gave no cause of death."
           ],
           "highlightParagraph": 1,
-          "trend": "Debated",
+          "trend": "Tribute",
           "sources": [
             {
-              "label": "@venkateshprasad",
-              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
-            },
-            {
-              "label": "@sanjaymanjrekar",
-              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
-            },
-            {
-              "label": "@karhacter",
-              "url": "https://x.com/karhacter/status/2127609251535405076"
+              "label": "Kitamura post",
+              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@venkateshprasad",
-              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
-            },
-            {
-              "id": "104-1",
-              "text": "@sanjaymanjrekar",
-              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
-            },
-            {
-              "id": "104-2",
-              "text": "@karhacter",
-              "url": "https://x.com/karhacter/status/2127609251535405076"
+              "text": "Kitamura post",
+              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
             }
           ]
         }
@@ -139,136 +130,127 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-01T06:45:00.135Z",
+      "updatedAt": "2026-12-02T06:43:57.500Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Disputed",
-        "Reported",
-        "Unverified",
-        "Debated"
+        "Heated",
+        "Political",
+        "Regional",
+        "Tribute"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Asien",
-          "headline": "Japan oenig om stationssvar",
+          "category": "Brott",
+          "headline": "X-användare ifrågasätter Japan-mordrapporter",
           "paragraphs": [
-            "NHK uppgav att en minister vill ha plattformsdörrar efter en incident vid Bakurocho.",
-            "En lagstiftare svarade att kontroller av inresor från Kina bör skärpas i stället. Inläggen visar inte vad som hände."
+            "Användare hävdar att TV kallade en knuff i Bakurocho för olycka eller fall. De säger att den kinesiske misstänkte erkände avsikt att döda en kvinna.",
+            "Inlägg kopplar det till invandringspolitik. Detta är overifierade påståenden på X, inte officiella slutsatser."
           ],
-          "highlightParagraph": 1,
-          "trend": "Disputed",
+          "highlightParagraph": 0,
+          "trend": "Heated",
           "sources": [
             {
-              "label": "@hezuruy",
-              "url": "https://x.com/hezuruy/status/2127640045595353575"
+              "label": "Hashimoto post",
+              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
             },
             {
-              "label": "@nhk_news",
-              "url": "https://x.com/nhk_news/status/2127617956796616714"
+              "label": "Kawai post",
+              "url": "https://x.com/migikatakawai/status/2128010187466543570"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@hezuruy",
-              "url": "https://x.com/hezuruy/status/2127640045595353575"
+              "text": "Hashimoto post",
+              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
             },
             {
               "id": "101-1",
-              "text": "@nhk_news",
-              "url": "https://x.com/nhk_news/status/2127617956796616714"
+              "text": "Kawai post",
+              "url": "https://x.com/migikatakawai/status/2128010187466543570"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Sport",
-          "headline": "Klubb sörjer fan som dog på stadion",
+          "category": "Politik",
+          "headline": "Golan lovar åtgärder efter mord i Nasaret",
           "paragraphs": [
-            "Galatasaray uppgav att Besiktas-supportern Harun Gurel dog efter en hjärtattack på Tuprash Stadium.",
-            "Klubben framförde kondoleanser till familj, närstående och Besiktas-gemenskapen."
+            "Yair Golan sa att en man omkring 50 mördades i Nasaret i gryningen. Han skyllde på långvarig försummelse av arabiska medborgares säkerhet.",
+            "Han lovade att krossa kriminella grupper och uppmanade till ny regering nu. Relaterade inlägg kräver att Netanyahu avlägsnas."
           ],
           "highlightParagraph": 0,
-          "trend": "Reported",
+          "trend": "Political",
           "sources": [
             {
-              "label": "@GalatasaraySK",
-              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
+              "label": "Golan post",
+              "url": "https://x.com/YairGolan1/status/2128009189435813915"
+            },
+            {
+              "label": "Ben Shitrit post",
+              "url": "https://x.com/Rafielroei/status/2128006276172918992"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@GalatasaraySK",
-              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
+              "text": "Golan post",
+              "url": "https://x.com/YairGolan1/status/2128009189435813915"
+            },
+            {
+              "id": "102-1",
+              "text": "Ben Shitrit post",
+              "url": "https://x.com/Rafielroei/status/2128006276172918992"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politik",
-          "headline": "Obekräftat påstående om skadad MP",
+          "category": "Val",
+          "headline": "Konto hävdar BJP-seger i Tripura-val",
           "paragraphs": [
-            "En användare hävdade att en kongressledamot kraschade på väg till flygplatsen och ligger på sjukhus.",
-            "Samma inlägg påstod att myndigheter hindrar besök för att säkra röster. Det är ett obekräftat påstående, inte fastställt."
+            "Ett nyhetskonto publicerade lokala trender: BJP på 298 av 307 räknade platser i Tripura. Kongressen och vänstern låg långt efter.",
+            "Det kallade resultatet en ren svep. Officiell bekräftelse visades inte i tråden."
           ],
-          "highlightParagraph": 1,
-          "trend": "Unverified",
+          "highlightParagraph": 0,
+          "trend": "Regional",
           "sources": [
             {
-              "label": "@abhijeet_dipke",
-              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
+              "label": "News Algebra post",
+              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@abhijeet_dipke",
-              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
+              "text": "News Algebra post",
+              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Sport",
-          "headline": "Indiens testsvacka väcker tränartvist",
+          "category": "Kultur",
+          "headline": "Radiovärden Kato Taizo sörjs på X",
           "paragraphs": [
-            "Tidigare spelare skrev att Indiens testresultat är svaga och att ledningen förnekar problemen.",
-            "En citerad rapport sa att tränaren Gambhir avfärdade vissa kommentatorer. Det är motstridiga påståenden, inte bekräftat här."
+            "Politikern Kitamura Haruo noterade Kato Taizos död. Han berömde rådgivarens tydliga råd i ett telefonprogram om livsfrågor.",
+            "Fans mindes hans insikter. Inlägg angav ingen dödsorsak."
           ],
           "highlightParagraph": 1,
-          "trend": "Debated",
+          "trend": "Tribute",
           "sources": [
             {
-              "label": "@venkateshprasad",
-              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
-            },
-            {
-              "label": "@sanjaymanjrekar",
-              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
-            },
-            {
-              "label": "@karhacter",
-              "url": "https://x.com/karhacter/status/2127609251535405076"
+              "label": "Kitamura post",
+              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@venkateshprasad",
-              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
-            },
-            {
-              "id": "104-1",
-              "text": "@sanjaymanjrekar",
-              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
-            },
-            {
-              "id": "104-2",
-              "text": "@karhacter",
-              "url": "https://x.com/karhacter/status/2127609251535405076"
+              "text": "Kitamura post",
+              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
             }
           ]
         }
@@ -276,136 +258,127 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-01T06:45:00.135Z",
+      "updatedAt": "2026-12-02T06:43:57.500Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Disputed",
-        "Reported",
-        "Unverified",
-        "Debated"
+        "Heated",
+        "Political",
+        "Regional",
+        "Tribute"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Asien",
-          "headline": "Japan uneins über Bahnhofsreaktion",
+          "category": "Kriminalität",
+          "headline": "X-Nutzer bestreiten Japan-Bahnmordberichte",
           "paragraphs": [
-            "NHK berichtete, ein Minister wolle nach einem Vorfall in Bakurocho Bahnsteigtüren.",
-            "Ein Abgeordneter forderte stattdessen schärfere Kontrollen für Einreisen aus China. Die Posts klären den Hergang nicht."
+            "Nutzer behaupten, TV nannte einen Stoß in Bakurocho Unfall oder Sturz. Sie sagen, der chinesische Verdächtige gestand Tötungsabsicht.",
+            "Beiträge verknüpfen es mit Einwanderungspolitik. Das sind unbestätigte Behauptungen auf X, keine offiziellen Ergebnisse."
           ],
-          "highlightParagraph": 1,
-          "trend": "Disputed",
+          "highlightParagraph": 0,
+          "trend": "Heated",
           "sources": [
             {
-              "label": "@hezuruy",
-              "url": "https://x.com/hezuruy/status/2127640045595353575"
+              "label": "Hashimoto post",
+              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
             },
             {
-              "label": "@nhk_news",
-              "url": "https://x.com/nhk_news/status/2127617956796616714"
+              "label": "Kawai post",
+              "url": "https://x.com/migikatakawai/status/2128010187466543570"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@hezuruy",
-              "url": "https://x.com/hezuruy/status/2127640045595353575"
+              "text": "Hashimoto post",
+              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
             },
             {
               "id": "101-1",
-              "text": "@nhk_news",
-              "url": "https://x.com/nhk_news/status/2127617956796616714"
+              "text": "Kawai post",
+              "url": "https://x.com/migikatakawai/status/2128010187466543570"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Sport",
-          "headline": "Klub trauert um Fan-Tod im Stadion",
+          "category": "Politik",
+          "headline": "Golan gelobt Maßnahmen nach Mord in Nazareth",
           "paragraphs": [
-            "Galatasaray teilte mit, Besiktas-Fan Harun Gurel sei nach einem Herzinfarkt im Tuprash-Stadion gestorben.",
-            "Der Klub sprach Familie, Angehörigen und der Besiktas-Gemeinschaft sein Beileid aus."
+            "Yair Golan sagte, ein etwa 50-jähriger Mann wurde im Morgengrauen in Nazareth ermordet. Er machte lange Vernachlässigung der Sicherheit arabischer Bürger verantwortlich.",
+            "Er versprach, Verbrechergruppen zu zerschlagen, und drängte auf eine neue Regierung. Verwandte Posts fordern Netanyahus Absetzung."
           ],
           "highlightParagraph": 0,
-          "trend": "Reported",
+          "trend": "Political",
           "sources": [
             {
-              "label": "@GalatasaraySK",
-              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
+              "label": "Golan post",
+              "url": "https://x.com/YairGolan1/status/2128009189435813915"
+            },
+            {
+              "label": "Ben Shitrit post",
+              "url": "https://x.com/Rafielroei/status/2128006276172918992"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@GalatasaraySK",
-              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
+              "text": "Golan post",
+              "url": "https://x.com/YairGolan1/status/2128009189435813915"
+            },
+            {
+              "id": "102-1",
+              "text": "Ben Shitrit post",
+              "url": "https://x.com/Rafielroei/status/2128006276172918992"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politik",
-          "headline": "Ungeprüfte Behauptung zu verletztem MP",
+          "category": "Wahlen",
+          "headline": "Konto behauptet BJP-Sieg bei Tripura-Wahlen",
           "paragraphs": [
-            "Ein Nutzer behauptete, ein Congress-Abgeordneter sei auf dem Weg zum Flughafen verunglückt und liege im Krankenhaus.",
-            "Derselbe Post warf Behörden vor, Besuche zu blockieren, um Mehrheiten zu sichern. Das ist ungeprüft, keine Tatsache."
+            "Ein Nachrichtenkonto postete lokale Trends: BJP bei 298 von 307 gezählten Sitzen in Tripura. Kongress und Linke lagen weit zurück.",
+            "Es nannte das Ergebnis einen klaren Sweep. Offizielle Bestätigung fehlte im Thread."
           ],
-          "highlightParagraph": 1,
-          "trend": "Unverified",
+          "highlightParagraph": 0,
+          "trend": "Regional",
           "sources": [
             {
-              "label": "@abhijeet_dipke",
-              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
+              "label": "News Algebra post",
+              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@abhijeet_dipke",
-              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
+              "text": "News Algebra post",
+              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Sport",
-          "headline": "Indiens Testschwäche löst Streit aus",
+          "category": "Kultur",
+          "headline": "Radio-Berater Kato Taizo auf X betrauert",
           "paragraphs": [
-            "Ehemalige Spieler schrieben, Indiens Testergebnisse seien schwach und die Führung in Verleugnung.",
-            "Ein zitierter Bericht sagte, Trainer Gambhir habe manche Kommentatoren abgetan. Das sind widersprüchliche Angaben, hier nicht bestätigt."
+            "Politiker Kitamura Haruo vermeldete den Tod von Kato Taizo. Er lobte die klaren Ratschläge des Beraters in einer Telefon-Lebensberatung.",
+            "Fans erinnerten sich an seine Einsichten. Posts nannten keine Todesursache."
           ],
           "highlightParagraph": 1,
-          "trend": "Debated",
+          "trend": "Tribute",
           "sources": [
             {
-              "label": "@venkateshprasad",
-              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
-            },
-            {
-              "label": "@sanjaymanjrekar",
-              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
-            },
-            {
-              "label": "@karhacter",
-              "url": "https://x.com/karhacter/status/2127609251535405076"
+              "label": "Kitamura post",
+              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@venkateshprasad",
-              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
-            },
-            {
-              "id": "104-1",
-              "text": "@sanjaymanjrekar",
-              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
-            },
-            {
-              "id": "104-2",
-              "text": "@karhacter",
-              "url": "https://x.com/karhacter/status/2127609251535405076"
+              "text": "Kitamura post",
+              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
             }
           ]
         }
@@ -413,136 +386,127 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-01T06:45:00.135Z",
+      "updatedAt": "2026-12-02T06:43:57.500Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Disputed",
-        "Reported",
-        "Unverified",
-        "Debated"
+        "Heated",
+        "Political",
+        "Regional",
+        "Tribute"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Asia",
-          "headline": "Japón dividido por respuesta en estación",
+          "category": "Crimen",
+          "headline": "Usuarios de X disputan informes de asesinato en Japón",
           "paragraphs": [
-            "NHK dijo que un ministro pide puertas de andén tras un incidente en Bakurocho.",
-            "Un legislador respondió que hay que endurecer los controles de llegada desde China. Estos posts no aclaran lo ocurrido."
+            "Usuarios afirman que la TV llamó accidente o caída a un empujón en Bakurocho. Dicen que el sospechoso chino admitió intención de matar a una mujer.",
+            "Publicaciones lo ligan a política migratoria. Son afirmaciones no verificadas en X, no hallazgos oficiales."
           ],
-          "highlightParagraph": 1,
-          "trend": "Disputed",
+          "highlightParagraph": 0,
+          "trend": "Heated",
           "sources": [
             {
-              "label": "@hezuruy",
-              "url": "https://x.com/hezuruy/status/2127640045595353575"
+              "label": "Hashimoto post",
+              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
             },
             {
-              "label": "@nhk_news",
-              "url": "https://x.com/nhk_news/status/2127617956796616714"
+              "label": "Kawai post",
+              "url": "https://x.com/migikatakawai/status/2128010187466543570"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@hezuruy",
-              "url": "https://x.com/hezuruy/status/2127640045595353575"
+              "text": "Hashimoto post",
+              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
             },
             {
               "id": "101-1",
-              "text": "@nhk_news",
-              "url": "https://x.com/nhk_news/status/2127617956796616714"
+              "text": "Kawai post",
+              "url": "https://x.com/migikatakawai/status/2128010187466543570"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Deporte",
-          "headline": "Club lamenta muerte de un aficionado",
+          "category": "Política",
+          "headline": "Golan promete acción tras asesinato en Nazaret",
           "paragraphs": [
-            "Galatasaray dijo que el hincha del Besiktas Harun Gurel murió tras un infarto en el estadio Tuprash.",
-            "El club expresó condolencias a su familia, allegados y la comunidad del Besiktas."
+            "Yair Golan dijo que un hombre de unos 50 años fue asesinado en Nazaret al amanecer. Culpo a años de descuido gubernamental de la seguridad de ciudadanos árabes.",
+            "Prometió desmantelar grupos criminales y urgió un nuevo gobierno ya. Posts relacionados piden destituir a Netanyahu."
           ],
           "highlightParagraph": 0,
-          "trend": "Reported",
+          "trend": "Political",
           "sources": [
             {
-              "label": "@GalatasaraySK",
-              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
+              "label": "Golan post",
+              "url": "https://x.com/YairGolan1/status/2128009189435813915"
+            },
+            {
+              "label": "Ben Shitrit post",
+              "url": "https://x.com/Rafielroei/status/2128006276172918992"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@GalatasaraySK",
-              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
+              "text": "Golan post",
+              "url": "https://x.com/YairGolan1/status/2128009189435813915"
+            },
+            {
+              "id": "102-1",
+              "text": "Ben Shitrit post",
+              "url": "https://x.com/Rafielroei/status/2128006276172918992"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Política",
-          "headline": "Afirmación no verificada sobre un diputado",
+          "category": "Elecciones",
+          "headline": "Cuenta afirma barrida del BJP en Tripura",
           "paragraphs": [
-            "Un usuario afirmó que un diputado del Congreso chocó camino al aeropuerto y está hospitalizado.",
-            "El mismo post alegó que las autoridades impiden visitas para asegurar votos. Es una afirmación no verificada."
+            "Una cuenta de noticias publicó tendencias locales: BJP en 298 de 307 escaños contados en Tripura. Congreso e izquierda muy atrás.",
+            "Lo llamó barrida limpia. No se mostró confirmación oficial en el hilo."
           ],
-          "highlightParagraph": 1,
-          "trend": "Unverified",
+          "highlightParagraph": 0,
+          "trend": "Regional",
           "sources": [
             {
-              "label": "@abhijeet_dipke",
-              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
+              "label": "News Algebra post",
+              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@abhijeet_dipke",
-              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
+              "text": "News Algebra post",
+              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Deporte",
-          "headline": "La mala racha de India abre disputa",
+          "category": "Cultura",
+          "headline": "Consejero de radio Kato Taizo llorado en X",
           "paragraphs": [
-            "Exjugadores dijeron que los resultados de India en Tests son pobres y que la dirección lo niega.",
-            "Un informe citado dijo que el entrenador Gambhir desestimó a algunos comentaristas. Son versiones opuestas, no confirmadas aquí."
+            "El político Kitamura Haruo señaló la muerte de Kato Taizo. Elogió los consejos claros del consejero en un programa telefónico de vida.",
+            "Fans recordaron sus ideas. Los posts no dieron causa de muerte."
           ],
           "highlightParagraph": 1,
-          "trend": "Debated",
+          "trend": "Tribute",
           "sources": [
             {
-              "label": "@venkateshprasad",
-              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
-            },
-            {
-              "label": "@sanjaymanjrekar",
-              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
-            },
-            {
-              "label": "@karhacter",
-              "url": "https://x.com/karhacter/status/2127609251535405076"
+              "label": "Kitamura post",
+              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@venkateshprasad",
-              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
-            },
-            {
-              "id": "104-1",
-              "text": "@sanjaymanjrekar",
-              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
-            },
-            {
-              "id": "104-2",
-              "text": "@karhacter",
-              "url": "https://x.com/karhacter/status/2127609251535405076"
+              "text": "Kitamura post",
+              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
             }
           ]
         }
@@ -550,136 +514,127 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-01T06:45:00.135Z",
+      "updatedAt": "2026-12-02T06:43:57.500Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Disputed",
-        "Reported",
-        "Unverified",
-        "Debated"
+        "Heated",
+        "Political",
+        "Regional",
+        "Tribute"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Asie",
-          "headline": "Le Japon divisé sur la réponse en gare",
+          "category": "Crime",
+          "headline": "Utilisateurs X contestent rapports meurtre Japon",
           "paragraphs": [
-            "NHK a indiqué qu'un ministre veut des portes de quai après un incident à Bakurocho.",
-            "Un élu a répondu qu'il faut durcir les contrôles des arrivées depuis la Chine. Ces posts n'établissent pas les faits."
+            "Des utilisateurs affirment que la TV a qualifié une poussée à Bakurocho d'accident ou de chute. Ils disent que le suspect chinois a admis vouloir tuer une femme.",
+            "Des posts le lient à la politique migratoire. Ce sont des allégations non vérifiées sur X, pas des conclusions officielles."
           ],
-          "highlightParagraph": 1,
-          "trend": "Disputed",
+          "highlightParagraph": 0,
+          "trend": "Heated",
           "sources": [
             {
-              "label": "@hezuruy",
-              "url": "https://x.com/hezuruy/status/2127640045595353575"
+              "label": "Hashimoto post",
+              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
             },
             {
-              "label": "@nhk_news",
-              "url": "https://x.com/nhk_news/status/2127617956796616714"
+              "label": "Kawai post",
+              "url": "https://x.com/migikatakawai/status/2128010187466543570"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@hezuruy",
-              "url": "https://x.com/hezuruy/status/2127640045595353575"
+              "text": "Hashimoto post",
+              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
             },
             {
               "id": "101-1",
-              "text": "@nhk_news",
-              "url": "https://x.com/nhk_news/status/2127617956796616714"
+              "text": "Kawai post",
+              "url": "https://x.com/migikatakawai/status/2128010187466543570"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Sport",
-          "headline": "Un club pleure un supporter mort",
+          "category": "Politique",
+          "headline": "Golan promet action après meurtre à Nazareth",
           "paragraphs": [
-            "Galatasaray a indiqué que le supporter du Besiktas Harun Gurel est mort d'une crise cardiaque au stade Tuprash.",
-            "Le club a présenté ses condoléances à sa famille, ses proches et la communauté du Besiktas."
+            "Yair Golan a dit qu'un homme d'environ 50 ans a été assassiné à Nazareth à l'aube. Il a blâmé une longue négligence de la sécurité des citoyens arabes.",
+            "Il a promis de démanteler les groupes criminels et a appelé à un nouveau gouvernement. Des posts liés demandent le départ de Netanyahou."
           ],
           "highlightParagraph": 0,
-          "trend": "Reported",
+          "trend": "Political",
           "sources": [
             {
-              "label": "@GalatasaraySK",
-              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
+              "label": "Golan post",
+              "url": "https://x.com/YairGolan1/status/2128009189435813915"
+            },
+            {
+              "label": "Ben Shitrit post",
+              "url": "https://x.com/Rafielroei/status/2128006276172918992"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@GalatasaraySK",
-              "url": "https://x.com/GalatasaraySK/status/2127642585766498748"
+              "text": "Golan post",
+              "url": "https://x.com/YairGolan1/status/2128009189435813915"
+            },
+            {
+              "id": "102-1",
+              "text": "Ben Shitrit post",
+              "url": "https://x.com/Rafielroei/status/2128006276172918992"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politique",
-          "headline": "Allégation non vérifiée sur un député",
+          "category": "Élections",
+          "headline": "Compte affirme razzia BJP aux polls Tripura",
           "paragraphs": [
-            "Un utilisateur a affirmé qu'un député du Congrès a eu un accident vers l'aéroport et est hospitalisé.",
-            "Le même post allègue que les autorités bloquent les visites pour obtenir des voix. C'est non vérifié, pas un fait établi."
+            "Un compte d'info a posté des tendances locales : BJP à 298 sur 307 sièges comptés au Tripura. Congrès et gauche loin derrière.",
+            "Il a appelé cela un balayage net. Aucune confirmation officielle dans le fil."
           ],
-          "highlightParagraph": 1,
-          "trend": "Unverified",
+          "highlightParagraph": 0,
+          "trend": "Regional",
           "sources": [
             {
-              "label": "@abhijeet_dipke",
-              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
+              "label": "News Algebra post",
+              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@abhijeet_dipke",
-              "url": "https://x.com/abhijeet_dipke/status/2127637273487507539"
+              "text": "News Algebra post",
+              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Sport",
-          "headline": "Le creux de l'Inde en Test divise",
+          "category": "Culture",
+          "headline": "Conseiller radio Kato Taizo pleuré sur X",
           "paragraphs": [
-            "D'anciens joueurs ont écrit que les résultats de l'Inde en Test sont faibles et que la direction nie.",
-            "Un compte cité a dit que l'entraîneur Gambhir a écarté certains commentateurs. Ce sont des versions opposées, non confirmées ici."
+            "Le politicien Kitamura Haruo a noté la mort de Kato Taizo. Il a loué les conseils clairs du conseiller dans une émission téléphonique de vie.",
+            "Des fans ont rappelé ses idées. Les posts n'ont donné aucune cause de décès."
           ],
           "highlightParagraph": 1,
-          "trend": "Debated",
+          "trend": "Tribute",
           "sources": [
             {
-              "label": "@venkateshprasad",
-              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
-            },
-            {
-              "label": "@sanjaymanjrekar",
-              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
-            },
-            {
-              "label": "@karhacter",
-              "url": "https://x.com/karhacter/status/2127609251535405076"
+              "label": "Kitamura post",
+              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@venkateshprasad",
-              "url": "https://x.com/venkateshprasad/status/2127632882550309018"
-            },
-            {
-              "id": "104-1",
-              "text": "@sanjaymanjrekar",
-              "url": "https://x.com/sanjaymanjrekar/status/2127638861555892386"
-            },
-            {
-              "id": "104-2",
-              "text": "@karhacter",
-              "url": "https://x.com/karhacter/status/2127609251535405076"
+              "text": "Kitamura post",
+              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
             }
           ]
         }
