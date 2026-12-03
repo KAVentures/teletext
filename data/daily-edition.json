@@ -1,128 +1,160 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-02T06:43:57.500Z",
+      "updatedAt": "2026-12-03T06:45:33.171Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Heated",
-        "Political",
-        "Regional",
-        "Tribute"
+        "Watch",
+        "Trade watch",
+        "Policy watch",
+        "Disputed claims",
+        "Unverified claim",
+        "Talks watch"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Crime",
-          "headline": "X users dispute Japan station killing reports",
+          "category": "Climate",
+          "headline": "El Nino tied to droughts and floods",
           "paragraphs": [
-            "Users claim TV called a Bakurocho push an accident or fall. They say the Chinese suspect admitted intent to kill a woman.",
-            "Posts tie it to immigration policy. These are unverified claims on X, not official findings."
+            "GZERO Media says El Nino is in force, with severe droughts and floods across the world.",
+            "The account lists this among items it is watching. It is a claim on X, not confirmed here."
           ],
           "highlightParagraph": 0,
-          "trend": "Heated",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "Hashimoto post",
-              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
-            },
-            {
-              "label": "Kawai post",
-              "url": "https://x.com/migikatakawai/status/2128010187466543570"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Hashimoto post",
-              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
-            },
-            {
-              "id": "101-1",
-              "text": "Kawai post",
-              "url": "https://x.com/migikatakawai/status/2128010187466543570"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politics",
-          "headline": "Golan vows action after Nazareth killing",
+          "category": "Trade",
+          "headline": "Brazil said to eye deal outside bloc",
           "paragraphs": [
-            "Yair Golan said a man about 50 was murdered in Nazareth at dawn. He blamed long government neglect of Arab citizens' safety.",
-            "He pledged to break crime groups and urged a new government now. Related posts call to remove Netanyahu."
+            "GZERO Media says Brazil is considering a bilateral trade deal that would break Mercosur unity.",
+            "No official text or reply is in the post. Treat it as an X watch item, not a settled fact."
           ],
           "highlightParagraph": 0,
-          "trend": "Political",
+          "trend": "Trade watch",
           "sources": [
             {
-              "label": "Golan post",
-              "url": "https://x.com/YairGolan1/status/2128009189435813915"
-            },
-            {
-              "label": "Ben Shitrit post",
-              "url": "https://x.com/Rafielroei/status/2128006276172918992"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Golan post",
-              "url": "https://x.com/YairGolan1/status/2128009189435813915"
-            },
-            {
-              "id": "102-1",
-              "text": "Ben Shitrit post",
-              "url": "https://x.com/Rafielroei/status/2128006276172918992"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Elections",
-          "headline": "Account claims BJP sweep in Tripura polls",
+          "category": "Africa",
+          "headline": "Zimbabwe bill targets Russia fighters",
           "paragraphs": [
-            "A news account posted local body trends: BJP at 298 of 307 seats counted in Tripura. Congress and Left were far behind.",
-            "It called the result a clean sweep. Official confirmation was not shown in the thread."
+            "GZERO Media says Zimbabwe proposes a law to deter citizens from going to fight for Russia.",
+            "The post gives no bill text or vote date. It is a reported proposal on X, not a confirmed statute."
           ],
           "highlightParagraph": 0,
-          "trend": "Regional",
+          "trend": "Policy watch",
           "sources": [
             {
-              "label": "News Algebra post",
-              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "News Algebra post",
-              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Culture",
-          "headline": "Radio counselor Kato Taizo mourned on X",
+          "category": "Middle East",
+          "headline": "Posts cite UN findings on Lebanon",
           "paragraphs": [
-            "Politician Kitamura Haruo noted the death of Kato Taizo. He praised the counselor's clear advice on a phone life-consultation show.",
-            "Fans recalled his insights. Posts gave no cause of death."
+            "An X roundup says a UN report found reasonable grounds that Israel committed war crimes in Lebanon, and that suspected settlers attacked three Christian sites in the West Bank.",
+            "Those lines are the account's claims. They are not verified in this bulletin."
           ],
-          "highlightParagraph": 1,
-          "trend": "Tribute",
+          "highlightParagraph": 0,
+          "trend": "Disputed claims",
           "sources": [
             {
-              "label": "Kitamura post",
-              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
+              "label": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Kitamura post",
-              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
+              "text": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Europe",
+          "headline": "Posts claim Russian strike hit Kyiv",
+          "paragraphs": [
+            "The same X roundup says a large Russian missile and drone assault killed six and damaged the British ambassador's residence in Kyiv.",
+            "Casualty and damage figures are that account's claim. They are not established here."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Unverified claim",
+          "sources": [
+            {
+              "label": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Diplomacy",
+          "headline": "Posts say Ukraine talks made progress",
+          "paragraphs": [
+            "One X user says a US envoy reports progress in Ukraine peace talks, while some US lawmakers remain sceptical.",
+            "The post cites no primary document. Progress is a claim, and the scepticism is also only as stated there."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Talks watch",
+          "sources": [
+            {
+              "label": "Post on X",
+              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "Post on X",
+              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
             }
           ]
         }
@@ -130,127 +162,159 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-02T06:43:57.500Z",
+      "updatedAt": "2026-12-03T06:45:33.171Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Heated",
-        "Political",
-        "Regional",
-        "Tribute"
+        "Watch",
+        "Trade watch",
+        "Policy watch",
+        "Disputed claims",
+        "Unverified claim",
+        "Talks watch"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Brott",
-          "headline": "X-användare ifrågasätter Japan-mordrapporter",
+          "category": "Klimat",
+          "headline": "El Niño kopplas till torka och flod",
           "paragraphs": [
-            "Användare hävdar att TV kallade en knuff i Bakurocho för olycka eller fall. De säger att den kinesiske misstänkte erkände avsikt att döda en kvinna.",
-            "Inlägg kopplar det till invandringspolitik. Detta är overifierade påståenden på X, inte officiella slutsatser."
+            "GZERO Media skriver att El Niño är i kraft, med svåra torkor och översvämningar i världen.",
+            "Kontot listar det bland dagens bevakning. Det är ett påstående på X, inte bekräftat här."
           ],
           "highlightParagraph": 0,
-          "trend": "Heated",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "Hashimoto post",
-              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
-            },
-            {
-              "label": "Kawai post",
-              "url": "https://x.com/migikatakawai/status/2128010187466543570"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Hashimoto post",
-              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
-            },
-            {
-              "id": "101-1",
-              "text": "Kawai post",
-              "url": "https://x.com/migikatakawai/status/2128010187466543570"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politik",
-          "headline": "Golan lovar åtgärder efter mord i Nasaret",
+          "category": "Handel",
+          "headline": "Brasilien sägs söka avtal utanför block",
           "paragraphs": [
-            "Yair Golan sa att en man omkring 50 mördades i Nasaret i gryningen. Han skyllde på långvarig försummelse av arabiska medborgares säkerhet.",
-            "Han lovade att krossa kriminella grupper och uppmanade till ny regering nu. Relaterade inlägg kräver att Netanyahu avlägsnas."
+            "GZERO Media skriver att Brasilien överväger ett bilateralt handelsavtal som bryter Mercosur-enhet.",
+            "Inlägget har ingen officiell text. Se det som bevakning på X, inte som fastställt faktum."
           ],
           "highlightParagraph": 0,
-          "trend": "Political",
+          "trend": "Trade watch",
           "sources": [
             {
-              "label": "Golan post",
-              "url": "https://x.com/YairGolan1/status/2128009189435813915"
-            },
-            {
-              "label": "Ben Shitrit post",
-              "url": "https://x.com/Rafielroei/status/2128006276172918992"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Golan post",
-              "url": "https://x.com/YairGolan1/status/2128009189435813915"
-            },
-            {
-              "id": "102-1",
-              "text": "Ben Shitrit post",
-              "url": "https://x.com/Rafielroei/status/2128006276172918992"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Val",
-          "headline": "Konto hävdar BJP-seger i Tripura-val",
+          "category": "Afrika",
+          "headline": "Zimbabwe-lag ska avskräcka Ryssland-strid",
           "paragraphs": [
-            "Ett nyhetskonto publicerade lokala trender: BJP på 298 av 307 räknade platser i Tripura. Kongressen och vänstern låg långt efter.",
-            "Det kallade resultatet en ren svep. Officiell bekräftelse visades inte i tråden."
+            "GZERO Media skriver att Zimbabwe föreslår en lag för att avskräcka medborgare från att strida för Ryssland.",
+            "Inlägget saknar lagtext och datum. Det är ett förslag på X, inte en bekräftad lag."
           ],
           "highlightParagraph": 0,
-          "trend": "Regional",
+          "trend": "Policy watch",
           "sources": [
             {
-              "label": "News Algebra post",
-              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "News Algebra post",
-              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Kultur",
-          "headline": "Radiovärden Kato Taizo sörjs på X",
+          "category": "Mellanöstern",
+          "headline": "Inlägg citerar FN-fynd om Libanon",
           "paragraphs": [
-            "Politikern Kitamura Haruo noterade Kato Taizos död. Han berömde rådgivarens tydliga råd i ett telefonprogram om livsfrågor.",
-            "Fans mindes hans insikter. Inlägg angav ingen dödsorsak."
+            "Ett X-inlägg säger att en FN-rapport fann skälig grund för att Israel begått krigsbrott i Libanon, och att misstänkta bosättare angripit tre kristna platser på Västbanken.",
+            "Det är kontots påståenden. De är inte verifierade i denna bulletin."
           ],
-          "highlightParagraph": 1,
-          "trend": "Tribute",
+          "highlightParagraph": 0,
+          "trend": "Disputed claims",
           "sources": [
             {
-              "label": "Kitamura post",
-              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
+              "label": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Kitamura post",
-              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
+              "text": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Europa",
+          "headline": "Inlägg påstår rysk attack mot Kiev",
+          "paragraphs": [
+            "Samma X-inlägg säger att en stor rysk robot- och drönarattack dödade sex och skadade den brittiska ambassadörens residens i Kiev.",
+            "Siffror och skador är kontots påstående. De är inte fastställda här."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Unverified claim",
+          "sources": [
+            {
+              "label": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Diplomati",
+          "headline": "Inlägg: framsteg i Ukraina-samtal",
+          "paragraphs": [
+            "En X-användare skriver att ett amerikanskt sändebud ser framsteg i fredssamtal om Ukraina, medan vissa amerikanska lagstiftare är skeptiska.",
+            "Inlägget citerar inget primärdokument. Både framsteg och skepsis är bara så som de anges där."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Talks watch",
+          "sources": [
+            {
+              "label": "Post on X",
+              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "Post on X",
+              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
             }
           ]
         }
@@ -258,127 +322,159 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-02T06:43:57.500Z",
+      "updatedAt": "2026-12-03T06:45:33.171Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Heated",
-        "Political",
-        "Regional",
-        "Tribute"
+        "Watch",
+        "Trade watch",
+        "Policy watch",
+        "Disputed claims",
+        "Unverified claim",
+        "Talks watch"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Kriminalität",
-          "headline": "X-Nutzer bestreiten Japan-Bahnmordberichte",
+          "category": "Klima",
+          "headline": "El Niño mit Dürre und Fluten verknüpft",
           "paragraphs": [
-            "Nutzer behaupten, TV nannte einen Stoß in Bakurocho Unfall oder Sturz. Sie sagen, der chinesische Verdächtige gestand Tötungsabsicht.",
-            "Beiträge verknüpfen es mit Einwanderungspolitik. Das sind unbestätigte Behauptungen auf X, keine offiziellen Ergebnisse."
+            "GZERO Media schreibt, El Niño sei in Kraft, mit schweren Dürren und Fluten weltweit.",
+            "Das Konto nennt es als Beobachtung. Es ist eine Behauptung auf X, hier nicht bestätigt."
           ],
           "highlightParagraph": 0,
-          "trend": "Heated",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "Hashimoto post",
-              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
-            },
-            {
-              "label": "Kawai post",
-              "url": "https://x.com/migikatakawai/status/2128010187466543570"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Hashimoto post",
-              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
-            },
-            {
-              "id": "101-1",
-              "text": "Kawai post",
-              "url": "https://x.com/migikatakawai/status/2128010187466543570"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politik",
-          "headline": "Golan gelobt Maßnahmen nach Mord in Nazareth",
+          "category": "Handel",
+          "headline": "Brasilien soll Deal außerhalb des Blocks prüfen",
           "paragraphs": [
-            "Yair Golan sagte, ein etwa 50-jähriger Mann wurde im Morgengrauen in Nazareth ermordet. Er machte lange Vernachlässigung der Sicherheit arabischer Bürger verantwortlich.",
-            "Er versprach, Verbrechergruppen zu zerschlagen, und drängte auf eine neue Regierung. Verwandte Posts fordern Netanyahus Absetzung."
+            "GZERO Media schreibt, Brasilien prüfe ein bilaterales Handelsabkommen gegen die Mercosur-Einheit.",
+            "Kein Amtstext steht im Beitrag. Es ist ein X-Thema, kein gesicherter Fakt."
           ],
           "highlightParagraph": 0,
-          "trend": "Political",
+          "trend": "Trade watch",
           "sources": [
             {
-              "label": "Golan post",
-              "url": "https://x.com/YairGolan1/status/2128009189435813915"
-            },
-            {
-              "label": "Ben Shitrit post",
-              "url": "https://x.com/Rafielroei/status/2128006276172918992"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Golan post",
-              "url": "https://x.com/YairGolan1/status/2128009189435813915"
-            },
-            {
-              "id": "102-1",
-              "text": "Ben Shitrit post",
-              "url": "https://x.com/Rafielroei/status/2128006276172918992"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Wahlen",
-          "headline": "Konto behauptet BJP-Sieg bei Tripura-Wahlen",
+          "category": "Afrika",
+          "headline": "Simbabwe-Gesetz zielt auf Russland-Kämpfer",
           "paragraphs": [
-            "Ein Nachrichtenkonto postete lokale Trends: BJP bei 298 von 307 gezählten Sitzen in Tripura. Kongress und Linke lagen weit zurück.",
-            "Es nannte das Ergebnis einen klaren Sweep. Offizielle Bestätigung fehlte im Thread."
+            "GZERO Media schreibt, Simbabwe plane ein Gesetz gegen Bürger, die für Russland kämpfen.",
+            "Kein Gesetzestext, kein Datum. Es ist ein X-Bericht, kein bestätigtes Gesetz."
           ],
           "highlightParagraph": 0,
-          "trend": "Regional",
+          "trend": "Policy watch",
           "sources": [
             {
-              "label": "News Algebra post",
-              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "News Algebra post",
-              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Kultur",
-          "headline": "Radio-Berater Kato Taizo auf X betrauert",
+          "category": "Naher Osten",
+          "headline": "Posts nennen UN-Befunde zum Libanon",
           "paragraphs": [
-            "Politiker Kitamura Haruo vermeldete den Tod von Kato Taizo. Er lobte die klaren Ratschläge des Beraters in einer Telefon-Lebensberatung.",
-            "Fans erinnerten sich an seine Einsichten. Posts nannten keine Todesursache."
+            "Ein X-Überblick sagt, ein UN-Bericht sehe hinreichende Gründe für israelische Kriegsverbrechen im Libanon, und verdächtige Siedler hätten drei christliche Stätten im Westjordanland angegriffen.",
+            "Das sind Behauptungen des Kontos. Hier nicht geprüft."
           ],
-          "highlightParagraph": 1,
-          "trend": "Tribute",
+          "highlightParagraph": 0,
+          "trend": "Disputed claims",
           "sources": [
             {
-              "label": "Kitamura post",
-              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
+              "label": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Kitamura post",
-              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
+              "text": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Europa",
+          "headline": "Posts behaupten russischen Schlag auf Kiew",
+          "paragraphs": [
+            "Derselbe X-Überblick sagt, ein großer russischer Raketen- und Drohnenangriff habe sechs getötet und die Residenz des britischen Botschafters in Kiew beschädigt.",
+            "Zahlen und Schaden sind die Behauptung des Kontos, hier nicht belegt."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Unverified claim",
+          "sources": [
+            {
+              "label": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Diplomatie",
+          "headline": "Posts: Fortschritt bei Ukraine-Gesprächen",
+          "paragraphs": [
+            "Ein X-Nutzer schreibt, ein US-Gesandter melde Fortschritte bei Ukraine-Friedensgesprächen, während einige US-Abgeordnete skeptisch bleiben.",
+            "Kein Primärdokument. Fortschritt und Skepsis stehen nur so im Beitrag."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Talks watch",
+          "sources": [
+            {
+              "label": "Post on X",
+              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "Post on X",
+              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
             }
           ]
         }
@@ -386,127 +482,159 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-02T06:43:57.500Z",
+      "updatedAt": "2026-12-03T06:45:33.171Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Heated",
-        "Political",
-        "Regional",
-        "Tribute"
+        "Watch",
+        "Trade watch",
+        "Policy watch",
+        "Disputed claims",
+        "Unverified claim",
+        "Talks watch"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Crimen",
-          "headline": "Usuarios de X disputan informes de asesinato en Japón",
+          "category": "Clima",
+          "headline": "El Niño ligado a sequías e inundaciones",
           "paragraphs": [
-            "Usuarios afirman que la TV llamó accidente o caída a un empujón en Bakurocho. Dicen que el sospechoso chino admitió intención de matar a una mujer.",
-            "Publicaciones lo ligan a política migratoria. Son afirmaciones no verificadas en X, no hallazgos oficiales."
+            "GZERO Media dice que El Niño está en vigor, con sequías e inundaciones graves en el mundo.",
+            "La cuenta lo cita como tema a seguir. Es una afirmación en X, no confirmada aquí."
           ],
           "highlightParagraph": 0,
-          "trend": "Heated",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "Hashimoto post",
-              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
-            },
-            {
-              "label": "Kawai post",
-              "url": "https://x.com/migikatakawai/status/2128010187466543570"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Hashimoto post",
-              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
-            },
-            {
-              "id": "101-1",
-              "text": "Kawai post",
-              "url": "https://x.com/migikatakawai/status/2128010187466543570"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Política",
-          "headline": "Golan promete acción tras asesinato en Nazaret",
+          "category": "Comercio",
+          "headline": "Brasil buscaría un pacto fuera del bloque",
           "paragraphs": [
-            "Yair Golan dijo que un hombre de unos 50 años fue asesinado en Nazaret al amanecer. Culpo a años de descuido gubernamental de la seguridad de ciudadanos árabes.",
-            "Prometió desmantelar grupos criminales y urgió un nuevo gobierno ya. Posts relacionados piden destituir a Netanyahu."
+            "GZERO Media dice que Brasil estudia un acuerdo bilateral que rompería la unidad del Mercosur.",
+            "El post no incluye texto oficial. Es un tema de X, no un hecho cerrado."
           ],
           "highlightParagraph": 0,
-          "trend": "Political",
+          "trend": "Trade watch",
           "sources": [
             {
-              "label": "Golan post",
-              "url": "https://x.com/YairGolan1/status/2128009189435813915"
-            },
-            {
-              "label": "Ben Shitrit post",
-              "url": "https://x.com/Rafielroei/status/2128006276172918992"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Golan post",
-              "url": "https://x.com/YairGolan1/status/2128009189435813915"
-            },
-            {
-              "id": "102-1",
-              "text": "Ben Shitrit post",
-              "url": "https://x.com/Rafielroei/status/2128006276172918992"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Elecciones",
-          "headline": "Cuenta afirma barrida del BJP en Tripura",
+          "category": "África",
+          "headline": "Ley de Zimbabue contra combatir por Rusia",
           "paragraphs": [
-            "Una cuenta de noticias publicó tendencias locales: BJP en 298 de 307 escaños contados en Tripura. Congreso e izquierda muy atrás.",
-            "Lo llamó barrida limpia. No se mostró confirmación oficial en el hilo."
+            "GZERO Media dice que Zimbabue propone una ley para disuadir a ciudadanos de ir a combatir por Rusia.",
+            "El post no da texto ni fecha. Es una propuesta citada en X, no una ley confirmada."
           ],
           "highlightParagraph": 0,
-          "trend": "Regional",
+          "trend": "Policy watch",
           "sources": [
             {
-              "label": "News Algebra post",
-              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "News Algebra post",
-              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Cultura",
-          "headline": "Consejero de radio Kato Taizo llorado en X",
+          "category": "Oriente Medio",
+          "headline": "Posts citan hallazgos de la ONU en Líbano",
           "paragraphs": [
-            "El político Kitamura Haruo señaló la muerte de Kato Taizo. Elogió los consejos claros del consejero en un programa telefónico de vida.",
-            "Fans recordaron sus ideas. Los posts no dieron causa de muerte."
+            "Un resumen en X dice que un informe de la ONU halló motivos razonables de crímenes de guerra de Israel en Líbano, y que presuntos colonos atacaron tres sitios cristianos en Cisjordania.",
+            "Son afirmaciones de la cuenta. No se verifican en este boletín."
           ],
-          "highlightParagraph": 1,
-          "trend": "Tribute",
+          "highlightParagraph": 0,
+          "trend": "Disputed claims",
           "sources": [
             {
-              "label": "Kitamura post",
-              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
+              "label": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Kitamura post",
-              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
+              "text": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Europa",
+          "headline": "Posts afirman un ataque ruso en Kiev",
+          "paragraphs": [
+            "El mismo resumen en X dice que un gran ataque ruso de misiles y drones mató a seis y dañó la residencia del embajador británico en Kiev.",
+            "Cifras y daños son la afirmación de la cuenta. No se confirman aquí."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Unverified claim",
+          "sources": [
+            {
+              "label": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Diplomacia",
+          "headline": "Posts: avances en las conversaciones",
+          "paragraphs": [
+            "Un usuario de X dice que un enviado de EE. UU. informa avances en las conversaciones de paz sobre Ucrania, aunque algunos legisladores siguen escépticos.",
+            "El post no cita un documento primario. Avance y escepticismo quedan como se afirman allí."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Talks watch",
+          "sources": [
+            {
+              "label": "Post on X",
+              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "Post on X",
+              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
             }
           ]
         }
@@ -514,127 +642,159 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-02T06:43:57.500Z",
+      "updatedAt": "2026-12-03T06:45:33.171Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Heated",
-        "Political",
-        "Regional",
-        "Tribute"
+        "Watch",
+        "Trade watch",
+        "Policy watch",
+        "Disputed claims",
+        "Unverified claim",
+        "Talks watch"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Crime",
-          "headline": "Utilisateurs X contestent rapports meurtre Japon",
+          "category": "Climat",
+          "headline": "El Niño lié à sécheresses et crues",
           "paragraphs": [
-            "Des utilisateurs affirment que la TV a qualifié une poussée à Bakurocho d'accident ou de chute. Ils disent que le suspect chinois a admis vouloir tuer une femme.",
-            "Des posts le lient à la politique migratoire. Ce sont des allégations non vérifiées sur X, pas des conclusions officielles."
+            "GZERO Media indique qu'El Niño est en vigueur, avec de graves sécheresses et inondations.",
+            "Le compte le cite parmi ses sujets. C'est une affirmation sur X, non confirmée ici."
           ],
           "highlightParagraph": 0,
-          "trend": "Heated",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "Hashimoto post",
-              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
-            },
-            {
-              "label": "Kawai post",
-              "url": "https://x.com/migikatakawai/status/2128010187466543570"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Hashimoto post",
-              "url": "https://x.com/HashimotoKotoe/status/2128008716012372118"
-            },
-            {
-              "id": "101-1",
-              "text": "Kawai post",
-              "url": "https://x.com/migikatakawai/status/2128010187466543570"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politique",
-          "headline": "Golan promet action après meurtre à Nazareth",
+          "category": "Commerce",
+          "headline": "Le Brésil envisagerait un accord hors bloc",
           "paragraphs": [
-            "Yair Golan a dit qu'un homme d'environ 50 ans a été assassiné à Nazareth à l'aube. Il a blâmé une longue négligence de la sécurité des citoyens arabes.",
-            "Il a promis de démanteler les groupes criminels et a appelé à un nouveau gouvernement. Des posts liés demandent le départ de Netanyahou."
+            "GZERO Media écrit que le Brésil étudie un accord bilatéral rompant l'unité du Mercosur.",
+            "Aucun texte officiel n'est dans le post. C'est un sujet X, pas un fait établi."
           ],
           "highlightParagraph": 0,
-          "trend": "Political",
+          "trend": "Trade watch",
           "sources": [
             {
-              "label": "Golan post",
-              "url": "https://x.com/YairGolan1/status/2128009189435813915"
-            },
-            {
-              "label": "Ben Shitrit post",
-              "url": "https://x.com/Rafielroei/status/2128006276172918992"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Golan post",
-              "url": "https://x.com/YairGolan1/status/2128009189435813915"
-            },
-            {
-              "id": "102-1",
-              "text": "Ben Shitrit post",
-              "url": "https://x.com/Rafielroei/status/2128006276172918992"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Élections",
-          "headline": "Compte affirme razzia BJP aux polls Tripura",
+          "category": "Afrique",
+          "headline": "Un projet zimbabwéen vise les combattants",
           "paragraphs": [
-            "Un compte d'info a posté des tendances locales : BJP à 298 sur 307 sièges comptés au Tripura. Congrès et gauche loin derrière.",
-            "Il a appelé cela un balayage net. Aucune confirmation officielle dans le fil."
+            "GZERO Media écrit que le Zimbabwe propose une loi pour dissuader ses citoyens d'aller combattre pour la Russie.",
+            "Pas de texte ni de date. C'est une proposition citée sur X, pas une loi confirmée."
           ],
           "highlightParagraph": 0,
-          "trend": "Regional",
+          "trend": "Policy watch",
           "sources": [
             {
-              "label": "News Algebra post",
-              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
+              "label": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "News Algebra post",
-              "url": "https://x.com/NewsAlgebraIND/status/2128007908646650202"
+              "text": "GZERO Media on X",
+              "url": "https://x.com/gzeromedia/status/2128225218178977869"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Culture",
-          "headline": "Conseiller radio Kato Taizo pleuré sur X",
+          "category": "Moyen-Orient",
+          "headline": "Des posts citent des constats de l'ONU",
           "paragraphs": [
-            "Le politicien Kitamura Haruo a noté la mort de Kato Taizo. Il a loué les conseils clairs du conseiller dans une émission téléphonique de vie.",
-            "Des fans ont rappelé ses idées. Les posts n'ont donné aucune cause de décès."
+            "Un résumé sur X dit qu'un rapport de l'ONU a trouvé des motifs raisonnables de crimes de guerre israéliens au Liban, et que des colons soupçonnés ont attaqué trois sites chrétiens en Cisjordanie.",
+            "Ce sont les affirmations du compte. Non vérifiées ici."
           ],
-          "highlightParagraph": 1,
-          "trend": "Tribute",
+          "highlightParagraph": 0,
+          "trend": "Disputed claims",
           "sources": [
             {
-              "label": "Kitamura post",
-              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
+              "label": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Kitamura post",
-              "url": "https://x.com/kitamuraharuo/status/2128009409184067634"
+              "text": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Europe",
+          "headline": "Des posts affirment une frappe sur Kiev",
+          "paragraphs": [
+            "Le même résumé sur X dit qu'une large attaque russe de missiles et de drones a tué six personnes et endommagé la résidence de l'ambassadeur britannique à Kiev.",
+            "Chiffres et dégâts sont l'affirmation du compte, non établis ici."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Unverified claim",
+          "sources": [
+            {
+              "label": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Verum on X",
+              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Diplomatie",
+          "headline": "Des posts parlent d'avancées sur l'Ukraine",
+          "paragraphs": [
+            "Un utilisateur d'X écrit qu'un émissaire américain signale des progrès dans les pourparlers sur l'Ukraine, tandis que certains élus américains restent sceptiques.",
+            "Aucun document primaire. Progrès et scepticisme ne valent que comme énoncés là."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Talks watch",
+          "sources": [
+            {
+              "label": "Post on X",
+              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "Post on X",
+              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
             }
           ]
         }
