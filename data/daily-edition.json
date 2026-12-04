@@ -1,160 +1,178 @@
 {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-03T06:45:33.171Z",
+      "updatedAt": "2026-12-04T06:33:42.187Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Watch",
-        "Trade watch",
-        "Policy watch",
-        "Disputed claims",
-        "Unverified claim",
-        "Talks watch"
+        "Escalating claims",
+        "Unconfirmed report",
+        "Contested claim",
+        "Multi-front claims",
+        "Local alert",
+        "Policy push"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Climate",
-          "headline": "El Nino tied to droughts and floods",
+          "category": "World",
+          "headline": "Moscow summons UK, French envoys",
           "paragraphs": [
-            "GZERO Media says El Nino is in force, with severe droughts and floods across the world.",
-            "The account lists this among items it is watching. It is a claim on X, not confirmed here."
+            "X posts claim Russia summoned British and French ambassadors over an alleged plot to aid Ukraine.",
+            "Other posts say drone raids hit Kyiv and damaged Germany's embassy. These are social claims, not confirmed here."
           ],
           "highlightParagraph": 0,
-          "trend": "Watch",
+          "trend": "Escalating claims",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+            },
+            {
+              "label": "Global Situational Awareness",
+              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
+            },
+            {
+              "label": "Grok brief",
+              "url": "https://x.com/grok/status/2128344792056705301"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+            },
+            {
+              "id": "101-1",
+              "text": "Global Situational Awareness",
+              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
+            },
+            {
+              "id": "101-2",
+              "text": "Grok brief",
+              "url": "https://x.com/grok/status/2128344792056705301"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Trade",
-          "headline": "Brazil said to eye deal outside bloc",
+          "category": "Middle East",
+          "headline": "US general on Gaza troop plan",
           "paragraphs": [
-            "GZERO Media says Brazil is considering a bilateral trade deal that would break Mercosur unity.",
-            "No official text or reply is in the post. Treat it as an X watch item, not a settled fact."
+            "A news recap on X says a US general stated 500 international troops could deploy to Gaza within 60 days.",
+            "The figure is a claim in that post. No official text is attached in the sample."
           ],
           "highlightParagraph": 0,
-          "trend": "Trade watch",
+          "trend": "Unconfirmed report",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Africa",
-          "headline": "Zimbabwe bill targets Russia fighters",
+          "category": "US Politics",
+          "headline": "Ohio seat flips after ballots found",
           "paragraphs": [
-            "GZERO Media says Zimbabwe proposes a law to deter citizens from going to fight for Russia.",
-            "The post gives no bill text or vote date. It is a reported proposal on X, not a confirmed statute."
+            "Posts claim a Democrat flipped an Ohio House seat after 2,567 missing ballots were discovered.",
+            "Election claims on X should be checked against official counts. The dispute remains open."
           ],
           "highlightParagraph": 0,
-          "trend": "Policy watch",
+          "trend": "Contested claim",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Middle East",
-          "headline": "Posts cite UN findings on Lebanon",
+          "category": "Diplomacy",
+          "headline": "Talks, Riyadh missile, Ethiopia",
           "paragraphs": [
-            "An X roundup says a UN report found reasonable grounds that Israel committed war crimes in Lebanon, and that suspected settlers attacked three Christian sites in the West Bank.",
-            "Those lines are the account's claims. They are not verified in this bulletin."
+            "A news account says Putin-Witkoff talks, a Houthi missile incident in Riyadh, and an Ethiopia shake-up lead global items.",
+            "Reported as that outlet's summary. Details are not verified in this bulletin."
           ],
           "highlightParagraph": 0,
-          "trend": "Disputed claims",
+          "trend": "Multi-front claims",
           "sources": [
             {
-              "label": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "label": "Kashmir News Trust",
+              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "text": "Kashmir News Trust",
+              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Europe",
-          "headline": "Posts claim Russian strike hit Kyiv",
+          "category": "Environment",
+          "headline": "4.0 quake off Manhattan Beach",
           "paragraphs": [
-            "The same X roundup says a large Russian missile and drone assault killed six and damaged the British ambassador's residence in Kyiv.",
-            "Casualty and damage figures are that account's claim. They are not established here."
+            "A recap reports a magnitude 4.0 quake 5 miles west-southwest of Manhattan Beach, California, at a depth of 7.5 miles.",
+            "No tsunami warning or immediate damage was cited. Milder tremors followed, according to the post."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unverified claim",
+          "highlightParagraph": 1,
+          "trend": "Local alert",
           "sources": [
             {
-              "label": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 106,
-          "category": "Diplomacy",
-          "headline": "Posts say Ukraine talks made progress",
+          "category": "Technology",
+          "headline": "AI safeguards and quantum crypto",
           "paragraphs": [
-            "One X user says a US envoy reports progress in Ukraine peace talks, while some US lawmakers remain sceptical.",
-            "The post cites no primary document. Progress is a claim, and the scepticism is also only as stated there."
+            "The recap says prosecutors want new rules so AI chatbots do not encourage gun violence.",
+            "It also says OpenAI, Anthropic and Microsoft urge a shift to post-quantum encryption. Claims only."
           ],
-          "highlightParagraph": 0,
-          "trend": "Talks watch",
+          "highlightParagraph": 1,
+          "trend": "Policy push",
           "sources": [
             {
-              "label": "Post on X",
-              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "Post on X",
-              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         }
@@ -162,159 +180,177 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-03T06:45:33.171Z",
+      "updatedAt": "2026-12-04T06:33:42.187Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Watch",
-        "Trade watch",
-        "Policy watch",
-        "Disputed claims",
-        "Unverified claim",
-        "Talks watch"
+        "Escalating claims",
+        "Unconfirmed report",
+        "Contested claim",
+        "Multi-front claims",
+        "Local alert",
+        "Policy push"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Klimat",
-          "headline": "El Niño kopplas till torka och flod",
+          "category": "Världen",
+          "headline": "Moskva kallar UK- och FR-sändebud",
           "paragraphs": [
-            "GZERO Media skriver att El Niño är i kraft, med svåra torkor och översvämningar i världen.",
-            "Kontot listar det bland dagens bevakning. Det är ett påstående på X, inte bekräftat här."
+            "Inlägg på X hävdar att Ryssland kallade brittiska och franska ambassadörer över en påstådd plan att hjälpa Ukraina.",
+            "Andra inlägg säger att drönarattacker träffade Kiev och skadade Tysklands ambassad. Sociala påståenden, inte bekräftade här."
           ],
           "highlightParagraph": 0,
-          "trend": "Watch",
+          "trend": "Escalating claims",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+            },
+            {
+              "label": "Global Situational Awareness",
+              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
+            },
+            {
+              "label": "Grok brief",
+              "url": "https://x.com/grok/status/2128344792056705301"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+            },
+            {
+              "id": "101-1",
+              "text": "Global Situational Awareness",
+              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
+            },
+            {
+              "id": "101-2",
+              "text": "Grok brief",
+              "url": "https://x.com/grok/status/2128344792056705301"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Handel",
-          "headline": "Brasilien sägs söka avtal utanför block",
+          "category": "Mellanöstern",
+          "headline": "USA-general om Gaza-truppplan",
           "paragraphs": [
-            "GZERO Media skriver att Brasilien överväger ett bilateralt handelsavtal som bryter Mercosur-enhet.",
-            "Inlägget har ingen officiell text. Se det som bevakning på X, inte som fastställt faktum."
+            "En nyhetssammanfattning på X säger att en amerikansk general uppgav att 500 internationella trupper kan sättas in i Gaza inom 60 dagar.",
+            "Siffran är ett påstående i det inlägget. Ingen officiell text bifogas i urvalet."
           ],
           "highlightParagraph": 0,
-          "trend": "Trade watch",
+          "trend": "Unconfirmed report",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Afrika",
-          "headline": "Zimbabwe-lag ska avskräcka Ryssland-strid",
+          "category": "USA-politik",
+          "headline": "Ohio-plats byter ägare efter valsedlar",
           "paragraphs": [
-            "GZERO Media skriver att Zimbabwe föreslår en lag för att avskräcka medborgare från att strida för Ryssland.",
-            "Inlägget saknar lagtext och datum. Det är ett förslag på X, inte en bekräftad lag."
+            "Inlägg hävdar att en demokrat tog ett Ohio-husmandat efter att 2 567 saknade valsedlar hittats.",
+            "Valpåståenden på X bör kontrolleras mot officiella siffror. Tvisten är öppen."
           ],
           "highlightParagraph": 0,
-          "trend": "Policy watch",
+          "trend": "Contested claim",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Mellanöstern",
-          "headline": "Inlägg citerar FN-fynd om Libanon",
+          "category": "Diplomati",
+          "headline": "Samtal, robot i Riyadh, Etiopien",
           "paragraphs": [
-            "Ett X-inlägg säger att en FN-rapport fann skälig grund för att Israel begått krigsbrott i Libanon, och att misstänkta bosättare angripit tre kristna platser på Västbanken.",
-            "Det är kontots påståenden. De är inte verifierade i denna bulletin."
+            "Ett nyhetskonto säger att Putin-Witkoff-samtal, en houthi-robotincident i Riyadh och en politisk omvälvning i Etiopien leder globala punkter.",
+            "Rapporterat som den kanalens sammanfattning. Detaljer är inte verifierade i denna bulletin."
           ],
           "highlightParagraph": 0,
-          "trend": "Disputed claims",
+          "trend": "Multi-front claims",
           "sources": [
             {
-              "label": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "label": "Kashmir News Trust",
+              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "text": "Kashmir News Trust",
+              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Europa",
-          "headline": "Inlägg påstår rysk attack mot Kiev",
+          "category": "Miljö",
+          "headline": "Skalv 4,0 utanför Manhattan Beach",
           "paragraphs": [
-            "Samma X-inlägg säger att en stor rysk robot- och drönarattack dödade sex och skadade den brittiska ambassadörens residens i Kiev.",
-            "Siffror och skador är kontots påstående. De är inte fastställda här."
+            "En sammanfattning rapporterar ett skalv på magnitud 4,0 fem miles västsydväst om Manhattan Beach i Kalifornien, djup 7,5 miles.",
+            "Ingen tsunamivarning eller omedelbar skada nämndes. Mildare efterskalv följde, enligt inlägget."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unverified claim",
+          "highlightParagraph": 1,
+          "trend": "Local alert",
           "sources": [
             {
-              "label": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 106,
-          "category": "Diplomati",
-          "headline": "Inlägg: framsteg i Ukraina-samtal",
+          "category": "Teknik",
+          "headline": "AI-skydd och kvantsäker krypto",
           "paragraphs": [
-            "En X-användare skriver att ett amerikanskt sändebud ser framsteg i fredssamtal om Ukraina, medan vissa amerikanska lagstiftare är skeptiska.",
-            "Inlägget citerar inget primärdokument. Både framsteg och skepsis är bara så som de anges där."
+            "Sammanfattningen säger att åklagare vill ha nya regler så att AI-chattbotar inte uppmuntrar vapenvåld.",
+            "Den säger också att OpenAI, Anthropic och Microsoft manar till övergång till postkvantkryptering. Endast påståenden."
           ],
-          "highlightParagraph": 0,
-          "trend": "Talks watch",
+          "highlightParagraph": 1,
+          "trend": "Policy push",
           "sources": [
             {
-              "label": "Post on X",
-              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "Post on X",
-              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         }
@@ -322,159 +358,177 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-03T06:45:33.171Z",
+      "updatedAt": "2026-12-04T06:33:42.187Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Watch",
-        "Trade watch",
-        "Policy watch",
-        "Disputed claims",
-        "Unverified claim",
-        "Talks watch"
+        "Escalating claims",
+        "Unconfirmed report",
+        "Contested claim",
+        "Multi-front claims",
+        "Local alert",
+        "Policy push"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Klima",
-          "headline": "El Niño mit Dürre und Fluten verknüpft",
+          "category": "Welt",
+          "headline": "Moskau bestellt UK- und FR-Botschafter",
           "paragraphs": [
-            "GZERO Media schreibt, El Niño sei in Kraft, mit schweren Dürren und Fluten weltweit.",
-            "Das Konto nennt es als Beobachtung. Es ist eine Behauptung auf X, hier nicht bestätigt."
+            "X-Beiträge behaupten, Russland habe britische und französische Botschafter wegen eines angeblichen Ukraine-Plans einbestellt.",
+            "Andere Beiträge sagen, Drohnenangriffe trafen Kiew und beschädigten die deutsche Botschaft. Soziale Behauptungen, hier nicht bestätigt."
           ],
           "highlightParagraph": 0,
-          "trend": "Watch",
+          "trend": "Escalating claims",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+            },
+            {
+              "label": "Global Situational Awareness",
+              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
+            },
+            {
+              "label": "Grok brief",
+              "url": "https://x.com/grok/status/2128344792056705301"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+            },
+            {
+              "id": "101-1",
+              "text": "Global Situational Awareness",
+              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
+            },
+            {
+              "id": "101-2",
+              "text": "Grok brief",
+              "url": "https://x.com/grok/status/2128344792056705301"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Handel",
-          "headline": "Brasilien soll Deal außerhalb des Blocks prüfen",
+          "category": "Naher Osten",
+          "headline": "US-General zu Gaza-Truppenplan",
           "paragraphs": [
-            "GZERO Media schreibt, Brasilien prüfe ein bilaterales Handelsabkommen gegen die Mercosur-Einheit.",
-            "Kein Amtstext steht im Beitrag. Es ist ein X-Thema, kein gesicherter Fakt."
+            "Eine Nachrichtenübersicht auf X sagt, ein US-General habe erklärt, 500 internationale Truppen könnten binnen 60 Tagen nach Gaza gehen.",
+            "Die Zahl ist eine Behauptung in dem Beitrag. Kein offizieller Text liegt in der Stichprobe bei."
           ],
           "highlightParagraph": 0,
-          "trend": "Trade watch",
+          "trend": "Unconfirmed report",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Afrika",
-          "headline": "Simbabwe-Gesetz zielt auf Russland-Kämpfer",
+          "category": "US-Politik",
+          "headline": "Ohio-Sitz kippt nach Stimmenfund",
           "paragraphs": [
-            "GZERO Media schreibt, Simbabwe plane ein Gesetz gegen Bürger, die für Russland kämpfen.",
-            "Kein Gesetzestext, kein Datum. Es ist ein X-Bericht, kein bestätigtes Gesetz."
+            "Beiträge behaupten, ein Demokrat habe einen Sitz im Repräsentantenhaus von Ohio gewonnen, nachdem 2.567 fehlende Stimmzettel gefunden wurden.",
+            "Wahlbehauptungen auf X sollten mit amtlichen Zahlen geprüft werden. Der Streit bleibt offen."
           ],
           "highlightParagraph": 0,
-          "trend": "Policy watch",
+          "trend": "Contested claim",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Naher Osten",
-          "headline": "Posts nennen UN-Befunde zum Libanon",
+          "category": "Diplomatie",
+          "headline": "Gespräche, Rakete in Riad, Äthiopien",
           "paragraphs": [
-            "Ein X-Überblick sagt, ein UN-Bericht sehe hinreichende Gründe für israelische Kriegsverbrechen im Libanon, und verdächtige Siedler hätten drei christliche Stätten im Westjordanland angegriffen.",
-            "Das sind Behauptungen des Kontos. Hier nicht geprüft."
+            "Ein Nachrichtenkonto sagt, Putin-Witkoff-Gespräche, ein Houthi-Raketenfall in Riad und ein politischer Umbruch in Äthiopien führen die globalen Themen.",
+            "Als Zusammenfassung dieses Mediums berichtet. Details sind in diesem Bulletin nicht geprüft."
           ],
           "highlightParagraph": 0,
-          "trend": "Disputed claims",
+          "trend": "Multi-front claims",
           "sources": [
             {
-              "label": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "label": "Kashmir News Trust",
+              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "text": "Kashmir News Trust",
+              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Europa",
-          "headline": "Posts behaupten russischen Schlag auf Kiew",
+          "category": "Umwelt",
+          "headline": "Beben 4,0 vor Manhattan Beach",
           "paragraphs": [
-            "Derselbe X-Überblick sagt, ein großer russischer Raketen- und Drohnenangriff habe sechs getötet und die Residenz des britischen Botschafters in Kiew beschädigt.",
-            "Zahlen und Schaden sind die Behauptung des Kontos, hier nicht belegt."
+            "Eine Übersicht meldet ein Beben der Stärke 4,0 fünf Meilen west-südwestlich von Manhattan Beach, Kalifornien, in 7,5 Meilen Tiefe.",
+            "Keine Tsunami-Warnung oder unmittelbare Schäden wurden genannt. Leichtere Nachbeben folgten laut Beitrag."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unverified claim",
+          "highlightParagraph": 1,
+          "trend": "Local alert",
           "sources": [
             {
-              "label": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 106,
-          "category": "Diplomatie",
-          "headline": "Posts: Fortschritt bei Ukraine-Gesprächen",
+          "category": "Technologie",
+          "headline": "KI-Schutz und quantensichere Krypto",
           "paragraphs": [
-            "Ein X-Nutzer schreibt, ein US-Gesandter melde Fortschritte bei Ukraine-Friedensgesprächen, während einige US-Abgeordnete skeptisch bleiben.",
-            "Kein Primärdokument. Fortschritt und Skepsis stehen nur so im Beitrag."
+            "Die Übersicht sagt, Staatsanwälte wollen neue Regeln, damit KI-Chatbots keine Waffengewalt fördern.",
+            "Sie sagt auch, OpenAI, Anthropic und Microsoft drängten auf Post-Quanten-Verschlüsselung. Nur Behauptungen."
           ],
-          "highlightParagraph": 0,
-          "trend": "Talks watch",
+          "highlightParagraph": 1,
+          "trend": "Policy push",
           "sources": [
             {
-              "label": "Post on X",
-              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "Post on X",
-              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         }
@@ -482,159 +536,177 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-03T06:45:33.171Z",
+      "updatedAt": "2026-12-04T06:33:42.187Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Watch",
-        "Trade watch",
-        "Policy watch",
-        "Disputed claims",
-        "Unverified claim",
-        "Talks watch"
+        "Escalating claims",
+        "Unconfirmed report",
+        "Contested claim",
+        "Multi-front claims",
+        "Local alert",
+        "Policy push"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Clima",
-          "headline": "El Niño ligado a sequías e inundaciones",
+          "category": "Mundo",
+          "headline": "Moscú convoca a enviados de UK y FR",
           "paragraphs": [
-            "GZERO Media dice que El Niño está en vigor, con sequías e inundaciones graves en el mundo.",
-            "La cuenta lo cita como tema a seguir. Es una afirmación en X, no confirmada aquí."
+            "Publicaciones en X afirman que Rusia convocó a los embajadores británico y francés por un supuesto plan para ayudar a Ucrania.",
+            "Otras dicen que ataques con drones golpearon Kiev y dañaron la embajada de Alemania. Afirmaciones sociales, no confirmadas aquí."
           ],
           "highlightParagraph": 0,
-          "trend": "Watch",
+          "trend": "Escalating claims",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+            },
+            {
+              "label": "Global Situational Awareness",
+              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
+            },
+            {
+              "label": "Grok brief",
+              "url": "https://x.com/grok/status/2128344792056705301"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+            },
+            {
+              "id": "101-1",
+              "text": "Global Situational Awareness",
+              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
+            },
+            {
+              "id": "101-2",
+              "text": "Grok brief",
+              "url": "https://x.com/grok/status/2128344792056705301"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Comercio",
-          "headline": "Brasil buscaría un pacto fuera del bloque",
+          "category": "Oriente Medio",
+          "headline": "General de EE.UU. sobre tropas en Gaza",
           "paragraphs": [
-            "GZERO Media dice que Brasil estudia un acuerdo bilateral que rompería la unidad del Mercosur.",
-            "El post no incluye texto oficial. Es un tema de X, no un hecho cerrado."
+            "Un resumen en X dice que un general estadounidense afirmó que 500 tropas internacionales podrían desplegarse en Gaza en 60 días.",
+            "La cifra es una afirmación de esa publicación. No hay texto oficial en la muestra."
           ],
           "highlightParagraph": 0,
-          "trend": "Trade watch",
+          "trend": "Unconfirmed report",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 103,
-          "category": "África",
-          "headline": "Ley de Zimbabue contra combatir por Rusia",
+          "category": "Política de EE.UU.",
+          "headline": "Escaño de Ohio cambia tras hallar votos",
           "paragraphs": [
-            "GZERO Media dice que Zimbabue propone una ley para disuadir a ciudadanos de ir a combatir por Rusia.",
-            "El post no da texto ni fecha. Es una propuesta citada en X, no una ley confirmada."
+            "Publicaciones afirman que un demócrata ganó un escaño de la Cámara de Ohio tras hallarse 2.567 papeletas perdidas.",
+            "Las afirmaciones electorales en X deben contrastarse con recuentos oficiales. La disputa sigue abierta."
           ],
           "highlightParagraph": 0,
-          "trend": "Policy watch",
+          "trend": "Contested claim",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Oriente Medio",
-          "headline": "Posts citan hallazgos de la ONU en Líbano",
+          "category": "Diplomacia",
+          "headline": "Charlas, misil en Riad, Etiopía",
           "paragraphs": [
-            "Un resumen en X dice que un informe de la ONU halló motivos razonables de crímenes de guerra de Israel en Líbano, y que presuntos colonos atacaron tres sitios cristianos en Cisjordania.",
-            "Son afirmaciones de la cuenta. No se verifican en este boletín."
+            "Una cuenta de noticias dice que las conversaciones Putin-Witkoff, un incidente de misil hutí en Riad y un cambio político en Etiopía encabezan los temas.",
+            "Se informa como resumen de ese medio. Los detalles no están verificados en este boletín."
           ],
           "highlightParagraph": 0,
-          "trend": "Disputed claims",
+          "trend": "Multi-front claims",
           "sources": [
             {
-              "label": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "label": "Kashmir News Trust",
+              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "text": "Kashmir News Trust",
+              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Europa",
-          "headline": "Posts afirman un ataque ruso en Kiev",
+          "category": "Medio ambiente",
+          "headline": "Sismo 4,0 frente a Manhattan Beach",
           "paragraphs": [
-            "El mismo resumen en X dice que un gran ataque ruso de misiles y drones mató a seis y dañó la residencia del embajador británico en Kiev.",
-            "Cifras y daños son la afirmación de la cuenta. No se confirman aquí."
+            "Un resumen informa un sismo de magnitud 4,0 a 5 millas al oeste-suroeste de Manhattan Beach, California, a 7,5 millas de profundidad.",
+            "No se citó alerta de tsunami ni daños inmediatos. Siguieron temblores menores, según la publicación."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unverified claim",
+          "highlightParagraph": 1,
+          "trend": "Local alert",
           "sources": [
             {
-              "label": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 106,
-          "category": "Diplomacia",
-          "headline": "Posts: avances en las conversaciones",
+          "category": "Tecnología",
+          "headline": "Salvaguardas de IA y cripto cuántica",
           "paragraphs": [
-            "Un usuario de X dice que un enviado de EE. UU. informa avances en las conversaciones de paz sobre Ucrania, aunque algunos legisladores siguen escépticos.",
-            "El post no cita un documento primario. Avance y escepticismo quedan como se afirman allí."
+            "El resumen dice que fiscales piden nuevas reglas para que los chatbots de IA no fomenten violencia armada.",
+            "También dice que OpenAI, Anthropic y Microsoft urgen el paso a cifrado poscuántico. Solo afirmaciones."
           ],
-          "highlightParagraph": 0,
-          "trend": "Talks watch",
+          "highlightParagraph": 1,
+          "trend": "Policy push",
           "sources": [
             {
-              "label": "Post on X",
-              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "Post on X",
-              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         }
@@ -642,159 +714,177 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-03T06:45:33.171Z",
+      "updatedAt": "2026-12-04T06:33:42.187Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Watch",
-        "Trade watch",
-        "Policy watch",
-        "Disputed claims",
-        "Unverified claim",
-        "Talks watch"
+        "Escalating claims",
+        "Unconfirmed report",
+        "Contested claim",
+        "Multi-front claims",
+        "Local alert",
+        "Policy push"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Climat",
-          "headline": "El Niño lié à sécheresses et crues",
+          "category": "Monde",
+          "headline": "Moscou convoque les envoyés UK et FR",
           "paragraphs": [
-            "GZERO Media indique qu'El Niño est en vigueur, avec de graves sécheresses et inondations.",
-            "Le compte le cite parmi ses sujets. C'est une affirmation sur X, non confirmée ici."
+            "Des posts sur X affirment que la Russie a convoqué les ambassadeurs britannique et français pour un prétendu complot d'aide à l'Ukraine.",
+            "D'autres disent que des raids de drones ont frappé Kiev et endommagé l'ambassade d'Allemagne. Affirmations sociales, non confirmées ici."
           ],
           "highlightParagraph": 0,
-          "trend": "Watch",
+          "trend": "Escalating claims",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+            },
+            {
+              "label": "Global Situational Awareness",
+              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
+            },
+            {
+              "label": "Grok brief",
+              "url": "https://x.com/grok/status/2128344792056705301"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+            },
+            {
+              "id": "101-1",
+              "text": "Global Situational Awareness",
+              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
+            },
+            {
+              "id": "101-2",
+              "text": "Grok brief",
+              "url": "https://x.com/grok/status/2128344792056705301"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Commerce",
-          "headline": "Le Brésil envisagerait un accord hors bloc",
+          "category": "Moyen-Orient",
+          "headline": "Général US sur troupes à Gaza",
           "paragraphs": [
-            "GZERO Media écrit que le Brésil étudie un accord bilatéral rompant l'unité du Mercosur.",
-            "Aucun texte officiel n'est dans le post. C'est un sujet X, pas un fait établi."
+            "Un récapitulatif sur X dit qu'un général américain a déclaré que 500 troupes internationales pourraient être déployées à Gaza sous 60 jours.",
+            "Le chiffre est une affirmation de ce post. Aucun texte officiel n'est joint dans l'échantillon."
           ],
           "highlightParagraph": 0,
-          "trend": "Trade watch",
+          "trend": "Unconfirmed report",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Afrique",
-          "headline": "Un projet zimbabwéen vise les combattants",
+          "category": "Politique US",
+          "headline": "Siège de l'Ohio bascule après bulletins",
           "paragraphs": [
-            "GZERO Media écrit que le Zimbabwe propose une loi pour dissuader ses citoyens d'aller combattre pour la Russie.",
-            "Pas de texte ni de date. C'est une proposition citée sur X, pas une loi confirmée."
+            "Des posts affirment qu'un démocrate a pris un siège de la Chambre de l'Ohio après la découverte de 2 567 bulletins manquants.",
+            "Les affirmations électorales sur X doivent être vérifiées avec les décomptes officiels. Le litige reste ouvert."
           ],
           "highlightParagraph": 0,
-          "trend": "Policy watch",
+          "trend": "Contested claim",
           "sources": [
             {
-              "label": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "GZERO Media on X",
-              "url": "https://x.com/gzeromedia/status/2128225218178977869"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Moyen-Orient",
-          "headline": "Des posts citent des constats de l'ONU",
+          "category": "Diplomatie",
+          "headline": "Pourparlers, missile à Riyad, Éthiopie",
           "paragraphs": [
-            "Un résumé sur X dit qu'un rapport de l'ONU a trouvé des motifs raisonnables de crimes de guerre israéliens au Liban, et que des colons soupçonnés ont attaqué trois sites chrétiens en Cisjordanie.",
-            "Ce sont les affirmations du compte. Non vérifiées ici."
+            "Un compte d'actualité dit que les entretiens Poutine-Witkoff, un incident de missile houthi à Riyad et un remaniement en Éthiopie dominent.",
+            "Rapporté comme le résumé de ce média. Les détails ne sont pas vérifiés dans ce bulletin."
           ],
           "highlightParagraph": 0,
-          "trend": "Disputed claims",
+          "trend": "Multi-front claims",
           "sources": [
             {
-              "label": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "label": "Kashmir News Trust",
+              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "text": "Kashmir News Trust",
+              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Europe",
-          "headline": "Des posts affirment une frappe sur Kiev",
+          "category": "Environnement",
+          "headline": "Séisme 4,0 au large de Manhattan Beach",
           "paragraphs": [
-            "Le même résumé sur X dit qu'une large attaque russe de missiles et de drones a tué six personnes et endommagé la résidence de l'ambassadeur britannique à Kiev.",
-            "Chiffres et dégâts sont l'affirmation du compte, non établis ici."
+            "Un récap signale un séisme de magnitude 4,0 à 5 miles à l'ouest-sud-ouest de Manhattan Beach, Californie, à 7,5 miles de profondeur.",
+            "Aucune alerte tsunami ni dégât immédiat n'a été cité. Des secousses plus faibles ont suivi, selon le post."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unverified claim",
+          "highlightParagraph": 1,
+          "trend": "Local alert",
           "sources": [
             {
-              "label": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Verum on X",
-              "url": "https://x.com/verumnetwork/status/2128270487591759900"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         },
         {
           "page": 106,
-          "category": "Diplomatie",
-          "headline": "Des posts parlent d'avancées sur l'Ukraine",
+          "category": "Technologie",
+          "headline": "Garde-fous IA et crypto post-quantique",
           "paragraphs": [
-            "Un utilisateur d'X écrit qu'un émissaire américain signale des progrès dans les pourparlers sur l'Ukraine, tandis que certains élus américains restent sceptiques.",
-            "Aucun document primaire. Progrès et scepticisme ne valent que comme énoncés là."
+            "Le récap dit que des procureurs veulent de nouvelles règles pour que les chatbots d'IA n'encouragent pas la violence armée.",
+            "Il dit aussi qu'OpenAI, Anthropic et Microsoft pressent le passage au chiffrement post-quantique. Affirmations seulement."
           ],
-          "highlightParagraph": 0,
-          "trend": "Talks watch",
+          "highlightParagraph": 1,
+          "trend": "Policy push",
           "sources": [
             {
-              "label": "Post on X",
-              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+              "label": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "Post on X",
-              "url": "https://x.com/mhiz_ngozi/status/2128029263240597532"
+              "text": "BreakinNewz recap",
+              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
             }
           ]
         }
