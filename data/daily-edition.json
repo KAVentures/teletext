@@ -1,178 +1,196 @@
 {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-04T06:33:42.187Z",
+      "updatedAt": "2026-12-05T06:31:54.609Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Escalating claims",
-        "Unconfirmed report",
-        "Contested claim",
-        "Multi-front claims",
-        "Local alert",
-        "Policy push"
+        "Regional tension",
+        "War pressure",
+        "Climate alert",
+        "Humanitarian strain",
+        "Food crisis",
+        "AI and jobs"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "World",
-          "headline": "Moscow summons UK, French envoys",
+          "category": "Middle East",
+          "headline": "Houthi missile debris reported in Riyadh",
           "paragraphs": [
-            "X posts claim Russia summoned British and French ambassadors over an alleged plot to aid Ukraine.",
-            "Other posts say drone raids hit Kyiv and damaged Germany's embassy. These are social claims, not confirmed here."
+            "X posts say Saudi officials report debris from a Houthi missile hit a Riyadh office tower, wounding four. Coalition air defenses are also said to have intercepted a cruise missile.",
+            "These are unverified claims from news roundups, not independent confirmation. They feed talk of further Gulf escalation."
           ],
           "highlightParagraph": 0,
-          "trend": "Escalating claims",
+          "trend": "Regional tension",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             },
             {
-              "label": "Global Situational Awareness",
-              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
-            },
-            {
-              "label": "Grok brief",
-              "url": "https://x.com/grok/status/2128344792056705301"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             },
             {
               "id": "101-1",
-              "text": "Global Situational Awareness",
-              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
-            },
-            {
-              "id": "101-2",
-              "text": "Grok brief",
-              "url": "https://x.com/grok/status/2128344792056705301"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Middle East",
-          "headline": "US general on Gaza troop plan",
+          "category": "Europe",
+          "headline": "Kyiv strikes and embassy damage claimed",
           "paragraphs": [
-            "A news recap on X says a US general stated 500 international troops could deploy to Gaza within 60 days.",
-            "The figure is a claim in that post. No official text is attached in the sample."
+            "Roundups on X describe continued Russian strikes on Kyiv, including a shopping mall, and damage to the German embassy. Germany is said to have summoned Russia's ambassador.",
+            "A separate post also notes civilian deaths and embassy damage. Treat these as circulating claims, not verified battlefield reports."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unconfirmed report",
+          "highlightParagraph": 1,
+          "trend": "War pressure",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2128644298233045053"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "id": "102-1",
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2128644298233045053"
             }
           ]
         },
         {
           "page": 103,
-          "category": "US Politics",
-          "headline": "Ohio seat flips after ballots found",
+          "category": "Climate",
+          "headline": "WMO warns of strong El Nino peak",
           "paragraphs": [
-            "Posts claim a Democrat flipped an Ohio House seat after 2,567 missing ballots were discovered.",
-            "Election claims on X should be checked against official counts. The dispute remains open."
+            "Posts cite the UN weather agency saying a record El Nino should peak this month and next. Risks named include extreme heat, drought, floods and food stress.",
+            "The warning is reported, not independently checked here. It is framed as a major climate story into 2027."
           ],
           "highlightParagraph": 0,
-          "trend": "Contested claim",
+          "trend": "Climate alert",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+            },
+            {
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+            },
+            {
+              "id": "103-1",
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Diplomacy",
-          "headline": "Talks, Riyadh missile, Ethiopia",
+          "category": "Middle East",
+          "headline": "Gaza camps flooded; troops plan claimed",
           "paragraphs": [
-            "A news account says Putin-Witkoff talks, a Houthi missile incident in Riyadh, and an Ethiopia shake-up lead global items.",
-            "Reported as that outlet's summary. Details are not verified in this bulletin."
+            "X accounts report heavy winter rain flooding Gaza displacement camps, worsening shelter, sanitation and food conditions.",
+            "One post also claims a US general said about 500 international troops could deploy to Gaza within 60 days. Both points remain unconfirmed claims."
           ],
-          "highlightParagraph": 0,
-          "trend": "Multi-front claims",
+          "highlightParagraph": 1,
+          "trend": "Humanitarian strain",
           "sources": [
             {
-              "label": "Kashmir News Trust",
-              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Kashmir News Trust",
-              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "id": "104-1",
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Environment",
-          "headline": "4.0 quake off Manhattan Beach",
+          "category": "Africa",
+          "headline": "UN hunger warning reported in Sudan",
           "paragraphs": [
-            "A recap reports a magnitude 4.0 quake 5 miles west-southwest of Manhattan Beach, California, at a depth of 7.5 miles.",
-            "No tsunami warning or immediate damage was cited. Milder tremors followed, according to the post."
+            "A widely shared roundup says the UN has warned of worsening food insecurity in Sudan, with attacks on aid operations complicating deliveries.",
+            "Millions are said to face conflict and displacement. This is an attributed claim from X, not a primary UN release."
           ],
           "highlightParagraph": 1,
-          "trend": "Local alert",
+          "trend": "Food crisis",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 106,
           "category": "Technology",
-          "headline": "AI safeguards and quantum crypto",
+          "headline": "Macron urges firms to keep hiring youth",
           "paragraphs": [
-            "The recap says prosecutors want new rules so AI chatbots do not encourage gun violence.",
-            "It also says OpenAI, Anthropic and Microsoft urge a shift to post-quantum encryption. Claims only."
+            "Posts say French President Emmanuel Macron urged companies not to cut recruitment of young workers because of artificial intelligence.",
+            "The claim feeds a wider debate on whether AI will open jobs or shut young people out. It is reported, not a verified transcript."
           ],
-          "highlightParagraph": 1,
-          "trend": "Policy push",
+          "highlightParagraph": 0,
+          "trend": "AI and jobs",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         }
@@ -180,177 +198,195 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-04T06:33:42.187Z",
+      "updatedAt": "2026-12-05T06:31:54.609Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Escalating claims",
-        "Unconfirmed report",
-        "Contested claim",
-        "Multi-front claims",
-        "Local alert",
-        "Policy push"
+        "Regional tension",
+        "War pressure",
+        "Climate alert",
+        "Humanitarian strain",
+        "Food crisis",
+        "AI and jobs"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Världen",
-          "headline": "Moskva kallar UK- och FR-sändebud",
+          "category": "Mellanöstern",
+          "headline": "Houthi-skrot uppges ha träffat Riyadh",
           "paragraphs": [
-            "Inlägg på X hävdar att Ryssland kallade brittiska och franska ambassadörer över en påstådd plan att hjälpa Ukraina.",
-            "Andra inlägg säger att drönarattacker träffade Kiev och skadade Tysklands ambassad. Sociala påståenden, inte bekräftade här."
+            "Inlägg på X säger att saudiska tjänstemän uppger att skrot från en houthimissil träffade ett kontorstorn i Riyadh och skadade fyra. Koalitionens luftförsvar ska också ha stoppat en kryssningsmissil.",
+            "Det är obekräftade uppgifter från nyhetssammanfattningar, inte oberoende bekräftelse. De matar tal om vidare eskalering i Gulfen."
           ],
           "highlightParagraph": 0,
-          "trend": "Escalating claims",
+          "trend": "Regional tension",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             },
             {
-              "label": "Global Situational Awareness",
-              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
-            },
-            {
-              "label": "Grok brief",
-              "url": "https://x.com/grok/status/2128344792056705301"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             },
             {
               "id": "101-1",
-              "text": "Global Situational Awareness",
-              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
-            },
-            {
-              "id": "101-2",
-              "text": "Grok brief",
-              "url": "https://x.com/grok/status/2128344792056705301"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Mellanöstern",
-          "headline": "USA-general om Gaza-truppplan",
+          "category": "Europa",
+          "headline": "Angrepp i Kyiv och ambassadskada uppges",
           "paragraphs": [
-            "En nyhetssammanfattning på X säger att en amerikansk general uppgav att 500 internationella trupper kan sättas in i Gaza inom 60 dagar.",
-            "Siffran är ett påstående i det inlägget. Ingen officiell text bifogas i urvalet."
+            "Sammanfattningar på X beskriver fortsatta ryska angrepp mot Kyiv, bland annat ett köpcentrum, och skador på tyska ambassaden. Tyskland ska ha kallat upp Rysslands ambassadör.",
+            "Ett annat inlägg nämner också civila dödsfall och ambassadskador. Se detta som cirkulerande påståenden, inte verifierade fältrapporter."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unconfirmed report",
+          "highlightParagraph": 1,
+          "trend": "War pressure",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2128644298233045053"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "id": "102-1",
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2128644298233045053"
             }
           ]
         },
         {
           "page": 103,
-          "category": "USA-politik",
-          "headline": "Ohio-plats byter ägare efter valsedlar",
+          "category": "Klimat",
+          "headline": "WMO varnar för stark El Niño-topp",
           "paragraphs": [
-            "Inlägg hävdar att en demokrat tog ett Ohio-husmandat efter att 2 567 saknade valsedlar hittats.",
-            "Valpåståenden på X bör kontrolleras mot officiella siffror. Tvisten är öppen."
+            "Inlägg hänvisar till FN:s väderorgan, som ska ha sagt att en rekordstark El Niño toppar denna och nästa månad. Nämnda risker är extrem hetta, torka, översvämningar och matstress.",
+            "Varningen är rapporterad, inte självständigt kontrollerad här. Den beskrivs som en stor klimatnyhet in i 2027."
           ],
           "highlightParagraph": 0,
-          "trend": "Contested claim",
+          "trend": "Climate alert",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+            },
+            {
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+            },
+            {
+              "id": "103-1",
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Diplomati",
-          "headline": "Samtal, robot i Riyadh, Etiopien",
+          "category": "Mellanöstern",
+          "headline": "Gaza-läger översvämmade; truppplan uppges",
           "paragraphs": [
-            "Ett nyhetskonto säger att Putin-Witkoff-samtal, en houthi-robotincident i Riyadh och en politisk omvälvning i Etiopien leder globala punkter.",
-            "Rapporterat som den kanalens sammanfattning. Detaljer är inte verifierade i denna bulletin."
+            "Konton på X rapporterar att kraftigt vinterregn översvämmat fördrivningsläger i Gaza och förvärrat skydd, sanitet och mat.",
+            "Ett inlägg hävdar också att en amerikansk general sagt att cirka 500 internationella soldater kan sättas in i Gaza inom 60 dagar. Båda punkterna är obekräftade påståenden."
           ],
-          "highlightParagraph": 0,
-          "trend": "Multi-front claims",
+          "highlightParagraph": 1,
+          "trend": "Humanitarian strain",
           "sources": [
             {
-              "label": "Kashmir News Trust",
-              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Kashmir News Trust",
-              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "id": "104-1",
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Miljö",
-          "headline": "Skalv 4,0 utanför Manhattan Beach",
+          "category": "Afrika",
+          "headline": "FN-varning om hunger i Sudan rapporteras",
           "paragraphs": [
-            "En sammanfattning rapporterar ett skalv på magnitud 4,0 fem miles västsydväst om Manhattan Beach i Kalifornien, djup 7,5 miles.",
-            "Ingen tsunamivarning eller omedelbar skada nämndes. Mildare efterskalv följde, enligt inlägget."
+            "En spridd sammanfattning säger att FN varnat för förvärrad matosäkerhet i Sudan, där angrepp mot hjälpinsatser försvårar leveranser.",
+            "Miljoner uppges drabbas av konflikt och fördrivning. Detta är ett tillskrivet påstående från X, inte ett primärt FN-uttalande."
           ],
           "highlightParagraph": 1,
-          "trend": "Local alert",
+          "trend": "Food crisis",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 106,
           "category": "Teknik",
-          "headline": "AI-skydd och kvantsäker krypto",
+          "headline": "Macron uppmanar firmor att anställa unga",
           "paragraphs": [
-            "Sammanfattningen säger att åklagare vill ha nya regler så att AI-chattbotar inte uppmuntrar vapenvåld.",
-            "Den säger också att OpenAI, Anthropic och Microsoft manar till övergång till postkvantkryptering. Endast påståenden."
+            "Inlägg säger att Frankrikes president Emmanuel Macron uppmanat företag att inte minska rekrytering av unga på grund av artificiell intelligens.",
+            "Påståendet matar en bredare debatt om huruvida AI öppnar jobb eller stänger ute unga. Det är rapporterat, inte ett verifierat tal."
           ],
-          "highlightParagraph": 1,
-          "trend": "Policy push",
+          "highlightParagraph": 0,
+          "trend": "AI and jobs",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         }
@@ -358,177 +394,195 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-04T06:33:42.187Z",
+      "updatedAt": "2026-12-05T06:31:54.609Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Escalating claims",
-        "Unconfirmed report",
-        "Contested claim",
-        "Multi-front claims",
-        "Local alert",
-        "Policy push"
+        "Regional tension",
+        "War pressure",
+        "Climate alert",
+        "Humanitarian strain",
+        "Food crisis",
+        "AI and jobs"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Welt",
-          "headline": "Moskau bestellt UK- und FR-Botschafter",
+          "category": "Nahost",
+          "headline": "Huthi-Trümmer in Riad gemeldet",
           "paragraphs": [
-            "X-Beiträge behaupten, Russland habe britische und französische Botschafter wegen eines angeblichen Ukraine-Plans einbestellt.",
-            "Andere Beiträge sagen, Drohnenangriffe trafen Kiew und beschädigten die deutsche Botschaft. Soziale Behauptungen, hier nicht bestätigt."
+            "Beiträge auf X sagen, saudische Stellen meldeten, Trümmer einer Huthi-Rakete hätten ein Bürohochhaus in Riad getroffen und vier Menschen verletzt. Die Luftabwehr der Koalition soll auch einen Marschflugkörper abgefangen haben.",
+            "Das sind unbestätigte Angaben aus Nachrichtenrunden, keine unabhängige Bestätigung. Sie nähren Rede von weiterer Eskalation im Golf."
           ],
           "highlightParagraph": 0,
-          "trend": "Escalating claims",
+          "trend": "Regional tension",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             },
             {
-              "label": "Global Situational Awareness",
-              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
-            },
-            {
-              "label": "Grok brief",
-              "url": "https://x.com/grok/status/2128344792056705301"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             },
             {
               "id": "101-1",
-              "text": "Global Situational Awareness",
-              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
-            },
-            {
-              "id": "101-2",
-              "text": "Grok brief",
-              "url": "https://x.com/grok/status/2128344792056705301"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Naher Osten",
-          "headline": "US-General zu Gaza-Truppenplan",
+          "category": "Europa",
+          "headline": "Kiew-Angriffe und Botschaftsschaden behauptet",
           "paragraphs": [
-            "Eine Nachrichtenübersicht auf X sagt, ein US-General habe erklärt, 500 internationale Truppen könnten binnen 60 Tagen nach Gaza gehen.",
-            "Die Zahl ist eine Behauptung in dem Beitrag. Kein offizieller Text liegt in der Stichprobe bei."
+            "Runden auf X beschreiben weitere russische Angriffe auf Kiew, darunter ein Einkaufszentrum, und Schäden an der deutschen Botschaft. Deutschland soll den russischen Botschafter einbestellt haben.",
+            "Ein anderer Beitrag nennt auch zivile Tote und Botschaftsschäden. Das sind umlaufende Behauptungen, keine geprüften Frontberichte."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unconfirmed report",
+          "highlightParagraph": 1,
+          "trend": "War pressure",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2128644298233045053"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "id": "102-1",
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2128644298233045053"
             }
           ]
         },
         {
           "page": 103,
-          "category": "US-Politik",
-          "headline": "Ohio-Sitz kippt nach Stimmenfund",
+          "category": "Klima",
+          "headline": "WMO warnt vor starkem El-Niño-Höhepunkt",
           "paragraphs": [
-            "Beiträge behaupten, ein Demokrat habe einen Sitz im Repräsentantenhaus von Ohio gewonnen, nachdem 2.567 fehlende Stimmzettel gefunden wurden.",
-            "Wahlbehauptungen auf X sollten mit amtlichen Zahlen geprüft werden. Der Streit bleibt offen."
+            "Beiträge zitieren die UN-Wetterbehörde: Ein Rekord-El-Niño solle in diesem und im nächsten Monat seinen Höhepunkt erreichen. Genannte Risiken: extreme Hitze, Dürre, Fluten und Ernährungsstress.",
+            "Die Warnung wird berichtet, hier nicht unabhängig geprüft. Sie gilt als große Klimageschichte bis 2027."
           ],
           "highlightParagraph": 0,
-          "trend": "Contested claim",
+          "trend": "Climate alert",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+            },
+            {
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+            },
+            {
+              "id": "103-1",
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Diplomatie",
-          "headline": "Gespräche, Rakete in Riad, Äthiopien",
+          "category": "Nahost",
+          "headline": "Gaza-Lager überflutet; Truppenplan behauptet",
           "paragraphs": [
-            "Ein Nachrichtenkonto sagt, Putin-Witkoff-Gespräche, ein Houthi-Raketenfall in Riad und ein politischer Umbruch in Äthiopien führen die globalen Themen.",
-            "Als Zusammenfassung dieses Mediums berichtet. Details sind in diesem Bulletin nicht geprüft."
+            "Konten auf X berichten, starker Winterregen habe Vertriebenenlager in Gaza überflutet und Unterkunft, Hygiene und Nahrung verschärft.",
+            "Ein Beitrag behauptet zudem, ein US-General habe gesagt, etwa 500 internationale Soldaten könnten binnen 60 Tagen nach Gaza kommen. Beides bleibt unbestätigt."
           ],
-          "highlightParagraph": 0,
-          "trend": "Multi-front claims",
+          "highlightParagraph": 1,
+          "trend": "Humanitarian strain",
           "sources": [
             {
-              "label": "Kashmir News Trust",
-              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Kashmir News Trust",
-              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "id": "104-1",
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Umwelt",
-          "headline": "Beben 4,0 vor Manhattan Beach",
+          "category": "Afrika",
+          "headline": "UN-Hungerwarnung im Sudan berichtet",
           "paragraphs": [
-            "Eine Übersicht meldet ein Beben der Stärke 4,0 fünf Meilen west-südwestlich von Manhattan Beach, Kalifornien, in 7,5 Meilen Tiefe.",
-            "Keine Tsunami-Warnung oder unmittelbare Schäden wurden genannt. Leichtere Nachbeben folgten laut Beitrag."
+            "Eine verbreitete Runde sagt, die UN habe vor wachsender Ernährungsunsicherheit im Sudan gewarnt; Angriffe auf Hilfseinsätze erschwerten Lieferungen.",
+            "Millionen sollen unter Konflikt und Vertreibung leiden. Das ist eine zugeschriebene Behauptung auf X, keine primäre UN-Mitteilung."
           ],
           "highlightParagraph": 1,
-          "trend": "Local alert",
+          "trend": "Food crisis",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 106,
-          "category": "Technologie",
-          "headline": "KI-Schutz und quantensichere Krypto",
+          "category": "Technik",
+          "headline": "Macron: Firmen sollen Jugend weiter einstellen",
           "paragraphs": [
-            "Die Übersicht sagt, Staatsanwälte wollen neue Regeln, damit KI-Chatbots keine Waffengewalt fördern.",
-            "Sie sagt auch, OpenAI, Anthropic und Microsoft drängten auf Post-Quanten-Verschlüsselung. Nur Behauptungen."
+            "Beiträge sagen, Frankreichs Präsident Emmanuel Macron habe Firmen aufgefordert, die Einstellung junger Menschen nicht wegen künstlicher Intelligenz zu kürzen.",
+            "Die Behauptung speist die Debatte, ob KI Jobs öffnet oder Jugendliche ausschließt. Sie ist berichtet, kein geprüftes Transkript."
           ],
-          "highlightParagraph": 1,
-          "trend": "Policy push",
+          "highlightParagraph": 0,
+          "trend": "AI and jobs",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         }
@@ -536,177 +590,195 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-04T06:33:42.187Z",
+      "updatedAt": "2026-12-05T06:31:54.609Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Escalating claims",
-        "Unconfirmed report",
-        "Contested claim",
-        "Multi-front claims",
-        "Local alert",
-        "Policy push"
+        "Regional tension",
+        "War pressure",
+        "Climate alert",
+        "Humanitarian strain",
+        "Food crisis",
+        "AI and jobs"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Mundo",
-          "headline": "Moscú convoca a enviados de UK y FR",
+          "category": "Oriente Medio",
+          "headline": "Restos de misil hutí, reportados en Riad",
           "paragraphs": [
-            "Publicaciones en X afirman que Rusia convocó a los embajadores británico y francés por un supuesto plan para ayudar a Ucrania.",
-            "Otras dicen que ataques con drones golpearon Kiev y dañaron la embajada de Alemania. Afirmaciones sociales, no confirmadas aquí."
+            "Publicaciones en X dicen que funcionarios saudíes informan que restos de un misil hutí golpearon una torre de oficinas en Riad e hirieron a cuatro. También se dice que las defensas de la coalición interceptaron un misil de crucero.",
+            "Son afirmaciones no verificadas de resúmenes, no una confirmación independiente. Alimentan el debate sobre una nueva escalada en el Golfo."
           ],
           "highlightParagraph": 0,
-          "trend": "Escalating claims",
+          "trend": "Regional tension",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             },
             {
-              "label": "Global Situational Awareness",
-              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
-            },
-            {
-              "label": "Grok brief",
-              "url": "https://x.com/grok/status/2128344792056705301"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             },
             {
               "id": "101-1",
-              "text": "Global Situational Awareness",
-              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
-            },
-            {
-              "id": "101-2",
-              "text": "Grok brief",
-              "url": "https://x.com/grok/status/2128344792056705301"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Oriente Medio",
-          "headline": "General de EE.UU. sobre tropas en Gaza",
+          "category": "Europa",
+          "headline": "Ataques en Kiev y daño a embajada, según posts",
           "paragraphs": [
-            "Un resumen en X dice que un general estadounidense afirmó que 500 tropas internacionales podrían desplegarse en Gaza en 60 días.",
-            "La cifra es una afirmación de esa publicación. No hay texto oficial en la muestra."
+            "Resúmenes en X describen ataques rusos continuos sobre Kiev, incluido un centro comercial, y daños en la embajada alemana. Alemania habría convocado al embajador ruso.",
+            "Otro post también menciona muertes civiles y daños en la embajada. Son afirmaciones en circulación, no informes de campo verificados."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unconfirmed report",
+          "highlightParagraph": 1,
+          "trend": "War pressure",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2128644298233045053"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "id": "102-1",
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2128644298233045053"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Política de EE.UU.",
-          "headline": "Escaño de Ohio cambia tras hallar votos",
+          "category": "Clima",
+          "headline": "La OMM alerta de un fuerte pico de El Niño",
           "paragraphs": [
-            "Publicaciones afirman que un demócrata ganó un escaño de la Cámara de Ohio tras hallarse 2.567 papeletas perdidas.",
-            "Las afirmaciones electorales en X deben contrastarse con recuentos oficiales. La disputa sigue abierta."
+            "Posts citan a la agencia meteorológica de la ONU: un El Niño récord alcanzaría su pico este mes y el próximo. Riesgos citados: calor extremo, sequía, inundaciones y presión alimentaria.",
+            "La alerta se reporta, no se verifica aquí de forma independiente. Se presenta como una gran historia climática hacia 2027."
           ],
           "highlightParagraph": 0,
-          "trend": "Contested claim",
+          "trend": "Climate alert",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+            },
+            {
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+            },
+            {
+              "id": "103-1",
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Diplomacia",
-          "headline": "Charlas, misil en Riad, Etiopía",
+          "category": "Oriente Medio",
+          "headline": "Campamentos de Gaza inundados; plan de tropas",
           "paragraphs": [
-            "Una cuenta de noticias dice que las conversaciones Putin-Witkoff, un incidente de misil hutí en Riad y un cambio político en Etiopía encabezan los temas.",
-            "Se informa como resumen de ese medio. Los detalles no están verificados en este boletín."
+            "Cuentas en X reportan que fuertes lluvias de invierno inundaron campamentos de desplazados en Gaza y empeoraron refugio, saneamiento y comida.",
+            "Un post también afirma que un general de EE. UU. dijo que unos 500 soldados internacionales podrían desplegarse en Gaza en 60 días. Ambos puntos siguen sin confirmar."
           ],
-          "highlightParagraph": 0,
-          "trend": "Multi-front claims",
+          "highlightParagraph": 1,
+          "trend": "Humanitarian strain",
           "sources": [
             {
-              "label": "Kashmir News Trust",
-              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Kashmir News Trust",
-              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "id": "104-1",
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Medio ambiente",
-          "headline": "Sismo 4,0 frente a Manhattan Beach",
+          "category": "África",
+          "headline": "Se reporta alerta de la ONU por hambre en Sudán",
           "paragraphs": [
-            "Un resumen informa un sismo de magnitud 4,0 a 5 millas al oeste-suroeste de Manhattan Beach, California, a 7,5 millas de profundidad.",
-            "No se citó alerta de tsunami ni daños inmediatos. Siguieron temblores menores, según la publicación."
+            "Un resumen difundido dice que la ONU advirtió de una inseguridad alimentaria peor en Sudán, con ataques a operaciones de ayuda que complican las entregas.",
+            "Se afirma que millones enfrentan conflicto y desplazamiento. Es una afirmación atribuida en X, no un comunicado primario de la ONU."
           ],
           "highlightParagraph": 1,
-          "trend": "Local alert",
+          "trend": "Food crisis",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 106,
           "category": "Tecnología",
-          "headline": "Salvaguardas de IA y cripto cuántica",
+          "headline": "Macron pide seguir contratando a jóvenes",
           "paragraphs": [
-            "El resumen dice que fiscales piden nuevas reglas para que los chatbots de IA no fomenten violencia armada.",
-            "También dice que OpenAI, Anthropic y Microsoft urgen el paso a cifrado poscuántico. Solo afirmaciones."
+            "Posts dicen que el presidente francés Emmanuel Macron instó a las empresas a no reducir la contratación de jóvenes por la inteligencia artificial.",
+            "La afirmación alimenta el debate sobre si la IA abrirá empleos o excluirá a los jóvenes. Se reporta, no es una transcripción verificada."
           ],
-          "highlightParagraph": 1,
-          "trend": "Policy push",
+          "highlightParagraph": 0,
+          "trend": "AI and jobs",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         }
@@ -714,177 +786,195 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-04T06:33:42.187Z",
+      "updatedAt": "2026-12-05T06:31:54.609Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Escalating claims",
-        "Unconfirmed report",
-        "Contested claim",
-        "Multi-front claims",
-        "Local alert",
-        "Policy push"
+        "Regional tension",
+        "War pressure",
+        "Climate alert",
+        "Humanitarian strain",
+        "Food crisis",
+        "AI and jobs"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Monde",
-          "headline": "Moscou convoque les envoyés UK et FR",
+          "category": "Moyen-Orient",
+          "headline": "Débris de missile houthi signalés à Riyad",
           "paragraphs": [
-            "Des posts sur X affirment que la Russie a convoqué les ambassadeurs britannique et français pour un prétendu complot d'aide à l'Ukraine.",
-            "D'autres disent que des raids de drones ont frappé Kiev et endommagé l'ambassade d'Allemagne. Affirmations sociales, non confirmées ici."
+            "Des posts sur X disent que des responsables saoudiens signalent que des débris d'un missile houthi ont frappé une tour de bureaux à Riyad, blessant quatre personnes. Les défenses de la coalition auraient aussi intercepté un missile de croisière.",
+            "Ce sont des affirmations non vérifiées issues de revues, pas une confirmation indépendante. Elles relancent les craintes d'escalade dans le Golfe."
           ],
           "highlightParagraph": 0,
-          "trend": "Escalating claims",
+          "trend": "Regional tension",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             },
             {
-              "label": "Global Situational Awareness",
-              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
-            },
-            {
-              "label": "Grok brief",
-              "url": "https://x.com/grok/status/2128344792056705301"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             },
             {
               "id": "101-1",
-              "text": "Global Situational Awareness",
-              "url": "https://x.com/GlobalSituAware/status/2128438282543354226"
-            },
-            {
-              "id": "101-2",
-              "text": "Grok brief",
-              "url": "https://x.com/grok/status/2128344792056705301"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Moyen-Orient",
-          "headline": "Général US sur troupes à Gaza",
+          "category": "Europe",
+          "headline": "Frappes à Kiev et dégâts d'ambassade allégués",
           "paragraphs": [
-            "Un récapitulatif sur X dit qu'un général américain a déclaré que 500 troupes internationales pourraient être déployées à Gaza sous 60 jours.",
-            "Le chiffre est une affirmation de ce post. Aucun texte officiel n'est joint dans l'échantillon."
+            "Des revues sur X décrivent des frappes russes continues sur Kiev, dont un centre commercial, et des dégâts à l'ambassade allemande. L'Allemagne aurait convoqué l'ambassadeur russe.",
+            "Un autre post évoque aussi des morts civils et des dégâts à l'ambassade. Ce sont des allégations en circulation, pas des rapports de terrain vérifiés."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unconfirmed report",
+          "highlightParagraph": 1,
+          "trend": "War pressure",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2128644298233045053"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "id": "102-1",
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2128644298233045053"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politique US",
-          "headline": "Siège de l'Ohio bascule après bulletins",
+          "category": "Climat",
+          "headline": "L'OMM alerte sur un fort pic El Niño",
           "paragraphs": [
-            "Des posts affirment qu'un démocrate a pris un siège de la Chambre de l'Ohio après la découverte de 2 567 bulletins manquants.",
-            "Les affirmations électorales sur X doivent être vérifiées avec les décomptes officiels. Le litige reste ouvert."
+            "Des posts citent l'agence météo de l'ONU : un El Niño record culminerait ce mois-ci et le suivant. Risques cités : chaleur extrême, sécheresse, inondations et stress alimentaire.",
+            "L'alerte est rapportée, non vérifiée ici de façon indépendante. Elle est présentée comme un grand sujet climatique jusqu'en 2027."
           ],
           "highlightParagraph": 0,
-          "trend": "Contested claim",
+          "trend": "Climate alert",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+            },
+            {
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+            },
+            {
+              "id": "103-1",
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Diplomatie",
-          "headline": "Pourparlers, missile à Riyad, Éthiopie",
+          "category": "Moyen-Orient",
+          "headline": "Camps de Gaza inondés; plan de troupes allégué",
           "paragraphs": [
-            "Un compte d'actualité dit que les entretiens Poutine-Witkoff, un incident de missile houthi à Riyad et un remaniement en Éthiopie dominent.",
-            "Rapporté comme le résumé de ce média. Les détails ne sont pas vérifiés dans ce bulletin."
+            "Des comptes sur X rapportent que de fortes pluies d'hiver ont inondé des camps de déplacés à Gaza, aggravant abri, assainissement et nourriture.",
+            "Un post affirme aussi qu'un général américain a dit qu'environ 500 soldats internationaux pourraient être déployés à Gaza sous 60 jours. Les deux points restent non confirmés."
           ],
-          "highlightParagraph": 0,
-          "trend": "Multi-front claims",
+          "highlightParagraph": 1,
+          "trend": "Humanitarian strain",
           "sources": [
             {
-              "label": "Kashmir News Trust",
-              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "label": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Kashmir News Trust",
-              "url": "https://x.com/newsagencyknt/status/2128507066486755613"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
+            },
+            {
+              "id": "104-1",
+              "text": "@snakeyesV1",
+              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Environnement",
-          "headline": "Séisme 4,0 au large de Manhattan Beach",
+          "category": "Afrique",
+          "headline": "Alerte faim de l'ONU au Soudan rapportée",
           "paragraphs": [
-            "Un récap signale un séisme de magnitude 4,0 à 5 miles à l'ouest-sud-ouest de Manhattan Beach, Californie, à 7,5 miles de profondeur.",
-            "Aucune alerte tsunami ni dégât immédiat n'a été cité. Des secousses plus faibles ont suivi, selon le post."
+            "Une revue diffusée dit que l'ONU a alerté sur une insécurité alimentaire aggravée au Soudan, des attaques contre l'aide compliquant les livraisons.",
+            "Des millions seraient confrontés au conflit et au déplacement. C'est une allégation attribuée sur X, pas un communiqué primaire de l'ONU."
           ],
           "highlightParagraph": 1,
-          "trend": "Local alert",
+          "trend": "Food crisis",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         },
         {
           "page": 106,
           "category": "Technologie",
-          "headline": "Garde-fous IA et crypto post-quantique",
+          "headline": "Macron: continuer à embaucher les jeunes",
           "paragraphs": [
-            "Le récap dit que des procureurs veulent de nouvelles règles pour que les chatbots d'IA n'encouragent pas la violence armée.",
-            "Il dit aussi qu'OpenAI, Anthropic et Microsoft pressent le passage au chiffrement post-quantique. Affirmations seulement."
+            "Des posts disent que le président français Emmanuel Macron a exhorté les entreprises à ne pas réduire le recrutement des jeunes à cause de l'intelligence artificielle.",
+            "L'allégation alimente le débat : l'IA ouvrira-t-elle des emplois ou exclura-t-elle les jeunes ? Elle est rapportée, pas une transcription vérifiée."
           ],
-          "highlightParagraph": 1,
-          "trend": "Policy push",
+          "highlightParagraph": 0,
+          "trend": "AI and jobs",
           "sources": [
             {
-              "label": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "label": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "BreakinNewz recap",
-              "url": "https://x.com/BreakinNewz01/status/2128627577032163723"
+              "text": "@tim54386",
+              "url": "https://x.com/tim54386/status/2128968449712173328"
             }
           ]
         }
