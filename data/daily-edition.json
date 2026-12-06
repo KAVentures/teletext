@@ -1,196 +1,135 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-05T06:31:54.609Z",
+      "updatedAt": "2026-12-06T06:31:47.114Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Regional tension",
-        "War pressure",
-        "Climate alert",
-        "Humanitarian strain",
-        "Food crisis",
-        "AI and jobs"
+        "US politics",
+        "crypto tech",
+        "crypto markets",
+        "demographics",
+        "India politics"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Middle East",
-          "headline": "Houthi missile debris reported in Riyadh",
+          "category": "Politics",
+          "headline": "Trump cites NSA email on Obama meetings",
           "paragraphs": [
-            "X posts say Saudi officials report debris from a Houthi missile hit a Riyadh office tower, wounding four. Coalition air defenses are also said to have intercepted a cruise missile.",
-            "These are unverified claims from news roundups, not independent confirmation. They feed talk of further Gulf escalation."
+            "Trump says a declassified NSA email shows Obama sat in on secret 2016 Russia meetings.",
+            "Defenders cite a Senate report on Russian meddling. The claim is disputed and unverified here."
           ],
-          "highlightParagraph": 0,
-          "trend": "Regional tension",
+          "highlightParagraph": 1,
+          "trend": "US politics",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "Mario Nawfal",
+              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "id": "101-1",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "Mario Nawfal",
+              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europe",
-          "headline": "Kyiv strikes and embassy damage claimed",
+          "category": "Technology",
+          "headline": "Quantum-safe Bitcoin signature claimed",
           "paragraphs": [
-            "Roundups on X describe continued Russian strikes on Kyiv, including a shopping mall, and damage to the German embassy. Germany is said to have summoned Russia's ambassador.",
-            "A separate post also notes civilian deaths and embassy damage. Treat these as circulating claims, not verified battlefield reports."
+            "A post says researchers showed a quantum-resistant Bitcoin transaction signed in under 20 seconds on a laptop.",
+            "It says the blockchain was not changed. The post gives no independent confirmation."
           ],
           "highlightParagraph": 1,
-          "trend": "War pressure",
+          "trend": "crypto tech",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2128644298233045053"
+              "label": "Bull Theory",
+              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "id": "102-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2128644298233045053"
+              "text": "Bull Theory",
+              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Climate",
-          "headline": "WMO warns of strong El Nino peak",
+          "category": "Markets",
+          "headline": "Posts claim large Bitcoin whale buys",
           "paragraphs": [
-            "Posts cite the UN weather agency saying a record El Nino should peak this month and next. Risks named include extreme heat, drought, floods and food stress.",
-            "The warning is reported, not independently checked here. It is framed as a major climate story into 2027."
+            "Accounts say whales bought 85,000 BTC, about $4 billion, during a recent dip.",
+            "They call it the biggest such buy since 2022. The figure is an unverified market claim."
           ],
-          "highlightParagraph": 0,
-          "trend": "Climate alert",
+          "highlightParagraph": 1,
+          "trend": "crypto markets",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "BITCOINLFG",
+              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "id": "103-1",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "BITCOINLFG",
+              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Middle East",
-          "headline": "Gaza camps flooded; troops plan claimed",
+          "category": "Society",
+          "headline": "German birth-rate fall fuels debate",
           "paragraphs": [
-            "X accounts report heavy winter rain flooding Gaza displacement camps, worsening shelter, sanitation and food conditions.",
-            "One post also claims a US general said about 500 international troops could deploy to Gaza within 60 days. Both points remain unconfirmed claims."
+            "Economist Stefan Homburg says births fell sharply after early 2022 and first nurseries are closing.",
+            "He links the drop to mRNA shots nine months earlier. That cause is disputed; 2026 data are preliminary."
           ],
           "highlightParagraph": 1,
-          "trend": "Humanitarian strain",
+          "trend": "demographics",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+              "label": "Stefan Homburg",
+              "url": "https://x.com/SHomburg/status/2129454613254353015"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "id": "104-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+              "text": "Stefan Homburg",
+              "url": "https://x.com/SHomburg/status/2129454613254353015"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Africa",
-          "headline": "UN hunger warning reported in Sudan",
+          "category": "India",
+          "headline": "Modi due at Madurai temple today",
           "paragraphs": [
-            "A widely shared roundup says the UN has warned of worsening food insecurity in Sudan, with attacks on aid operations complicating deliveries.",
-            "Millions are said to face conflict and displacement. This is an attributed claim from X, not a primary UN release."
+            "Posts say PM Narendra Modi will visit Thirupparankundram temple in Madurai and hold a roadshow.",
+            "He is quoted looking forward to prayers there. The visit is reported as planned for today."
           ],
-          "highlightParagraph": 1,
-          "trend": "Food crisis",
+          "highlightParagraph": 0,
+          "trend": "India politics",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "News Algebra",
+              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Technology",
-          "headline": "Macron urges firms to keep hiring youth",
-          "paragraphs": [
-            "Posts say French President Emmanuel Macron urged companies not to cut recruitment of young workers because of artificial intelligence.",
-            "The claim feeds a wider debate on whether AI will open jobs or shut young people out. It is reported, not a verified transcript."
-          ],
-          "highlightParagraph": 0,
-          "trend": "AI and jobs",
-          "sources": [
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "News Algebra",
+              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
             }
           ]
         }
@@ -198,195 +137,134 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-05T06:31:54.609Z",
+      "updatedAt": "2026-12-06T06:31:47.114Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Regional tension",
-        "War pressure",
-        "Climate alert",
-        "Humanitarian strain",
-        "Food crisis",
-        "AI and jobs"
+        "US politics",
+        "crypto tech",
+        "crypto markets",
+        "demographics",
+        "India politics"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Mellanöstern",
-          "headline": "Houthi-skrot uppges ha träffat Riyadh",
+          "category": "Politik",
+          "headline": "Trump pekar på NSA-mejl om Obama",
           "paragraphs": [
-            "Inlägg på X säger att saudiska tjänstemän uppger att skrot från en houthimissil träffade ett kontorstorn i Riyadh och skadade fyra. Koalitionens luftförsvar ska också ha stoppat en kryssningsmissil.",
-            "Det är obekräftade uppgifter från nyhetssammanfattningar, inte oberoende bekräftelse. De matar tal om vidare eskalering i Gulfen."
+            "Trump säger att ett avhemligat NSA-mejl visar att Obama satt med vid hemliga Rysslandsmöten 2016.",
+            "Försvarare hänvisar till en senatsrapport om rysk påverkan. Påståendet är omstritt och inte verifierat här."
           ],
-          "highlightParagraph": 0,
-          "trend": "Regional tension",
+          "highlightParagraph": 1,
+          "trend": "US politics",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "Mario Nawfal",
+              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "id": "101-1",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "Mario Nawfal",
+              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europa",
-          "headline": "Angrepp i Kyiv och ambassadskada uppges",
+          "category": "Teknik",
+          "headline": "Kvanttålig Bitcoin-signatur påstås",
           "paragraphs": [
-            "Sammanfattningar på X beskriver fortsatta ryska angrepp mot Kyiv, bland annat ett köpcentrum, och skador på tyska ambassaden. Tyskland ska ha kallat upp Rysslands ambassadör.",
-            "Ett annat inlägg nämner också civila dödsfall och ambassadskador. Se detta som cirkulerande påståenden, inte verifierade fältrapporter."
+            "Ett inlägg säger att forskare visade en kvantresistent Bitcoin-transaktion signerad på under 20 sekunder.",
+            "Kedjan ska inte ha ändrats. Inlägget ger ingen oberoende bekräftelse."
           ],
           "highlightParagraph": 1,
-          "trend": "War pressure",
+          "trend": "crypto tech",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2128644298233045053"
+              "label": "Bull Theory",
+              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "id": "102-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2128644298233045053"
+              "text": "Bull Theory",
+              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Klimat",
-          "headline": "WMO varnar för stark El Niño-topp",
+          "category": "Marknad",
+          "headline": "Inlägg hävdar stora Bitcoin-köp",
           "paragraphs": [
-            "Inlägg hänvisar till FN:s väderorgan, som ska ha sagt att en rekordstark El Niño toppar denna och nästa månad. Nämnda risker är extrem hetta, torka, översvämningar och matstress.",
-            "Varningen är rapporterad, inte självständigt kontrollerad här. Den beskrivs som en stor klimatnyhet in i 2027."
+            "Konton säger att valar köpte 85 000 BTC, cirka 4 miljarder dollar, under en nedgång.",
+            "Det kallas största köpet sedan 2022. Siffran är ett overifierat marknadspåstående."
           ],
-          "highlightParagraph": 0,
-          "trend": "Climate alert",
+          "highlightParagraph": 1,
+          "trend": "crypto markets",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "BITCOINLFG",
+              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "id": "103-1",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "BITCOINLFG",
+              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Mellanöstern",
-          "headline": "Gaza-läger översvämmade; truppplan uppges",
+          "category": "Samhälle",
+          "headline": "Tysk födelsetalnedgång debatteras",
           "paragraphs": [
-            "Konton på X rapporterar att kraftigt vinterregn översvämmat fördrivningsläger i Gaza och förvärrat skydd, sanitet och mat.",
-            "Ett inlägg hävdar också att en amerikansk general sagt att cirka 500 internationella soldater kan sättas in i Gaza inom 60 dagar. Båda punkterna är obekräftade påståenden."
+            "Ekonomen Stefan Homburg säger att födelsetalen föll skarpt efter början av 2022 och att första förskolor stänger.",
+            "Han kopplar fallet till mRNA-sprutor nio månader tidigare. Orsaken är omstridd; data för 2026 är preliminära."
           ],
           "highlightParagraph": 1,
-          "trend": "Humanitarian strain",
+          "trend": "demographics",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+              "label": "Stefan Homburg",
+              "url": "https://x.com/SHomburg/status/2129454613254353015"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "id": "104-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+              "text": "Stefan Homburg",
+              "url": "https://x.com/SHomburg/status/2129454613254353015"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Afrika",
-          "headline": "FN-varning om hunger i Sudan rapporteras",
+          "category": "Indien",
+          "headline": "Modi väntas till tempel i Madurai",
           "paragraphs": [
-            "En spridd sammanfattning säger att FN varnat för förvärrad matosäkerhet i Sudan, där angrepp mot hjälpinsatser försvårar leveranser.",
-            "Miljoner uppges drabbas av konflikt och fördrivning. Detta är ett tillskrivet påstående från X, inte ett primärt FN-uttalande."
+            "Inlägg säger att premiärminister Modi ska besöka Thirupparankundram-templet i Madurai och hålla roadshow.",
+            "Han uppges se fram emot bön där. Besöket anges som planerat i dag."
           ],
-          "highlightParagraph": 1,
-          "trend": "Food crisis",
+          "highlightParagraph": 0,
+          "trend": "India politics",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "News Algebra",
+              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Teknik",
-          "headline": "Macron uppmanar firmor att anställa unga",
-          "paragraphs": [
-            "Inlägg säger att Frankrikes president Emmanuel Macron uppmanat företag att inte minska rekrytering av unga på grund av artificiell intelligens.",
-            "Påståendet matar en bredare debatt om huruvida AI öppnar jobb eller stänger ute unga. Det är rapporterat, inte ett verifierat tal."
-          ],
-          "highlightParagraph": 0,
-          "trend": "AI and jobs",
-          "sources": [
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "News Algebra",
+              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
             }
           ]
         }
@@ -394,195 +272,134 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-05T06:31:54.609Z",
+      "updatedAt": "2026-12-06T06:31:47.114Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Regional tension",
-        "War pressure",
-        "Climate alert",
-        "Humanitarian strain",
-        "Food crisis",
-        "AI and jobs"
+        "US politics",
+        "crypto tech",
+        "crypto markets",
+        "demographics",
+        "India politics"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Nahost",
-          "headline": "Huthi-Trümmer in Riad gemeldet",
+          "category": "Politik",
+          "headline": "Trump nennt NSA-Mail zu Obama",
           "paragraphs": [
-            "Beiträge auf X sagen, saudische Stellen meldeten, Trümmer einer Huthi-Rakete hätten ein Bürohochhaus in Riad getroffen und vier Menschen verletzt. Die Luftabwehr der Koalition soll auch einen Marschflugkörper abgefangen haben.",
-            "Das sind unbestätigte Angaben aus Nachrichtenrunden, keine unabhängige Bestätigung. Sie nähren Rede von weiterer Eskalation im Golf."
+            "Trump sagt, eine freigegebene NSA-Mail zeige Obama bei geheimen Russland-Treffen 2016.",
+            "Verteidiger verweisen auf einen Senatsbericht zur Einflussnahme. Die Angabe ist umstritten und hier ungeprüft."
           ],
-          "highlightParagraph": 0,
-          "trend": "Regional tension",
+          "highlightParagraph": 1,
+          "trend": "US politics",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "Mario Nawfal",
+              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "id": "101-1",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "Mario Nawfal",
+              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europa",
-          "headline": "Kiew-Angriffe und Botschaftsschaden behauptet",
+          "category": "Technik",
+          "headline": "Quantensichere Bitcoin-Signatur behauptet",
           "paragraphs": [
-            "Runden auf X beschreiben weitere russische Angriffe auf Kiew, darunter ein Einkaufszentrum, und Schäden an der deutschen Botschaft. Deutschland soll den russischen Botschafter einbestellt haben.",
-            "Ein anderer Beitrag nennt auch zivile Tote und Botschaftsschäden. Das sind umlaufende Behauptungen, keine geprüften Frontberichte."
+            "Ein Post sagt, Forscher zeigten eine quantenresistente Bitcoin-Transaktion in unter 20 Sekunden.",
+            "Die Blockchain sei unverändert geblieben. Eine unabhängige Bestätigung fehlt im Post."
           ],
           "highlightParagraph": 1,
-          "trend": "War pressure",
+          "trend": "crypto tech",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2128644298233045053"
+              "label": "Bull Theory",
+              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "id": "102-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2128644298233045053"
+              "text": "Bull Theory",
+              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Klima",
-          "headline": "WMO warnt vor starkem El-Niño-Höhepunkt",
+          "category": "Märkte",
+          "headline": "Posts melden große Bitcoin-Käufe",
           "paragraphs": [
-            "Beiträge zitieren die UN-Wetterbehörde: Ein Rekord-El-Niño solle in diesem und im nächsten Monat seinen Höhepunkt erreichen. Genannte Risiken: extreme Hitze, Dürre, Fluten und Ernährungsstress.",
-            "Die Warnung wird berichtet, hier nicht unabhängig geprüft. Sie gilt als große Klimageschichte bis 2027."
+            "Konten sagen, Wale kauften 85.000 BTC, rund 4 Milliarden Dollar, während eines Rückgangs.",
+            "Es gelte als größter Kauf seit 2022. Die Zahl ist eine ungeprüfte Marktbehauptung."
           ],
-          "highlightParagraph": 0,
-          "trend": "Climate alert",
+          "highlightParagraph": 1,
+          "trend": "crypto markets",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "BITCOINLFG",
+              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "id": "103-1",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "BITCOINLFG",
+              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Nahost",
-          "headline": "Gaza-Lager überflutet; Truppenplan behauptet",
+          "category": "Gesellschaft",
+          "headline": "Debatte um deutschen Geburtenfall",
           "paragraphs": [
-            "Konten auf X berichten, starker Winterregen habe Vertriebenenlager in Gaza überflutet und Unterkunft, Hygiene und Nahrung verschärft.",
-            "Ein Beitrag behauptet zudem, ein US-General habe gesagt, etwa 500 internationale Soldaten könnten binnen 60 Tagen nach Gaza kommen. Beides bleibt unbestätigt."
+            "Ökonom Stefan Homburg sagt, die Geburtenrate sei nach Anfang 2022 stark gefallen und erste Kitas schlössen.",
+            "Er verknüpft den Fall mit mRNA-Impfungen neun Monate zuvor. Die Ursache ist umstritten; Daten 2026 sind vorläufig."
           ],
           "highlightParagraph": 1,
-          "trend": "Humanitarian strain",
+          "trend": "demographics",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+              "label": "Stefan Homburg",
+              "url": "https://x.com/SHomburg/status/2129454613254353015"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "id": "104-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+              "text": "Stefan Homburg",
+              "url": "https://x.com/SHomburg/status/2129454613254353015"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Afrika",
-          "headline": "UN-Hungerwarnung im Sudan berichtet",
+          "category": "Indien",
+          "headline": "Modi soll Tempel in Madurai besuchen",
           "paragraphs": [
-            "Eine verbreitete Runde sagt, die UN habe vor wachsender Ernährungsunsicherheit im Sudan gewarnt; Angriffe auf Hilfseinsätze erschwerten Lieferungen.",
-            "Millionen sollen unter Konflikt und Vertreibung leiden. Das ist eine zugeschriebene Behauptung auf X, keine primäre UN-Mitteilung."
+            "Posts sagen, Premier Modi besuche den Thirupparankundram-Tempel in Madurai und halte eine Roadshow.",
+            "Er freue sich auf Gebete dort. Der Besuch sei für heute geplant."
           ],
-          "highlightParagraph": 1,
-          "trend": "Food crisis",
+          "highlightParagraph": 0,
+          "trend": "India politics",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "News Algebra",
+              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Technik",
-          "headline": "Macron: Firmen sollen Jugend weiter einstellen",
-          "paragraphs": [
-            "Beiträge sagen, Frankreichs Präsident Emmanuel Macron habe Firmen aufgefordert, die Einstellung junger Menschen nicht wegen künstlicher Intelligenz zu kürzen.",
-            "Die Behauptung speist die Debatte, ob KI Jobs öffnet oder Jugendliche ausschließt. Sie ist berichtet, kein geprüftes Transkript."
-          ],
-          "highlightParagraph": 0,
-          "trend": "AI and jobs",
-          "sources": [
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "News Algebra",
+              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
             }
           ]
         }
@@ -590,195 +407,134 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-05T06:31:54.609Z",
+      "updatedAt": "2026-12-06T06:31:47.114Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Regional tension",
-        "War pressure",
-        "Climate alert",
-        "Humanitarian strain",
-        "Food crisis",
-        "AI and jobs"
+        "US politics",
+        "crypto tech",
+        "crypto markets",
+        "demographics",
+        "India politics"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Oriente Medio",
-          "headline": "Restos de misil hutí, reportados en Riad",
+          "category": "Política",
+          "headline": "Trump cita correo de la NSA sobre Obama",
           "paragraphs": [
-            "Publicaciones en X dicen que funcionarios saudíes informan que restos de un misil hutí golpearon una torre de oficinas en Riad e hirieron a cuatro. También se dice que las defensas de la coalición interceptaron un misil de crucero.",
-            "Son afirmaciones no verificadas de resúmenes, no una confirmación independiente. Alimentan el debate sobre una nueva escalada en el Golfo."
+            "Trump dice que un correo desclasificado de la NSA muestra a Obama en reuniones secretas de Rusia de 2016.",
+            "Sus defensores citan un informe del Senado sobre injerencia. La afirmación está en disputa y no verificada aquí."
           ],
-          "highlightParagraph": 0,
-          "trend": "Regional tension",
+          "highlightParagraph": 1,
+          "trend": "US politics",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "Mario Nawfal",
+              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "id": "101-1",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "Mario Nawfal",
+              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europa",
-          "headline": "Ataques en Kiev y daño a embajada, según posts",
+          "category": "Tecnología",
+          "headline": "Afirman firma Bitcoin resistente a cuántica",
           "paragraphs": [
-            "Resúmenes en X describen ataques rusos continuos sobre Kiev, incluido un centro comercial, y daños en la embajada alemana. Alemania habría convocado al embajador ruso.",
-            "Otro post también menciona muertes civiles y daños en la embajada. Son afirmaciones en circulación, no informes de campo verificados."
+            "Un post dice que investigadores mostraron una transacción Bitcoin resistente a cuántica en menos de 20 segundos.",
+            "Dice que la cadena no cambió. El mensaje no aporta confirmación independiente."
           ],
           "highlightParagraph": 1,
-          "trend": "War pressure",
+          "trend": "crypto tech",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2128644298233045053"
+              "label": "Bull Theory",
+              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "id": "102-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2128644298233045053"
+              "text": "Bull Theory",
+              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Clima",
-          "headline": "La OMM alerta de un fuerte pico de El Niño",
+          "category": "Mercados",
+          "headline": "Posts alegan grandes compras de Bitcoin",
           "paragraphs": [
-            "Posts citan a la agencia meteorológica de la ONU: un El Niño récord alcanzaría su pico este mes y el próximo. Riesgos citados: calor extremo, sequía, inundaciones y presión alimentaria.",
-            "La alerta se reporta, no se verifica aquí de forma independiente. Se presenta como una gran historia climática hacia 2027."
+            "Cuentas dicen que ballenas compraron 85.000 BTC, unos 4.000 millones de dólares, en la caída.",
+            "Lo presentan como la mayor compra desde 2022. La cifra es una afirmación de mercado no verificada."
           ],
-          "highlightParagraph": 0,
-          "trend": "Climate alert",
+          "highlightParagraph": 1,
+          "trend": "crypto markets",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "BITCOINLFG",
+              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "id": "103-1",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "BITCOINLFG",
+              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Oriente Medio",
-          "headline": "Campamentos de Gaza inundados; plan de tropas",
+          "category": "Sociedad",
+          "headline": "Debate por caída de nacimientos en Alemania",
           "paragraphs": [
-            "Cuentas en X reportan que fuertes lluvias de invierno inundaron campamentos de desplazados en Gaza y empeoraron refugio, saneamiento y comida.",
-            "Un post también afirma que un general de EE. UU. dijo que unos 500 soldados internacionales podrían desplegarse en Gaza en 60 días. Ambos puntos siguen sin confirmar."
+            "El economista Stefan Homburg dice que los nacimientos cayeron fuerte tras inicios de 2022 y cierran las primeras guarderías.",
+            "Vincula la caída a vacunas de ARNm nueve meses antes. Esa causa está en disputa; los datos de 2026 son preliminares."
           ],
           "highlightParagraph": 1,
-          "trend": "Humanitarian strain",
+          "trend": "demographics",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+              "label": "Stefan Homburg",
+              "url": "https://x.com/SHomburg/status/2129454613254353015"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "id": "104-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+              "text": "Stefan Homburg",
+              "url": "https://x.com/SHomburg/status/2129454613254353015"
             }
           ]
         },
         {
           "page": 105,
-          "category": "África",
-          "headline": "Se reporta alerta de la ONU por hambre en Sudán",
+          "category": "India",
+          "headline": "Modi visitaría templo de Madurai",
           "paragraphs": [
-            "Un resumen difundido dice que la ONU advirtió de una inseguridad alimentaria peor en Sudán, con ataques a operaciones de ayuda que complican las entregas.",
-            "Se afirma que millones enfrentan conflicto y desplazamiento. Es una afirmación atribuida en X, no un comunicado primario de la ONU."
+            "Posts dicen que el primer ministro Modi visitará el templo de Thirupparankundram en Madurai y hará un roadshow.",
+            "Se le cita esperando rezar allí. La visita se informa como prevista para hoy."
           ],
-          "highlightParagraph": 1,
-          "trend": "Food crisis",
+          "highlightParagraph": 0,
+          "trend": "India politics",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "News Algebra",
+              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Tecnología",
-          "headline": "Macron pide seguir contratando a jóvenes",
-          "paragraphs": [
-            "Posts dicen que el presidente francés Emmanuel Macron instó a las empresas a no reducir la contratación de jóvenes por la inteligencia artificial.",
-            "La afirmación alimenta el debate sobre si la IA abrirá empleos o excluirá a los jóvenes. Se reporta, no es una transcripción verificada."
-          ],
-          "highlightParagraph": 0,
-          "trend": "AI and jobs",
-          "sources": [
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "News Algebra",
+              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
             }
           ]
         }
@@ -786,195 +542,134 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-05T06:31:54.609Z",
+      "updatedAt": "2026-12-06T06:31:47.114Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Regional tension",
-        "War pressure",
-        "Climate alert",
-        "Humanitarian strain",
-        "Food crisis",
-        "AI and jobs"
+        "US politics",
+        "crypto tech",
+        "crypto markets",
+        "demographics",
+        "India politics"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Moyen-Orient",
-          "headline": "Débris de missile houthi signalés à Riyad",
+          "category": "Politique",
+          "headline": "Trump cite un mail NSA sur Obama",
           "paragraphs": [
-            "Des posts sur X disent que des responsables saoudiens signalent que des débris d'un missile houthi ont frappé une tour de bureaux à Riyad, blessant quatre personnes. Les défenses de la coalition auraient aussi intercepté un missile de croisière.",
-            "Ce sont des affirmations non vérifiées issues de revues, pas une confirmation indépendante. Elles relancent les craintes d'escalade dans le Golfe."
+            "Trump dit qu'un courriel NSA déclassifié montre Obama à des réunions secrètes Russie de 2016.",
+            "Ses défenseurs citent un rapport du Sénat sur l'ingérence. L'affirmation est contestée et non vérifiée ici."
           ],
-          "highlightParagraph": 0,
-          "trend": "Regional tension",
+          "highlightParagraph": 1,
+          "trend": "US politics",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "Mario Nawfal",
+              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "id": "101-1",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "Mario Nawfal",
+              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europe",
-          "headline": "Frappes à Kiev et dégâts d'ambassade allégués",
+          "category": "Technologie",
+          "headline": "Signature Bitcoin anti-quantique avancée",
           "paragraphs": [
-            "Des revues sur X décrivent des frappes russes continues sur Kiev, dont un centre commercial, et des dégâts à l'ambassade allemande. L'Allemagne aurait convoqué l'ambassadeur russe.",
-            "Un autre post évoque aussi des morts civils et des dégâts à l'ambassade. Ce sont des allégations en circulation, pas des rapports de terrain vérifiés."
+            "Un post dit que des chercheurs ont montré une transaction Bitcoin résistante au quantique en moins de 20 secondes.",
+            "La chaîne n'aurait pas changé. Le post ne donne aucune confirmation indépendante."
           ],
           "highlightParagraph": 1,
-          "trend": "War pressure",
+          "trend": "crypto tech",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2128644298233045053"
+              "label": "Bull Theory",
+              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "id": "102-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2128644298233045053"
+              "text": "Bull Theory",
+              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Climat",
-          "headline": "L'OMM alerte sur un fort pic El Niño",
+          "category": "Marchés",
+          "headline": "Des posts évoquent de gros achats BTC",
           "paragraphs": [
-            "Des posts citent l'agence météo de l'ONU : un El Niño record culminerait ce mois-ci et le suivant. Risques cités : chaleur extrême, sécheresse, inondations et stress alimentaire.",
-            "L'alerte est rapportée, non vérifiée ici de façon indépendante. Elle est présentée comme un grand sujet climatique jusqu'en 2027."
+            "Des comptes disent que des baleines ont acheté 85 000 BTC, environ 4 milliards de dollars, lors d'un repli.",
+            "Ce serait le plus gros achat depuis 2022. Le chiffre est une affirmation de marché non vérifiée."
           ],
-          "highlightParagraph": 0,
-          "trend": "Climate alert",
+          "highlightParagraph": 1,
+          "trend": "crypto markets",
           "sources": [
             {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "BITCOINLFG",
+              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
-            },
-            {
-              "id": "103-1",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "BITCOINLFG",
+              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Moyen-Orient",
-          "headline": "Camps de Gaza inondés; plan de troupes allégué",
+          "category": "Société",
+          "headline": "Débat sur la baisse des naissances",
           "paragraphs": [
-            "Des comptes sur X rapportent que de fortes pluies d'hiver ont inondé des camps de déplacés à Gaza, aggravant abri, assainissement et nourriture.",
-            "Un post affirme aussi qu'un général américain a dit qu'environ 500 soldats internationaux pourraient être déployés à Gaza sous 60 jours. Les deux points restent non confirmés."
+            "L'économiste Stefan Homburg dit que les naissances ont chuté après début 2022 et que les premières crèches ferment.",
+            "Il lie la baisse à des injections ARNm neuf mois plus tôt. Cette cause est contestée; les données 2026 sont provisoires."
           ],
           "highlightParagraph": 1,
-          "trend": "Humanitarian strain",
+          "trend": "demographics",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "label": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+              "label": "Stefan Homburg",
+              "url": "https://x.com/SHomburg/status/2129454613254353015"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            },
-            {
-              "id": "104-1",
-              "text": "@snakeyesV1",
-              "url": "https://x.com/snakeyesV1/status/2128684152098549954"
+              "text": "Stefan Homburg",
+              "url": "https://x.com/SHomburg/status/2129454613254353015"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Afrique",
-          "headline": "Alerte faim de l'ONU au Soudan rapportée",
+          "category": "Inde",
+          "headline": "Modi attendu au temple de Madurai",
           "paragraphs": [
-            "Une revue diffusée dit que l'ONU a alerté sur une insécurité alimentaire aggravée au Soudan, des attaques contre l'aide compliquant les livraisons.",
-            "Des millions seraient confrontés au conflit et au déplacement. C'est une allégation attribuée sur X, pas un communiqué primaire de l'ONU."
+            "Des posts disent que le PM Modi visitera le temple de Thirupparankundram à Madurai et tiendra un roadshow.",
+            "Il attendrait d'y prier. La visite est annoncée comme prévue pour aujourd'hui."
           ],
-          "highlightParagraph": 1,
-          "trend": "Food crisis",
+          "highlightParagraph": 0,
+          "trend": "India politics",
           "sources": [
             {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "label": "News Algebra",
+              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Technologie",
-          "headline": "Macron: continuer à embaucher les jeunes",
-          "paragraphs": [
-            "Des posts disent que le président français Emmanuel Macron a exhorté les entreprises à ne pas réduire le recrutement des jeunes à cause de l'intelligence artificielle.",
-            "L'allégation alimente le débat : l'IA ouvrira-t-elle des emplois ou exclura-t-elle les jeunes ? Elle est rapportée, pas une transcription vérifiée."
-          ],
-          "highlightParagraph": 0,
-          "trend": "AI and jobs",
-          "sources": [
-            {
-              "label": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@tim54386",
-              "url": "https://x.com/tim54386/status/2128968449712173328"
+              "text": "News Algebra",
+              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
             }
           ]
         }
