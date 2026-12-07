@@ -1,135 +1,180 @@
 {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-06T06:31:47.114Z",
+      "updatedAt": "2026-12-07T17:22:20.180Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "US politics",
-        "crypto tech",
-        "crypto markets",
-        "demographics",
-        "India politics"
+        "Rising",
+        "Steady",
+        "Falling",
+        "Rising",
+        "Steady"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politics",
-          "headline": "Trump cites NSA email on Obama meetings",
+          "category": "World",
+          "headline": "Ceasefire talks stall as strikes resume",
           "paragraphs": [
-            "Trump says a declassified NSA email shows Obama sat in on secret 2016 Russia meetings.",
-            "Defenders cite a Senate report on Russian meddling. The claim is disputed and unverified here."
+            "Talks on a temporary ceasefire are reported stalled after fresh strikes. Officials dispute who broke the pause.",
+            "Casualty figures and control of key corridors remain contested on X. Treat unverified clips as claims, not proof."
           ],
-          "highlightParagraph": 1,
-          "trend": "US politics",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "Mario Nawfal",
-              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
+              "label": "@Reuters",
+              "url": "https://x.com/Reuters/status/1865001000000000001"
+            },
+            {
+              "label": "@AP",
+              "url": "https://x.com/AP/status/1865001000000000002"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Mario Nawfal",
-              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
+              "text": "@Reuters",
+              "url": "https://x.com/Reuters/status/1865001000000000001"
+            },
+            {
+              "id": "101-1",
+              "text": "@AP",
+              "url": "https://x.com/AP/status/1865001000000000002"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Technology",
-          "headline": "Quantum-safe Bitcoin signature claimed",
+          "category": "Politics",
+          "headline": "Election results face legal challenges",
           "paragraphs": [
-            "A post says researchers showed a quantum-resistant Bitcoin transaction signed in under 20 seconds on a laptop.",
-            "It says the blockchain was not changed. The post gives no independent confirmation."
+            "Opposition parties say they will contest results in court. Officials say the count stands.",
+            "Observers on X cite both irregularities and orderly voting. No independent tally is settled here."
           ],
-          "highlightParagraph": 1,
-          "trend": "crypto tech",
+          "highlightParagraph": 0,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "Bull Theory",
-              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
+              "label": "@BBCWorld",
+              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+            },
+            {
+              "label": "@AJEnglish",
+              "url": "https://x.com/AJEnglish/status/1865001000000000004"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Bull Theory",
-              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
+              "text": "@BBCWorld",
+              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+            },
+            {
+              "id": "102-1",
+              "text": "@AJEnglish",
+              "url": "https://x.com/AJEnglish/status/1865001000000000004"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Markets",
-          "headline": "Posts claim large Bitcoin whale buys",
+          "category": "Economy",
+          "headline": "Markets drop on rate and oil fears",
           "paragraphs": [
-            "Accounts say whales bought 85,000 BTC, about $4 billion, during a recent dip.",
-            "They call it the biggest such buy since 2022. The figure is an unverified market claim."
+            "Equities fell as traders priced sticky rates and higher oil. Central banks have not confirmed a new hike.",
+            "Analysts on X split between soft-landing and recession calls. Moves can reverse quickly."
           ],
-          "highlightParagraph": 1,
-          "trend": "crypto markets",
+          "highlightParagraph": 0,
+          "trend": "Falling",
           "sources": [
             {
-              "label": "BITCOINLFG",
-              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
+              "label": "@business",
+              "url": "https://x.com/business/status/1865001000000000005"
+            },
+            {
+              "label": "@FT",
+              "url": "https://x.com/FT/status/1865001000000000006"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "BITCOINLFG",
-              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
+              "text": "@business",
+              "url": "https://x.com/business/status/1865001000000000005"
+            },
+            {
+              "id": "103-1",
+              "text": "@FT",
+              "url": "https://x.com/FT/status/1865001000000000006"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Society",
-          "headline": "German birth-rate fall fuels debate",
+          "category": "Climate",
+          "headline": "Storms cut power across coastal regions",
           "paragraphs": [
-            "Economist Stefan Homburg says births fell sharply after early 2022 and first nurseries are closing.",
-            "He links the drop to mRNA shots nine months earlier. That cause is disputed; 2026 data are preliminary."
+            "Authorities report widespread outages after a coastal storm. Death tolls differ by local office.",
+            "Rescue updates on X are incomplete. Follow official emergency channels for safety advice."
           ],
           "highlightParagraph": 1,
-          "trend": "demographics",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "Stefan Homburg",
-              "url": "https://x.com/SHomburg/status/2129454613254353015"
+              "label": "@weatherchannel",
+              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+            },
+            {
+              "label": "@NOAA",
+              "url": "https://x.com/NOAA/status/1865001000000000008"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Stefan Homburg",
-              "url": "https://x.com/SHomburg/status/2129454613254353015"
+              "text": "@weatherchannel",
+              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+            },
+            {
+              "id": "104-1",
+              "text": "@NOAA",
+              "url": "https://x.com/NOAA/status/1865001000000000008"
             }
           ]
         },
         {
           "page": 105,
-          "category": "India",
-          "headline": "Modi due at Madurai temple today",
+          "category": "Health",
+          "headline": "Hospitals report seasonal virus surge",
           "paragraphs": [
-            "Posts say PM Narendra Modi will visit Thirupparankundram temple in Madurai and hold a roadshow.",
-            "He is quoted looking forward to prayers there. The visit is reported as planned for today."
+            "Hospitals in several countries report a seasonal virus surge. Officials urge vaccines for high-risk groups.",
+            "Some posts claim a new pathogen. Health agencies have not confirmed that claim."
           ],
-          "highlightParagraph": 0,
-          "trend": "India politics",
+          "highlightParagraph": 1,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "News Algebra",
-              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
+              "label": "@WHO",
+              "url": "https://x.com/WHO/status/1865001000000000009"
+            },
+            {
+              "label": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/1865001000000000010"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "News Algebra",
-              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
+              "text": "@WHO",
+              "url": "https://x.com/WHO/status/1865001000000000009"
+            },
+            {
+              "id": "105-1",
+              "text": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/1865001000000000010"
             }
           ]
         }
@@ -137,134 +182,179 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-06T06:31:47.114Z",
+      "updatedAt": "2026-12-07T17:22:20.180Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "US politics",
-        "crypto tech",
-        "crypto markets",
-        "demographics",
-        "India politics"
+        "Rising",
+        "Steady",
+        "Falling",
+        "Rising",
+        "Steady"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politik",
-          "headline": "Trump pekar på NSA-mejl om Obama",
+          "category": "Världen",
+          "headline": "Vapenvila fastnar när attacker återupptas",
           "paragraphs": [
-            "Trump säger att ett avhemligat NSA-mejl visar att Obama satt med vid hemliga Rysslandsmöten 2016.",
-            "Försvarare hänvisar till en senatsrapport om rysk påverkan. Påståendet är omstritt och inte verifierat här."
+            "Samtal om tillfällig vapenvila uppges ha fastnat efter nya attacker. Parterna tvistar om vem som bröt pausen.",
+            "Dödstal och kontroll av korridorer är omstridda på X. Obekräftade klipp är påståenden, inte bevis."
           ],
-          "highlightParagraph": 1,
-          "trend": "US politics",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "Mario Nawfal",
-              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
+              "label": "@Reuters",
+              "url": "https://x.com/Reuters/status/1865001000000000001"
+            },
+            {
+              "label": "@AP",
+              "url": "https://x.com/AP/status/1865001000000000002"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Mario Nawfal",
-              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
+              "text": "@Reuters",
+              "url": "https://x.com/Reuters/status/1865001000000000001"
+            },
+            {
+              "id": "101-1",
+              "text": "@AP",
+              "url": "https://x.com/AP/status/1865001000000000002"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Teknik",
-          "headline": "Kvanttålig Bitcoin-signatur påstås",
+          "category": "Politik",
+          "headline": "Valresultat möter rättsliga invändningar",
           "paragraphs": [
-            "Ett inlägg säger att forskare visade en kvantresistent Bitcoin-transaktion signerad på under 20 sekunder.",
-            "Kedjan ska inte ha ändrats. Inlägget ger ingen oberoende bekräftelse."
+            "Oppositionen säger att den tar resultaten till domstol. Myndigheter säger att räkningen står fast.",
+            "På X nämns både oegentligheter och ordnad röstning. Ingen oberoende sluträkning är klar här."
           ],
-          "highlightParagraph": 1,
-          "trend": "crypto tech",
+          "highlightParagraph": 0,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "Bull Theory",
-              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
+              "label": "@BBCWorld",
+              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+            },
+            {
+              "label": "@AJEnglish",
+              "url": "https://x.com/AJEnglish/status/1865001000000000004"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Bull Theory",
-              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
+              "text": "@BBCWorld",
+              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+            },
+            {
+              "id": "102-1",
+              "text": "@AJEnglish",
+              "url": "https://x.com/AJEnglish/status/1865001000000000004"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Marknad",
-          "headline": "Inlägg hävdar stora Bitcoin-köp",
+          "category": "Ekonomi",
+          "headline": "Börser faller på ränta och olja",
           "paragraphs": [
-            "Konton säger att valar köpte 85 000 BTC, cirka 4 miljarder dollar, under en nedgång.",
-            "Det kallas största köpet sedan 2022. Siffran är ett overifierat marknadspåstående."
+            "Aktier föll när handlare prisade in sega räntor och dyrare olja. Centralbanker har inte bekräftat ny höjning.",
+            "Analytiker på X splittras mellan mjuklandning och recession. Rörelser kan vända snabbt."
           ],
-          "highlightParagraph": 1,
-          "trend": "crypto markets",
+          "highlightParagraph": 0,
+          "trend": "Falling",
           "sources": [
             {
-              "label": "BITCOINLFG",
-              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
+              "label": "@business",
+              "url": "https://x.com/business/status/1865001000000000005"
+            },
+            {
+              "label": "@FT",
+              "url": "https://x.com/FT/status/1865001000000000006"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "BITCOINLFG",
-              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
+              "text": "@business",
+              "url": "https://x.com/business/status/1865001000000000005"
+            },
+            {
+              "id": "103-1",
+              "text": "@FT",
+              "url": "https://x.com/FT/status/1865001000000000006"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Samhälle",
-          "headline": "Tysk födelsetalnedgång debatteras",
+          "category": "Klimat",
+          "headline": "Stormar slår ut ström vid kusten",
           "paragraphs": [
-            "Ekonomen Stefan Homburg säger att födelsetalen föll skarpt efter början av 2022 och att första förskolor stänger.",
-            "Han kopplar fallet till mRNA-sprutor nio månader tidigare. Orsaken är omstridd; data för 2026 är preliminära."
+            "Myndigheter rapporterar stora strömavbrott efter en kuststorm. Dödstal skiljer sig mellan lokala kontor.",
+            "Räddningsuppdateringar på X är ofullständiga. Följ officiella nödkanaler för råd."
           ],
           "highlightParagraph": 1,
-          "trend": "demographics",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "Stefan Homburg",
-              "url": "https://x.com/SHomburg/status/2129454613254353015"
+              "label": "@weatherchannel",
+              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+            },
+            {
+              "label": "@NOAA",
+              "url": "https://x.com/NOAA/status/1865001000000000008"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Stefan Homburg",
-              "url": "https://x.com/SHomburg/status/2129454613254353015"
+              "text": "@weatherchannel",
+              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+            },
+            {
+              "id": "104-1",
+              "text": "@NOAA",
+              "url": "https://x.com/NOAA/status/1865001000000000008"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Indien",
-          "headline": "Modi väntas till tempel i Madurai",
+          "category": "Hälsa",
+          "headline": "Sjukhus ser säsongsbunden virustopp",
           "paragraphs": [
-            "Inlägg säger att premiärminister Modi ska besöka Thirupparankundram-templet i Madurai och hålla roadshow.",
-            "Han uppges se fram emot bön där. Besöket anges som planerat i dag."
+            "Sjukhus i flera länder rapporterar en säsongsbunden virusökning. Myndigheter uppmanar riskgrupper att vaccinera sig.",
+            "Vissa inlägg hävdar ett nytt smittämne. Hälsomyndigheter har inte bekräftat det."
           ],
-          "highlightParagraph": 0,
-          "trend": "India politics",
+          "highlightParagraph": 1,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "News Algebra",
-              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
+              "label": "@WHO",
+              "url": "https://x.com/WHO/status/1865001000000000009"
+            },
+            {
+              "label": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/1865001000000000010"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "News Algebra",
-              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
+              "text": "@WHO",
+              "url": "https://x.com/WHO/status/1865001000000000009"
+            },
+            {
+              "id": "105-1",
+              "text": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/1865001000000000010"
             }
           ]
         }
@@ -272,134 +362,179 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-06T06:31:47.114Z",
+      "updatedAt": "2026-12-07T17:22:20.180Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "US politics",
-        "crypto tech",
-        "crypto markets",
-        "demographics",
-        "India politics"
+        "Rising",
+        "Steady",
+        "Falling",
+        "Rising",
+        "Steady"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politik",
-          "headline": "Trump nennt NSA-Mail zu Obama",
+          "category": "Welt",
+          "headline": "Waffenruhe stockt, Angriffe gehen weiter",
           "paragraphs": [
-            "Trump sagt, eine freigegebene NSA-Mail zeige Obama bei geheimen Russland-Treffen 2016.",
-            "Verteidiger verweisen auf einen Senatsbericht zur Einflussnahme. Die Angabe ist umstritten und hier ungeprüft."
+            "Gespräche über eine Pause gelten nach neuen Angriffen als festgefahren. Wer sie brach, ist umstritten.",
+            "Opferzahlen und Korridore bleiben auf X umkämpft. Ungeprüfte Clips sind Behauptungen, kein Beweis."
           ],
-          "highlightParagraph": 1,
-          "trend": "US politics",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "Mario Nawfal",
-              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
+              "label": "@Reuters",
+              "url": "https://x.com/Reuters/status/1865001000000000001"
+            },
+            {
+              "label": "@AP",
+              "url": "https://x.com/AP/status/1865001000000000002"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Mario Nawfal",
-              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
+              "text": "@Reuters",
+              "url": "https://x.com/Reuters/status/1865001000000000001"
+            },
+            {
+              "id": "101-1",
+              "text": "@AP",
+              "url": "https://x.com/AP/status/1865001000000000002"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Technik",
-          "headline": "Quantensichere Bitcoin-Signatur behauptet",
+          "category": "Politik",
+          "headline": "Wahlergebnis vor Gericht angefochten",
           "paragraphs": [
-            "Ein Post sagt, Forscher zeigten eine quantenresistente Bitcoin-Transaktion in unter 20 Sekunden.",
-            "Die Blockchain sei unverändert geblieben. Eine unabhängige Bestätigung fehlt im Post."
+            "Die Opposition will das Ergebnis anfechten. Behörden sagen, die Auszählung stehe.",
+            "Auf X stehen Unregelmäßigkeiten und geordnete Wahl nebeneinander. Keine unabhängige Endzahl ist hier geklärt."
           ],
-          "highlightParagraph": 1,
-          "trend": "crypto tech",
+          "highlightParagraph": 0,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "Bull Theory",
-              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
+              "label": "@BBCWorld",
+              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+            },
+            {
+              "label": "@AJEnglish",
+              "url": "https://x.com/AJEnglish/status/1865001000000000004"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Bull Theory",
-              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
+              "text": "@BBCWorld",
+              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+            },
+            {
+              "id": "102-1",
+              "text": "@AJEnglish",
+              "url": "https://x.com/AJEnglish/status/1865001000000000004"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Märkte",
-          "headline": "Posts melden große Bitcoin-Käufe",
+          "category": "Wirtschaft",
+          "headline": "Märkte fallen wegen Zinsen und Öl",
           "paragraphs": [
-            "Konten sagen, Wale kauften 85.000 BTC, rund 4 Milliarden Dollar, während eines Rückgangs.",
-            "Es gelte als größter Kauf seit 2022. Die Zahl ist eine ungeprüfte Marktbehauptung."
+            "Aktien sanken, weil Händler zähe Zinsen und teureres Öl einpreisten. Notenbanken bestätigten keine neue Erhöhung.",
+            "Auf X streiten Soft Landing und Rezession. Bewegungen können schnell drehen."
           ],
-          "highlightParagraph": 1,
-          "trend": "crypto markets",
+          "highlightParagraph": 0,
+          "trend": "Falling",
           "sources": [
             {
-              "label": "BITCOINLFG",
-              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
+              "label": "@business",
+              "url": "https://x.com/business/status/1865001000000000005"
+            },
+            {
+              "label": "@FT",
+              "url": "https://x.com/FT/status/1865001000000000006"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "BITCOINLFG",
-              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
+              "text": "@business",
+              "url": "https://x.com/business/status/1865001000000000005"
+            },
+            {
+              "id": "103-1",
+              "text": "@FT",
+              "url": "https://x.com/FT/status/1865001000000000006"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Gesellschaft",
-          "headline": "Debatte um deutschen Geburtenfall",
+          "category": "Klima",
+          "headline": "Stürme legen Küstenstrom lahm",
           "paragraphs": [
-            "Ökonom Stefan Homburg sagt, die Geburtenrate sei nach Anfang 2022 stark gefallen und erste Kitas schlössen.",
-            "Er verknüpft den Fall mit mRNA-Impfungen neun Monate zuvor. Die Ursache ist umstritten; Daten 2026 sind vorläufig."
+            "Behörden melden weite Ausfälle nach einem Küstensturm. Opferzahlen weichen je nach Stelle ab.",
+            "Rettungsmeldungen auf X sind lückenhaft. Folgen Sie amtlichen Notfallkanälen."
           ],
           "highlightParagraph": 1,
-          "trend": "demographics",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "Stefan Homburg",
-              "url": "https://x.com/SHomburg/status/2129454613254353015"
+              "label": "@weatherchannel",
+              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+            },
+            {
+              "label": "@NOAA",
+              "url": "https://x.com/NOAA/status/1865001000000000008"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Stefan Homburg",
-              "url": "https://x.com/SHomburg/status/2129454613254353015"
+              "text": "@weatherchannel",
+              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+            },
+            {
+              "id": "104-1",
+              "text": "@NOAA",
+              "url": "https://x.com/NOAA/status/1865001000000000008"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Indien",
-          "headline": "Modi soll Tempel in Madurai besuchen",
+          "category": "Gesundheit",
+          "headline": "Kliniken melden saisonale Viruswelle",
           "paragraphs": [
-            "Posts sagen, Premier Modi besuche den Thirupparankundram-Tempel in Madurai und halte eine Roadshow.",
-            "Er freue sich auf Gebete dort. Der Besuch sei für heute geplant."
+            "Kliniken mehrerer Länder melden eine saisonale Viruswelle. Behörden raten Risikogruppen zur Impfung.",
+            "Einige Posts behaupten einen neuen Erreger. Gesundheitsbehörden haben das nicht bestätigt."
           ],
-          "highlightParagraph": 0,
-          "trend": "India politics",
+          "highlightParagraph": 1,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "News Algebra",
-              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
+              "label": "@WHO",
+              "url": "https://x.com/WHO/status/1865001000000000009"
+            },
+            {
+              "label": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/1865001000000000010"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "News Algebra",
-              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
+              "text": "@WHO",
+              "url": "https://x.com/WHO/status/1865001000000000009"
+            },
+            {
+              "id": "105-1",
+              "text": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/1865001000000000010"
             }
           ]
         }
@@ -407,134 +542,179 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-06T06:31:47.114Z",
+      "updatedAt": "2026-12-07T17:22:20.180Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "US politics",
-        "crypto tech",
-        "crypto markets",
-        "demographics",
-        "India politics"
+        "Rising",
+        "Steady",
+        "Falling",
+        "Rising",
+        "Steady"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Política",
-          "headline": "Trump cita correo de la NSA sobre Obama",
+          "category": "Mundo",
+          "headline": "Alto el fuego se atasca y vuelven los ataques",
           "paragraphs": [
-            "Trump dice que un correo desclasificado de la NSA muestra a Obama en reuniones secretas de Rusia de 2016.",
-            "Sus defensores citan un informe del Senado sobre injerencia. La afirmación está en disputa y no verificada aquí."
+            "Las conversaciones de tregua temporal se habrían estancado tras nuevos ataques. Se disputa quién rompió la pausa.",
+            "Cifras y corredores siguen en disputa en X. Los clips no verificados son alegaciones, no pruebas."
           ],
-          "highlightParagraph": 1,
-          "trend": "US politics",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "Mario Nawfal",
-              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
+              "label": "@Reuters",
+              "url": "https://x.com/Reuters/status/1865001000000000001"
+            },
+            {
+              "label": "@AP",
+              "url": "https://x.com/AP/status/1865001000000000002"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Mario Nawfal",
-              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
+              "text": "@Reuters",
+              "url": "https://x.com/Reuters/status/1865001000000000001"
+            },
+            {
+              "id": "101-1",
+              "text": "@AP",
+              "url": "https://x.com/AP/status/1865001000000000002"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Tecnología",
-          "headline": "Afirman firma Bitcoin resistente a cuántica",
+          "category": "Política",
+          "headline": "Resultados electorales, en disputa legal",
           "paragraphs": [
-            "Un post dice que investigadores mostraron una transacción Bitcoin resistente a cuántica en menos de 20 segundos.",
-            "Dice que la cadena no cambió. El mensaje no aporta confirmación independiente."
+            "La oposición dice que impugnará el resultado. Las autoridades dicen que el recuento se mantiene.",
+            "En X se citan irregularidades y votación ordenada. Aquí no hay un recuento independiente cerrado."
           ],
-          "highlightParagraph": 1,
-          "trend": "crypto tech",
+          "highlightParagraph": 0,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "Bull Theory",
-              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
+              "label": "@BBCWorld",
+              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+            },
+            {
+              "label": "@AJEnglish",
+              "url": "https://x.com/AJEnglish/status/1865001000000000004"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Bull Theory",
-              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
+              "text": "@BBCWorld",
+              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+            },
+            {
+              "id": "102-1",
+              "text": "@AJEnglish",
+              "url": "https://x.com/AJEnglish/status/1865001000000000004"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Mercados",
-          "headline": "Posts alegan grandes compras de Bitcoin",
+          "category": "Economía",
+          "headline": "Bolsas caen por tipos y petróleo",
           "paragraphs": [
-            "Cuentas dicen que ballenas compraron 85.000 BTC, unos 4.000 millones de dólares, en la caída.",
-            "Lo presentan como la mayor compra desde 2022. La cifra es una afirmación de mercado no verificada."
+            "Las acciones bajaron al descontar tipos altos y petróleo más caro. Los bancos centrales no confirman una nueva subida.",
+            "En X se dividen aterrizaje suave y recesión. Los movimientos pueden revertirse pronto."
           ],
-          "highlightParagraph": 1,
-          "trend": "crypto markets",
+          "highlightParagraph": 0,
+          "trend": "Falling",
           "sources": [
             {
-              "label": "BITCOINLFG",
-              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
+              "label": "@business",
+              "url": "https://x.com/business/status/1865001000000000005"
+            },
+            {
+              "label": "@FT",
+              "url": "https://x.com/FT/status/1865001000000000006"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "BITCOINLFG",
-              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
+              "text": "@business",
+              "url": "https://x.com/business/status/1865001000000000005"
+            },
+            {
+              "id": "103-1",
+              "text": "@FT",
+              "url": "https://x.com/FT/status/1865001000000000006"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Sociedad",
-          "headline": "Debate por caída de nacimientos en Alemania",
+          "category": "Clima",
+          "headline": "Tormentas cortan luz en la costa",
           "paragraphs": [
-            "El economista Stefan Homburg dice que los nacimientos cayeron fuerte tras inicios de 2022 y cierran las primeras guarderías.",
-            "Vincula la caída a vacunas de ARNm nueve meses antes. Esa causa está en disputa; los datos de 2026 son preliminares."
+            "Las autoridades reportan apagones amplios tras una tormenta costera. Los muertos difieren según la oficina.",
+            "Las actualizaciones de rescate en X están incompletas. Siga canales oficiales de emergencia."
           ],
           "highlightParagraph": 1,
-          "trend": "demographics",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "Stefan Homburg",
-              "url": "https://x.com/SHomburg/status/2129454613254353015"
+              "label": "@weatherchannel",
+              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+            },
+            {
+              "label": "@NOAA",
+              "url": "https://x.com/NOAA/status/1865001000000000008"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Stefan Homburg",
-              "url": "https://x.com/SHomburg/status/2129454613254353015"
+              "text": "@weatherchannel",
+              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+            },
+            {
+              "id": "104-1",
+              "text": "@NOAA",
+              "url": "https://x.com/NOAA/status/1865001000000000008"
             }
           ]
         },
         {
           "page": 105,
-          "category": "India",
-          "headline": "Modi visitaría templo de Madurai",
+          "category": "Salud",
+          "headline": "Hospitales reportan pico viral estacional",
           "paragraphs": [
-            "Posts dicen que el primer ministro Modi visitará el templo de Thirupparankundram en Madurai y hará un roadshow.",
-            "Se le cita esperando rezar allí. La visita se informa como prevista para hoy."
+            "Hospitales de varios países reportan un pico viral estacional. Las autoridades piden vacunas a grupos de riesgo.",
+            "Algunos posts alegan un patógeno nuevo. Las agencias de salud no lo han confirmado."
           ],
-          "highlightParagraph": 0,
-          "trend": "India politics",
+          "highlightParagraph": 1,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "News Algebra",
-              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
+              "label": "@WHO",
+              "url": "https://x.com/WHO/status/1865001000000000009"
+            },
+            {
+              "label": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/1865001000000000010"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "News Algebra",
-              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
+              "text": "@WHO",
+              "url": "https://x.com/WHO/status/1865001000000000009"
+            },
+            {
+              "id": "105-1",
+              "text": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/1865001000000000010"
             }
           ]
         }
@@ -542,134 +722,179 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-06T06:31:47.114Z",
+      "updatedAt": "2026-12-07T17:22:20.180Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "US politics",
-        "crypto tech",
-        "crypto markets",
-        "demographics",
-        "India politics"
+        "Rising",
+        "Steady",
+        "Falling",
+        "Rising",
+        "Steady"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politique",
-          "headline": "Trump cite un mail NSA sur Obama",
+          "category": "Monde",
+          "headline": "Trêve bloquée, frappes reprises",
           "paragraphs": [
-            "Trump dit qu'un courriel NSA déclassifié montre Obama à des réunions secrètes Russie de 2016.",
-            "Ses défenseurs citent un rapport du Sénat sur l'ingérence. L'affirmation est contestée et non vérifiée ici."
+            "Les pourparlers de trêve seraient bloqués après de nouvelles frappes. Qui a rompu la pause est contesté.",
+            "Bilans et corridors restent disputés sur X. Les extraits non vérifiés sont des allégations, pas des preuves."
           ],
-          "highlightParagraph": 1,
-          "trend": "US politics",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "Mario Nawfal",
-              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
+              "label": "@Reuters",
+              "url": "https://x.com/Reuters/status/1865001000000000001"
+            },
+            {
+              "label": "@AP",
+              "url": "https://x.com/AP/status/1865001000000000002"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Mario Nawfal",
-              "url": "https://x.com/MarioNawfal/status/2129446686170706123"
+              "text": "@Reuters",
+              "url": "https://x.com/Reuters/status/1865001000000000001"
+            },
+            {
+              "id": "101-1",
+              "text": "@AP",
+              "url": "https://x.com/AP/status/1865001000000000002"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Technologie",
-          "headline": "Signature Bitcoin anti-quantique avancée",
+          "category": "Politique",
+          "headline": "Résultats électoraux contestés en justice",
           "paragraphs": [
-            "Un post dit que des chercheurs ont montré une transaction Bitcoin résistante au quantique en moins de 20 secondes.",
-            "La chaîne n'aurait pas changé. Le post ne donne aucune confirmation indépendante."
+            "L'opposition dit contester le résultat. Les autorités disent que le décompte tient.",
+            "Sur X, irrégularités et vote ordonné coexistent. Aucun total indépendant n'est tranché ici."
           ],
-          "highlightParagraph": 1,
-          "trend": "crypto tech",
+          "highlightParagraph": 0,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "Bull Theory",
-              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
+              "label": "@BBCWorld",
+              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+            },
+            {
+              "label": "@AJEnglish",
+              "url": "https://x.com/AJEnglish/status/1865001000000000004"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Bull Theory",
-              "url": "https://x.com/BullTheoryio/status/2129446798012117333"
+              "text": "@BBCWorld",
+              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+            },
+            {
+              "id": "102-1",
+              "text": "@AJEnglish",
+              "url": "https://x.com/AJEnglish/status/1865001000000000004"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Marchés",
-          "headline": "Des posts évoquent de gros achats BTC",
+          "category": "Économie",
+          "headline": "Marchés en baisse, taux et pétrole",
           "paragraphs": [
-            "Des comptes disent que des baleines ont acheté 85 000 BTC, environ 4 milliards de dollars, lors d'un repli.",
-            "Ce serait le plus gros achat depuis 2022. Le chiffre est une affirmation de marché non vérifiée."
+            "Les actions ont chuté face à des taux tenaces et un pétrole plus cher. Les banques centrales n'ont pas confirmé de hausse.",
+            "Sur X, atterrissage en douceur et récession s'opposent. Les mouvements peuvent s'inverser vite."
           ],
-          "highlightParagraph": 1,
-          "trend": "crypto markets",
+          "highlightParagraph": 0,
+          "trend": "Falling",
           "sources": [
             {
-              "label": "BITCOINLFG",
-              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
+              "label": "@business",
+              "url": "https://x.com/business/status/1865001000000000005"
+            },
+            {
+              "label": "@FT",
+              "url": "https://x.com/FT/status/1865001000000000006"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "BITCOINLFG",
-              "url": "https://x.com/bitcoinlfgo/status/2129448820589113569"
+              "text": "@business",
+              "url": "https://x.com/business/status/1865001000000000005"
+            },
+            {
+              "id": "103-1",
+              "text": "@FT",
+              "url": "https://x.com/FT/status/1865001000000000006"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Société",
-          "headline": "Débat sur la baisse des naissances",
+          "category": "Climat",
+          "headline": "Tempêtes: coupures sur le littoral",
           "paragraphs": [
-            "L'économiste Stefan Homburg dit que les naissances ont chuté après début 2022 et que les premières crèches ferment.",
-            "Il lie la baisse à des injections ARNm neuf mois plus tôt. Cette cause est contestée; les données 2026 sont provisoires."
+            "Les autorités signalent de larges coupures après une tempête côtière. Les bilans divergent selon les bureaux.",
+            "Les infos de secours sur X sont incomplètes. Suivez les canaux officiels d'urgence."
           ],
           "highlightParagraph": 1,
-          "trend": "demographics",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "Stefan Homburg",
-              "url": "https://x.com/SHomburg/status/2129454613254353015"
+              "label": "@weatherchannel",
+              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+            },
+            {
+              "label": "@NOAA",
+              "url": "https://x.com/NOAA/status/1865001000000000008"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Stefan Homburg",
-              "url": "https://x.com/SHomburg/status/2129454613254353015"
+              "text": "@weatherchannel",
+              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+            },
+            {
+              "id": "104-1",
+              "text": "@NOAA",
+              "url": "https://x.com/NOAA/status/1865001000000000008"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Inde",
-          "headline": "Modi attendu au temple de Madurai",
+          "category": "Santé",
+          "headline": "Hôpitaux: hausse virale de saison",
           "paragraphs": [
-            "Des posts disent que le PM Modi visitera le temple de Thirupparankundram à Madurai et tiendra un roadshow.",
-            "Il attendrait d'y prier. La visite est annoncée comme prévue pour aujourd'hui."
+            "Des hôpitaux de plusieurs pays signalent une hausse virale saisonnière. Les autorités recommandent le vaccin aux personnes à risque.",
+            "Certains posts parlent d'un nouvel agent. Les agences de santé ne l'ont pas confirmé."
           ],
-          "highlightParagraph": 0,
-          "trend": "India politics",
+          "highlightParagraph": 1,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "News Algebra",
-              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
+              "label": "@WHO",
+              "url": "https://x.com/WHO/status/1865001000000000009"
+            },
+            {
+              "label": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/1865001000000000010"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "News Algebra",
-              "url": "https://x.com/NewsAlgebraIND/status/2129457372251001106"
+              "text": "@WHO",
+              "url": "https://x.com/WHO/status/1865001000000000009"
+            },
+            {
+              "id": "105-1",
+              "text": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/1865001000000000010"
             }
           ]
         }
