@@ -1,180 +1,198 @@
 {
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-07T17:22:20.180Z",
+      "updatedAt": "2026-12-08T06:33:34.809Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Steady",
-        "Falling",
-        "Rising",
-        "Steady"
+        "High speculation",
+        "Political debate",
+        "Ongoing conflict talk",
+        "Diplomatic chatter",
+        "Regional politics"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "World",
-          "headline": "Ceasefire talks stall as strikes resume",
+          "category": "Conflict",
+          "headline": "Iran tensions top X discussions",
           "paragraphs": [
-            "Talks on a temporary ceasefire are reported stalled after fresh strikes. Officials dispute who broke the pause.",
-            "Casualty figures and control of key corridors remain contested on X. Treat unverified clips as claims, not proof."
+            "X users say Middle East tensions with Iran dominate current world news.",
+            "Posts speculate on possible renewed war. Treat as unverified claims."
           ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
+          "highlightParagraph": 1,
+          "trend": "High speculation",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/1865001000000000001"
+              "label": "@ChartzUp",
+              "url": "https://x.com/ChartzUp/status/2129907593632235918"
             },
             {
-              "label": "@AP",
-              "url": "https://x.com/AP/status/1865001000000000002"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+            },
+            {
+              "label": "@AJNlive",
+              "url": "https://x.com/AJNlive/status/2130059266438451617"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/1865001000000000001"
+              "text": "@ChartzUp",
+              "url": "https://x.com/ChartzUp/status/2129907593632235918"
             },
             {
               "id": "101-1",
-              "text": "@AP",
-              "url": "https://x.com/AP/status/1865001000000000002"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+            },
+            {
+              "id": "101-2",
+              "text": "@AJNlive",
+              "url": "https://x.com/AJNlive/status/2130059266438451617"
             }
           ]
         },
         {
           "page": 102,
           "category": "Politics",
-          "headline": "Election results face legal challenges",
+          "headline": "Israel leadership change claimed",
           "paragraphs": [
-            "Opposition parties say they will contest results in court. Officials say the count stands.",
-            "Observers on X cite both irregularities and orderly voting. No independent tally is settled here."
+            "Conversations on X highlight shifting leadership in Israel away from Netanyahu.",
+            "Eisenkot said to near premiership. User reports only, not official."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady",
+          "highlightParagraph": 1,
+          "trend": "Political debate",
           "sources": [
             {
-              "label": "@BBCWorld",
-              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+              "label": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
-              "label": "@AJEnglish",
-              "url": "https://x.com/AJEnglish/status/1865001000000000004"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+            },
+            {
+              "label": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@BBCWorld",
-              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+              "text": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
               "id": "102-1",
-              "text": "@AJEnglish",
-              "url": "https://x.com/AJEnglish/status/1865001000000000004"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+            },
+            {
+              "id": "102-2",
+              "text": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Economy",
-          "headline": "Markets drop on rate and oil fears",
+          "category": "War",
+          "headline": "Ukraine outlook worsens per X",
           "paragraphs": [
-            "Equities fell as traders priced sticky rates and higher oil. Central banks have not confirmed a new hike.",
-            "Analysts on X split between soft-landing and recession calls. Moves can reverse quickly."
+            "X posts claim Russia's Ukraine war quagmire will worsen with new US Congress.",
+            "Kyiv said to run on acting officials. Claims disputed and unconfirmed."
           ],
-          "highlightParagraph": 0,
-          "trend": "Falling",
+          "highlightParagraph": 1,
+          "trend": "Ongoing conflict talk",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/1865001000000000005"
+              "label": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
-              "label": "@FT",
-              "url": "https://x.com/FT/status/1865001000000000006"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/1865001000000000005"
+              "text": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
               "id": "103-1",
-              "text": "@FT",
-              "url": "https://x.com/FT/status/1865001000000000006"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Climate",
-          "headline": "Storms cut power across coastal regions",
+          "category": "Diplomacy",
+          "headline": "US-Pakistan dialogue claims rise",
           "paragraphs": [
-            "Authorities report widespread outages after a coastal storm. Death tolls differ by local office.",
-            "Rescue updates on X are incomplete. Follow official emergency channels for safety advice."
+            "Users report US resuming talks with Pakistan on deals and security.",
+            "Part of broader geopolitical updates. All from X, not verified news."
           ],
           "highlightParagraph": 1,
-          "trend": "Rising",
+          "trend": "Diplomatic chatter",
           "sources": [
             {
-              "label": "@weatherchannel",
-              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
-              "label": "@NOAA",
-              "url": "https://x.com/NOAA/status/1865001000000000008"
+              "label": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@weatherchannel",
-              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
               "id": "104-1",
-              "text": "@NOAA",
-              "url": "https://x.com/NOAA/status/1865001000000000008"
+              "text": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Health",
-          "headline": "Hospitals report seasonal virus surge",
+          "category": "Europe",
+          "headline": "EU counters Russia, Italy meets",
           "paragraphs": [
-            "Hospitals in several countries report a seasonal virus surge. Officials urge vaccines for high-risk groups.",
-            "Some posts claim a new pathogen. Health agencies have not confirmed that claim."
+            "Germany leads EU efforts toward Asia to counter Russia, per X users.",
+            "Le Pen meets Meloni in Rome. Discussions reflect claims, not facts."
           ],
           "highlightParagraph": 1,
-          "trend": "Steady",
+          "trend": "Regional politics",
           "sources": [
             {
-              "label": "@WHO",
-              "url": "https://x.com/WHO/status/1865001000000000009"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
-              "label": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/1865001000000000010"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@WHO",
-              "url": "https://x.com/WHO/status/1865001000000000009"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
               "id": "105-1",
-              "text": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/1865001000000000010"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ]
         }
@@ -182,179 +200,197 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-07T17:22:20.180Z",
+      "updatedAt": "2026-12-08T06:33:34.809Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Steady",
-        "Falling",
-        "Rising",
-        "Steady"
+        "High speculation",
+        "Political debate",
+        "Ongoing conflict talk",
+        "Diplomatic chatter",
+        "Regional politics"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Världen",
-          "headline": "Vapenvila fastnar när attacker återupptas",
+          "category": "Konflikt",
+          "headline": "Iran-spänningar toppar på X",
           "paragraphs": [
-            "Samtal om tillfällig vapenvila uppges ha fastnat efter nya attacker. Parterna tvistar om vem som bröt pausen.",
-            "Dödstal och kontroll av korridorer är omstridda på X. Obekräftade klipp är påståenden, inte bevis."
+            "X-användare säger att Mellanösternspänningar med Iran dominerar världsnyheter.",
+            "Inlägg spekulerar om förnyat krig. Behandla som overifierade påståenden."
           ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
+          "highlightParagraph": 1,
+          "trend": "High speculation",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/1865001000000000001"
+              "label": "@ChartzUp",
+              "url": "https://x.com/ChartzUp/status/2129907593632235918"
             },
             {
-              "label": "@AP",
-              "url": "https://x.com/AP/status/1865001000000000002"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+            },
+            {
+              "label": "@AJNlive",
+              "url": "https://x.com/AJNlive/status/2130059266438451617"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/1865001000000000001"
+              "text": "@ChartzUp",
+              "url": "https://x.com/ChartzUp/status/2129907593632235918"
             },
             {
               "id": "101-1",
-              "text": "@AP",
-              "url": "https://x.com/AP/status/1865001000000000002"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+            },
+            {
+              "id": "101-2",
+              "text": "@AJNlive",
+              "url": "https://x.com/AJNlive/status/2130059266438451617"
             }
           ]
         },
         {
           "page": 102,
           "category": "Politik",
-          "headline": "Valresultat möter rättsliga invändningar",
+          "headline": "Israels ledarskifte påstås",
           "paragraphs": [
-            "Oppositionen säger att den tar resultaten till domstol. Myndigheter säger att räkningen står fast.",
-            "På X nämns både oegentligheter och ordnad röstning. Ingen oberoende sluträkning är klar här."
+            "Samtal på X lyfter skiftande ledarskap i Israel bort från Netanyahu.",
+            "Eisenkot sägs närma sig premiärministerposten. Endast användarrapporter."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady",
+          "highlightParagraph": 1,
+          "trend": "Political debate",
           "sources": [
             {
-              "label": "@BBCWorld",
-              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+              "label": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
-              "label": "@AJEnglish",
-              "url": "https://x.com/AJEnglish/status/1865001000000000004"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+            },
+            {
+              "label": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@BBCWorld",
-              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+              "text": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
               "id": "102-1",
-              "text": "@AJEnglish",
-              "url": "https://x.com/AJEnglish/status/1865001000000000004"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+            },
+            {
+              "id": "102-2",
+              "text": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Ekonomi",
-          "headline": "Börser faller på ränta och olja",
+          "category": "Krig",
+          "headline": "Ukraina-utsikter förvärras på X",
           "paragraphs": [
-            "Aktier föll när handlare prisade in sega räntor och dyrare olja. Centralbanker har inte bekräftat ny höjning.",
-            "Analytiker på X splittras mellan mjuklandning och recession. Rörelser kan vända snabbt."
+            "X-inlägg hävdar att Rysslands Ukraina-krig förvärras med ny USA-kongress.",
+            "Kyiv sägs drivas av tillförordnade. Påståenden omtvistade och obekräftade."
           ],
-          "highlightParagraph": 0,
-          "trend": "Falling",
+          "highlightParagraph": 1,
+          "trend": "Ongoing conflict talk",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/1865001000000000005"
+              "label": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
-              "label": "@FT",
-              "url": "https://x.com/FT/status/1865001000000000006"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/1865001000000000005"
+              "text": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
               "id": "103-1",
-              "text": "@FT",
-              "url": "https://x.com/FT/status/1865001000000000006"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Klimat",
-          "headline": "Stormar slår ut ström vid kusten",
+          "category": "Diplomati",
+          "headline": "USA-Pakistan-dialog påstås",
           "paragraphs": [
-            "Myndigheter rapporterar stora strömavbrott efter en kuststorm. Dödstal skiljer sig mellan lokala kontor.",
-            "Räddningsuppdateringar på X är ofullständiga. Följ officiella nödkanaler för råd."
+            "Användare rapporterar att USA återupptar samtal med Pakistan om avtal.",
+            "Del av bredare uppdateringar. Allt från X, inte verifierat."
           ],
           "highlightParagraph": 1,
-          "trend": "Rising",
+          "trend": "Diplomatic chatter",
           "sources": [
             {
-              "label": "@weatherchannel",
-              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
-              "label": "@NOAA",
-              "url": "https://x.com/NOAA/status/1865001000000000008"
+              "label": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@weatherchannel",
-              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
               "id": "104-1",
-              "text": "@NOAA",
-              "url": "https://x.com/NOAA/status/1865001000000000008"
+              "text": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Hälsa",
-          "headline": "Sjukhus ser säsongsbunden virustopp",
+          "category": "Europa",
+          "headline": "EU motverkar Ryssland, Italien",
           "paragraphs": [
-            "Sjukhus i flera länder rapporterar en säsongsbunden virusökning. Myndigheter uppmanar riskgrupper att vaccinera sig.",
-            "Vissa inlägg hävdar ett nytt smittämne. Hälsomyndigheter har inte bekräftat det."
+            "Tyskland leder EU-ansträngningar mot Asien för att motverka Ryssland.",
+            "Le Pen träffar Meloni i Rom. Diskussioner speglar påståenden."
           ],
           "highlightParagraph": 1,
-          "trend": "Steady",
+          "trend": "Regional politics",
           "sources": [
             {
-              "label": "@WHO",
-              "url": "https://x.com/WHO/status/1865001000000000009"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
-              "label": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/1865001000000000010"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@WHO",
-              "url": "https://x.com/WHO/status/1865001000000000009"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
               "id": "105-1",
-              "text": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/1865001000000000010"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ]
         }
@@ -362,179 +398,197 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-07T17:22:20.180Z",
+      "updatedAt": "2026-12-08T06:33:34.809Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Steady",
-        "Falling",
-        "Rising",
-        "Steady"
+        "High speculation",
+        "Political debate",
+        "Ongoing conflict talk",
+        "Diplomatic chatter",
+        "Regional politics"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Welt",
-          "headline": "Waffenruhe stockt, Angriffe gehen weiter",
+          "category": "Konflikt",
+          "headline": "Iran-Spannungen dominieren X",
           "paragraphs": [
-            "Gespräche über eine Pause gelten nach neuen Angriffen als festgefahren. Wer sie brach, ist umstritten.",
-            "Opferzahlen und Korridore bleiben auf X umkämpft. Ungeprüfte Clips sind Behauptungen, kein Beweis."
+            "X-Nutzer sagen, Nahost-Spannungen mit Iran dominieren aktuelle Weltnachrichten.",
+            "Beiträge spekulieren über erneuten Krieg. Als unbestätigte Behauptungen behandeln."
           ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
+          "highlightParagraph": 1,
+          "trend": "High speculation",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/1865001000000000001"
+              "label": "@ChartzUp",
+              "url": "https://x.com/ChartzUp/status/2129907593632235918"
             },
             {
-              "label": "@AP",
-              "url": "https://x.com/AP/status/1865001000000000002"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+            },
+            {
+              "label": "@AJNlive",
+              "url": "https://x.com/AJNlive/status/2130059266438451617"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/1865001000000000001"
+              "text": "@ChartzUp",
+              "url": "https://x.com/ChartzUp/status/2129907593632235918"
             },
             {
               "id": "101-1",
-              "text": "@AP",
-              "url": "https://x.com/AP/status/1865001000000000002"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+            },
+            {
+              "id": "101-2",
+              "text": "@AJNlive",
+              "url": "https://x.com/AJNlive/status/2130059266438451617"
             }
           ]
         },
         {
           "page": 102,
           "category": "Politik",
-          "headline": "Wahlergebnis vor Gericht angefochten",
+          "headline": "Führungswechsel Israel behauptet",
           "paragraphs": [
-            "Die Opposition will das Ergebnis anfechten. Behörden sagen, die Auszählung stehe.",
-            "Auf X stehen Unregelmäßigkeiten und geordnete Wahl nebeneinander. Keine unabhängige Endzahl ist hier geklärt."
+            "Diskussionen auf X heben wechselnde Führung in Israel weg von Netanyahu hervor.",
+            "Eisenkot soll sich der Premierministerschaft nähern. Nur Nutzerberichte."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady",
+          "highlightParagraph": 1,
+          "trend": "Political debate",
           "sources": [
             {
-              "label": "@BBCWorld",
-              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+              "label": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
-              "label": "@AJEnglish",
-              "url": "https://x.com/AJEnglish/status/1865001000000000004"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+            },
+            {
+              "label": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@BBCWorld",
-              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+              "text": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
               "id": "102-1",
-              "text": "@AJEnglish",
-              "url": "https://x.com/AJEnglish/status/1865001000000000004"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+            },
+            {
+              "id": "102-2",
+              "text": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Wirtschaft",
-          "headline": "Märkte fallen wegen Zinsen und Öl",
+          "category": "Krieg",
+          "headline": "Ukraine-Ausblick verschlechtert",
           "paragraphs": [
-            "Aktien sanken, weil Händler zähe Zinsen und teureres Öl einpreisten. Notenbanken bestätigten keine neue Erhöhung.",
-            "Auf X streiten Soft Landing und Rezession. Bewegungen können schnell drehen."
+            "X-Beiträge behaupten, Russlands Ukraine-Krieg verschlimmert sich mit neuem US-Kongress.",
+            "Kyjiw soll mit kommissarischen Beamten laufen. Behauptungen umstritten."
           ],
-          "highlightParagraph": 0,
-          "trend": "Falling",
+          "highlightParagraph": 1,
+          "trend": "Ongoing conflict talk",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/1865001000000000005"
+              "label": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
-              "label": "@FT",
-              "url": "https://x.com/FT/status/1865001000000000006"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/1865001000000000005"
+              "text": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
               "id": "103-1",
-              "text": "@FT",
-              "url": "https://x.com/FT/status/1865001000000000006"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Klima",
-          "headline": "Stürme legen Küstenstrom lahm",
+          "category": "Diplomatie",
+          "headline": "US-Pakistan-Dialog angeblich",
           "paragraphs": [
-            "Behörden melden weite Ausfälle nach einem Küstensturm. Opferzahlen weichen je nach Stelle ab.",
-            "Rettungsmeldungen auf X sind lückenhaft. Folgen Sie amtlichen Notfallkanälen."
+            "Nutzer berichten, die USA nehmen Gespräche mit Pakistan wieder auf.",
+            "Teil breiterer Updates. Alles von X, nicht verifiziert."
           ],
           "highlightParagraph": 1,
-          "trend": "Rising",
+          "trend": "Diplomatic chatter",
           "sources": [
             {
-              "label": "@weatherchannel",
-              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
-              "label": "@NOAA",
-              "url": "https://x.com/NOAA/status/1865001000000000008"
+              "label": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@weatherchannel",
-              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
               "id": "104-1",
-              "text": "@NOAA",
-              "url": "https://x.com/NOAA/status/1865001000000000008"
+              "text": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Gesundheit",
-          "headline": "Kliniken melden saisonale Viruswelle",
+          "category": "Europa",
+          "headline": "EU kontert Russland, Italien",
           "paragraphs": [
-            "Kliniken mehrerer Länder melden eine saisonale Viruswelle. Behörden raten Risikogruppen zur Impfung.",
-            "Einige Posts behaupten einen neuen Erreger. Gesundheitsbehörden haben das nicht bestätigt."
+            "Deutschland führt EU-Bemühungen Richtung Asien an, um Russland zu kontern.",
+            "Le Pen trifft Meloni in Rom. Diskussionen spiegeln Behauptungen."
           ],
           "highlightParagraph": 1,
-          "trend": "Steady",
+          "trend": "Regional politics",
           "sources": [
             {
-              "label": "@WHO",
-              "url": "https://x.com/WHO/status/1865001000000000009"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
-              "label": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/1865001000000000010"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@WHO",
-              "url": "https://x.com/WHO/status/1865001000000000009"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
               "id": "105-1",
-              "text": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/1865001000000000010"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ]
         }
@@ -542,179 +596,197 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-07T17:22:20.180Z",
+      "updatedAt": "2026-12-08T06:33:34.809Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Steady",
-        "Falling",
-        "Rising",
-        "Steady"
+        "High speculation",
+        "Political debate",
+        "Ongoing conflict talk",
+        "Diplomatic chatter",
+        "Regional politics"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Mundo",
-          "headline": "Alto el fuego se atasca y vuelven los ataques",
+          "category": "Conflicto",
+          "headline": "Tensiones con Irán lideran en X",
           "paragraphs": [
-            "Las conversaciones de tregua temporal se habrían estancado tras nuevos ataques. Se disputa quién rompió la pausa.",
-            "Cifras y corredores siguen en disputa en X. Los clips no verificados son alegaciones, no pruebas."
+            "Usuarios de X dicen que tensiones en Oriente Medio con Irán dominan las noticias.",
+            "Publicaciones especulan sobre guerra renovada. Tratar como no verificadas."
           ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
+          "highlightParagraph": 1,
+          "trend": "High speculation",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/1865001000000000001"
+              "label": "@ChartzUp",
+              "url": "https://x.com/ChartzUp/status/2129907593632235918"
             },
             {
-              "label": "@AP",
-              "url": "https://x.com/AP/status/1865001000000000002"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+            },
+            {
+              "label": "@AJNlive",
+              "url": "https://x.com/AJNlive/status/2130059266438451617"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/1865001000000000001"
+              "text": "@ChartzUp",
+              "url": "https://x.com/ChartzUp/status/2129907593632235918"
             },
             {
               "id": "101-1",
-              "text": "@AP",
-              "url": "https://x.com/AP/status/1865001000000000002"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+            },
+            {
+              "id": "101-2",
+              "text": "@AJNlive",
+              "url": "https://x.com/AJNlive/status/2130059266438451617"
             }
           ]
         },
         {
           "page": 102,
           "category": "Política",
-          "headline": "Resultados electorales, en disputa legal",
+          "headline": "Cambio liderazgo Israel alegado",
           "paragraphs": [
-            "La oposición dice que impugnará el resultado. Las autoridades dicen que el recuento se mantiene.",
-            "En X se citan irregularidades y votación ordenada. Aquí no hay un recuento independiente cerrado."
+            "Conversaciones en X destacan cambio de liderazgo en Israel lejos de Netanyahu.",
+            "Se dice que Eisenkot se acerca al cargo. Solo informes de usuarios."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady",
+          "highlightParagraph": 1,
+          "trend": "Political debate",
           "sources": [
             {
-              "label": "@BBCWorld",
-              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+              "label": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
-              "label": "@AJEnglish",
-              "url": "https://x.com/AJEnglish/status/1865001000000000004"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+            },
+            {
+              "label": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@BBCWorld",
-              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+              "text": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
               "id": "102-1",
-              "text": "@AJEnglish",
-              "url": "https://x.com/AJEnglish/status/1865001000000000004"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+            },
+            {
+              "id": "102-2",
+              "text": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Economía",
-          "headline": "Bolsas caen por tipos y petróleo",
+          "category": "Guerra",
+          "headline": "Perspectiva Ucrania empeora",
           "paragraphs": [
-            "Las acciones bajaron al descontar tipos altos y petróleo más caro. Los bancos centrales no confirman una nueva subida.",
-            "En X se dividen aterrizaje suave y recesión. Los movimientos pueden revertirse pronto."
+            "Publicaciones en X afirman que el atolladero de Rusia en Ucrania empeorará.",
+            "Se dice que Kiev funciona con interinos. Afirmaciones disputadas."
           ],
-          "highlightParagraph": 0,
-          "trend": "Falling",
+          "highlightParagraph": 1,
+          "trend": "Ongoing conflict talk",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/1865001000000000005"
+              "label": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
-              "label": "@FT",
-              "url": "https://x.com/FT/status/1865001000000000006"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/1865001000000000005"
+              "text": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
               "id": "103-1",
-              "text": "@FT",
-              "url": "https://x.com/FT/status/1865001000000000006"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Clima",
-          "headline": "Tormentas cortan luz en la costa",
+          "category": "Diplomacia",
+          "headline": "Diálogo EE.UU.-Pakistán alegado",
           "paragraphs": [
-            "Las autoridades reportan apagones amplios tras una tormenta costera. Los muertos difieren según la oficina.",
-            "Las actualizaciones de rescate en X están incompletas. Siga canales oficiales de emergencia."
+            "Usuarios informan que EE.UU. reanuda conversaciones con Pakistán.",
+            "Parte de actualizaciones. Solo de X, no verificado."
           ],
           "highlightParagraph": 1,
-          "trend": "Rising",
+          "trend": "Diplomatic chatter",
           "sources": [
             {
-              "label": "@weatherchannel",
-              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
-              "label": "@NOAA",
-              "url": "https://x.com/NOAA/status/1865001000000000008"
+              "label": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@weatherchannel",
-              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
               "id": "104-1",
-              "text": "@NOAA",
-              "url": "https://x.com/NOAA/status/1865001000000000008"
+              "text": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Salud",
-          "headline": "Hospitales reportan pico viral estacional",
+          "category": "Europa",
+          "headline": "UE contra Rusia, reunión Italia",
           "paragraphs": [
-            "Hospitales de varios países reportan un pico viral estacional. Las autoridades piden vacunas a grupos de riesgo.",
-            "Algunos posts alegan un patógeno nuevo. Las agencias de salud no lo han confirmado."
+            "Alemania lidera esfuerzos de la UE hacia Asia para contrarrestar a Rusia.",
+            "Le Pen se reúne con Meloni en Roma. Charlas reflejan afirmaciones."
           ],
           "highlightParagraph": 1,
-          "trend": "Steady",
+          "trend": "Regional politics",
           "sources": [
             {
-              "label": "@WHO",
-              "url": "https://x.com/WHO/status/1865001000000000009"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
-              "label": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/1865001000000000010"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@WHO",
-              "url": "https://x.com/WHO/status/1865001000000000009"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
               "id": "105-1",
-              "text": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/1865001000000000010"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ]
         }
@@ -722,179 +794,197 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-07T17:22:20.180Z",
+      "updatedAt": "2026-12-08T06:33:34.809Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Steady",
-        "Falling",
-        "Rising",
-        "Steady"
+        "High speculation",
+        "Political debate",
+        "Ongoing conflict talk",
+        "Diplomatic chatter",
+        "Regional politics"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Monde",
-          "headline": "Trêve bloquée, frappes reprises",
+          "category": "Conflit",
+          "headline": "Tensions Iran en tête sur X",
           "paragraphs": [
-            "Les pourparlers de trêve seraient bloqués après de nouvelles frappes. Qui a rompu la pause est contesté.",
-            "Bilans et corridors restent disputés sur X. Les extraits non vérifiés sont des allégations, pas des preuves."
+            "Des utilisateurs X disent que les tensions au Moyen-Orient avec l'Iran dominent.",
+            "Des posts spéculent sur une guerre renouvelée. À traiter comme non vérifiées."
           ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
+          "highlightParagraph": 1,
+          "trend": "High speculation",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/1865001000000000001"
+              "label": "@ChartzUp",
+              "url": "https://x.com/ChartzUp/status/2129907593632235918"
             },
             {
-              "label": "@AP",
-              "url": "https://x.com/AP/status/1865001000000000002"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+            },
+            {
+              "label": "@AJNlive",
+              "url": "https://x.com/AJNlive/status/2130059266438451617"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/1865001000000000001"
+              "text": "@ChartzUp",
+              "url": "https://x.com/ChartzUp/status/2129907593632235918"
             },
             {
               "id": "101-1",
-              "text": "@AP",
-              "url": "https://x.com/AP/status/1865001000000000002"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+            },
+            {
+              "id": "101-2",
+              "text": "@AJNlive",
+              "url": "https://x.com/AJNlive/status/2130059266438451617"
             }
           ]
         },
         {
           "page": 102,
           "category": "Politique",
-          "headline": "Résultats électoraux contestés en justice",
+          "headline": "Changement leadership Israël",
           "paragraphs": [
-            "L'opposition dit contester le résultat. Les autorités disent que le décompte tient.",
-            "Sur X, irrégularités et vote ordonné coexistent. Aucun total indépendant n'est tranché ici."
+            "Les discussions sur X soulignent un changement de leadership loin de Netanyahu.",
+            "Eisenkot serait proche du poste. Rapports d'utilisateurs seulement."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady",
+          "highlightParagraph": 1,
+          "trend": "Political debate",
           "sources": [
             {
-              "label": "@BBCWorld",
-              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+              "label": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
-              "label": "@AJEnglish",
-              "url": "https://x.com/AJEnglish/status/1865001000000000004"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+            },
+            {
+              "label": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@BBCWorld",
-              "url": "https://x.com/BBCWorld/status/1865001000000000003"
+              "text": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
               "id": "102-1",
-              "text": "@AJEnglish",
-              "url": "https://x.com/AJEnglish/status/1865001000000000004"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+            },
+            {
+              "id": "102-2",
+              "text": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Économie",
-          "headline": "Marchés en baisse, taux et pétrole",
+          "category": "Guerre",
+          "headline": "Perspectives Ukraine s'aggravent",
           "paragraphs": [
-            "Les actions ont chuté face à des taux tenaces et un pétrole plus cher. Les banques centrales n'ont pas confirmé de hausse.",
-            "Sur X, atterrissage en douceur et récession s'opposent. Les mouvements peuvent s'inverser vite."
+            "Des posts X affirment que l'enlisement russe en Ukraine s'aggravera.",
+            "Kyiv fonctionnerait avec des intérimaires. Affirmations contestées."
           ],
-          "highlightParagraph": 0,
-          "trend": "Falling",
+          "highlightParagraph": 1,
+          "trend": "Ongoing conflict talk",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/1865001000000000005"
+              "label": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
-              "label": "@FT",
-              "url": "https://x.com/FT/status/1865001000000000006"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/1865001000000000005"
+              "text": "@cjwilliamslat",
+              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
             },
             {
               "id": "103-1",
-              "text": "@FT",
-              "url": "https://x.com/FT/status/1865001000000000006"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Climat",
-          "headline": "Tempêtes: coupures sur le littoral",
+          "category": "Diplomatie",
+          "headline": "Dialogue USA-Pakistan selon X",
           "paragraphs": [
-            "Les autorités signalent de larges coupures après une tempête côtière. Les bilans divergent selon les bureaux.",
-            "Les infos de secours sur X sont incomplètes. Suivez les canaux officiels d'urgence."
+            "Des utilisateurs rapportent que les USA reprennent le dialogue avec le Pakistan.",
+            "Partie de mises à jour. Tout de X, non vérifié."
           ],
           "highlightParagraph": 1,
-          "trend": "Rising",
+          "trend": "Diplomatic chatter",
           "sources": [
             {
-              "label": "@weatherchannel",
-              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
-              "label": "@NOAA",
-              "url": "https://x.com/NOAA/status/1865001000000000008"
+              "label": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@weatherchannel",
-              "url": "https://x.com/weatherchannel/status/1865001000000000007"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
               "id": "104-1",
-              "text": "@NOAA",
-              "url": "https://x.com/NOAA/status/1865001000000000008"
+              "text": "@Logan_Lawrence3",
+              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Santé",
-          "headline": "Hôpitaux: hausse virale de saison",
+          "category": "Europe",
+          "headline": "UE contre Russie, rencontre Italie",
           "paragraphs": [
-            "Des hôpitaux de plusieurs pays signalent une hausse virale saisonnière. Les autorités recommandent le vaccin aux personnes à risque.",
-            "Certains posts parlent d'un nouvel agent. Les agences de santé ne l'ont pas confirmé."
+            "L'Allemagne mène les efforts de l'UE vers l'Asie pour contrer la Russie.",
+            "Le Pen rencontre Meloni à Rome. Discussions reflètent des affirmations."
           ],
           "highlightParagraph": 1,
-          "trend": "Steady",
+          "trend": "Regional politics",
           "sources": [
             {
-              "label": "@WHO",
-              "url": "https://x.com/WHO/status/1865001000000000009"
+              "label": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
-              "label": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/1865001000000000010"
+              "label": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@WHO",
-              "url": "https://x.com/WHO/status/1865001000000000009"
+              "text": "@AcceptChaos_",
+              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
             },
             {
               "id": "105-1",
-              "text": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/1865001000000000010"
+              "text": "@WorldAffairsPro",
+              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
             }
           ]
         }
