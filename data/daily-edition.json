@@ -1,198 +1,180 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-08T06:33:34.809Z",
+      "updatedAt": "2026-12-09T10:47:32.585Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "High speculation",
-        "Political debate",
-        "Ongoing conflict talk",
-        "Diplomatic chatter",
-        "Regional politics"
+        "Rising",
+        "Watch",
+        "Alert",
+        "Policy",
+        "Science"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Conflict",
-          "headline": "Iran tensions top X discussions",
+          "category": "Politics",
+          "headline": "Trump ties shutdown to Ukraine aid",
           "paragraphs": [
-            "X users say Middle East tensions with Iran dominate current world news.",
-            "Posts speculate on possible renewed war. Treat as unverified claims."
+            "Posts on X say Trump may cut Ukraine aid and pull US troops if a shutdown hits this week.",
+            "They cite a Friday deadline. These are claims on X, not confirmed orders."
           ],
-          "highlightParagraph": 1,
-          "trend": "High speculation",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@ChartzUp",
-              "url": "https://x.com/ChartzUp/status/2129907593632235918"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             },
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+              "label": "DD India",
+              "url": "https://x.com/DDIndialive/status/2130223607808721071"
             },
             {
-              "label": "@AJNlive",
-              "url": "https://x.com/AJNlive/status/2130059266438451617"
+              "label": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@ChartzUp",
-              "url": "https://x.com/ChartzUp/status/2129907593632235918"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             },
             {
               "id": "101-1",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+              "text": "DD India",
+              "url": "https://x.com/DDIndialive/status/2130223607808721071"
             },
             {
               "id": "101-2",
-              "text": "@AJNlive",
-              "url": "https://x.com/AJNlive/status/2130059266438451617"
+              "text": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politics",
-          "headline": "Israel leadership change claimed",
+          "category": "Europe",
+          "headline": "AfD said to take first state post",
           "paragraphs": [
-            "Conversations on X highlight shifting leadership in Israel away from Netanyahu.",
-            "Eisenkot said to near premiership. User reports only, not official."
+            "Accounts say Germany's AfD has taken its first state premiership.",
+            "Briefings call it a postwar first. The posts do not show official confirmation."
           ],
-          "highlightParagraph": 1,
-          "trend": "Political debate",
+          "highlightParagraph": 0,
+          "trend": "Watch",
           "sources": [
             {
-              "label": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "label": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
-            },
-            {
-              "label": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "label": "World Briefing",
+              "url": "https://x.com/WorldAffairsPro/status/2130431477217440248"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "text": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
               "id": "102-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
-            },
-            {
-              "id": "102-2",
-              "text": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "text": "World Briefing",
+              "url": "https://x.com/WorldAffairsPro/status/2130431477217440248"
             }
           ]
         },
         {
           "page": 103,
-          "category": "War",
-          "headline": "Ukraine outlook worsens per X",
+          "category": "Conflict",
+          "headline": "Claims: LNG tanker fire near Hormuz",
           "paragraphs": [
-            "X posts claim Russia's Ukraine war quagmire will worsen with new US Congress.",
-            "Kyiv said to run on acting officials. Claims disputed and unconfirmed."
+            "X briefs say a Qatari LNG tanker was hit and is on fire near Hormuz.",
+            "One thread adds that two more ships were struck. Reports remain unverified."
           ],
-          "highlightParagraph": 1,
-          "trend": "Ongoing conflict talk",
+          "highlightParagraph": 0,
+          "trend": "Alert",
           "sources": [
             {
-              "label": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "label": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "label": "Anup Pandey",
+              "url": "https://x.com/dranupkpandey/status/2130272100006985882"
+            },
+            {
+              "label": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "text": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
               "id": "103-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "text": "Anup Pandey",
+              "url": "https://x.com/dranupkpandey/status/2130272100006985882"
+            },
+            {
+              "id": "103-2",
+              "text": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Diplomacy",
-          "headline": "US-Pakistan dialogue claims rise",
+          "category": "Society",
+          "headline": "UK said to lock teen social ban",
           "paragraphs": [
-            "Users report US resuming talks with Pakistan on deals and security.",
-            "Part of broader geopolitical updates. All from X, not verified news."
+            "A live X briefing says the UK has locked in a social media ban for teens.",
+            "The post does not give the law's scope or start date."
           ],
-          "highlightParagraph": 1,
-          "trend": "Diplomatic chatter",
+          "highlightParagraph": 0,
+          "trend": "Policy",
           "sources": [
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "label": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "id": "104-1",
-              "text": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Europe",
-          "headline": "EU counters Russia, Italy meets",
+          "category": "Science",
+          "headline": "NASA said to show first Roman shots",
           "paragraphs": [
-            "Germany leads EU efforts toward Asia to counter Russia, per X users.",
-            "Le Pen meets Meloni in Rome. Discussions reflect claims, not facts."
+            "Coverage on X says NASA has released the first images from the Roman Space Telescope.",
+            "The note lists the release among other headlines and does not describe the shots."
           ],
-          "highlightParagraph": 1,
-          "trend": "Regional politics",
+          "highlightParagraph": 0,
+          "trend": "Science",
           "sources": [
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "id": "105-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ]
         }
@@ -200,197 +182,179 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-08T06:33:34.809Z",
+      "updatedAt": "2026-12-09T10:47:32.585Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "High speculation",
-        "Political debate",
-        "Ongoing conflict talk",
-        "Diplomatic chatter",
-        "Regional politics"
+        "Rising",
+        "Watch",
+        "Alert",
+        "Policy",
+        "Science"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Konflikt",
-          "headline": "Iran-spänningar toppar på X",
+          "category": "Politik",
+          "headline": "Trump kopplar shutdown till Ukrainahjälp",
           "paragraphs": [
-            "X-användare säger att Mellanösternspänningar med Iran dominerar världsnyheter.",
-            "Inlägg spekulerar om förnyat krig. Behandla som overifierade påståenden."
+            "Inlägg på X säger att Trump kan skära Ukrainahjälp och dra tillbaka trupper vid en shutdown i veckan.",
+            "De nämner en deadline på fredag. Det är påståenden på X, inte bekräftade order."
           ],
-          "highlightParagraph": 1,
-          "trend": "High speculation",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@ChartzUp",
-              "url": "https://x.com/ChartzUp/status/2129907593632235918"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             },
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+              "label": "DD India",
+              "url": "https://x.com/DDIndialive/status/2130223607808721071"
             },
             {
-              "label": "@AJNlive",
-              "url": "https://x.com/AJNlive/status/2130059266438451617"
+              "label": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@ChartzUp",
-              "url": "https://x.com/ChartzUp/status/2129907593632235918"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             },
             {
               "id": "101-1",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+              "text": "DD India",
+              "url": "https://x.com/DDIndialive/status/2130223607808721071"
             },
             {
               "id": "101-2",
-              "text": "@AJNlive",
-              "url": "https://x.com/AJNlive/status/2130059266438451617"
+              "text": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politik",
-          "headline": "Israels ledarskifte påstås",
+          "category": "Europa",
+          "headline": "AfD uppges ta första delstatsposten",
           "paragraphs": [
-            "Samtal på X lyfter skiftande ledarskap i Israel bort från Netanyahu.",
-            "Eisenkot sägs närma sig premiärministerposten. Endast användarrapporter."
+            "Konton säger att Tysklands AfD har tagit sin första ministerpresidentpost.",
+            "Briefingar kallar det en efterkrigspremiär. Inläggen visar ingen officiell bekräftelse."
           ],
-          "highlightParagraph": 1,
-          "trend": "Political debate",
+          "highlightParagraph": 0,
+          "trend": "Watch",
           "sources": [
             {
-              "label": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "label": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
-            },
-            {
-              "label": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "label": "World Briefing",
+              "url": "https://x.com/WorldAffairsPro/status/2130431477217440248"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "text": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
               "id": "102-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
-            },
-            {
-              "id": "102-2",
-              "text": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "text": "World Briefing",
+              "url": "https://x.com/WorldAffairsPro/status/2130431477217440248"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Krig",
-          "headline": "Ukraina-utsikter förvärras på X",
+          "category": "Konflikt",
+          "headline": "Uppgifter: LNG-fartyg i brand vid Hormuz",
           "paragraphs": [
-            "X-inlägg hävdar att Rysslands Ukraina-krig förvärras med ny USA-kongress.",
-            "Kyiv sägs drivas av tillförordnade. Påståenden omtvistade och obekräftade."
+            "X-briefer säger att ett qatariskt LNG-fartyg träffats och brinner nära Hormuz.",
+            "En tråd tillägger att två fartyg till ska ha träffats. Rapporterna är obekräftade."
           ],
-          "highlightParagraph": 1,
-          "trend": "Ongoing conflict talk",
+          "highlightParagraph": 0,
+          "trend": "Alert",
           "sources": [
             {
-              "label": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "label": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "label": "Anup Pandey",
+              "url": "https://x.com/dranupkpandey/status/2130272100006985882"
+            },
+            {
+              "label": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "text": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
               "id": "103-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "text": "Anup Pandey",
+              "url": "https://x.com/dranupkpandey/status/2130272100006985882"
+            },
+            {
+              "id": "103-2",
+              "text": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Diplomati",
-          "headline": "USA-Pakistan-dialog påstås",
+          "category": "Samhälle",
+          "headline": "Storbritannien uppges låsa tonårsförbud",
           "paragraphs": [
-            "Användare rapporterar att USA återupptar samtal med Pakistan om avtal.",
-            "Del av bredare uppdateringar. Allt från X, inte verifierat."
+            "En livebrief på X säger att Storbritannien har låst ett förbud mot sociala medier för tonåringar.",
+            "Inlägget anger inte lagens räckvidd eller startdatum."
           ],
-          "highlightParagraph": 1,
-          "trend": "Diplomatic chatter",
+          "highlightParagraph": 0,
+          "trend": "Policy",
           "sources": [
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "label": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "id": "104-1",
-              "text": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Europa",
-          "headline": "EU motverkar Ryssland, Italien",
+          "category": "Vetenskap",
+          "headline": "NASA uppges visa första Roman-bilderna",
           "paragraphs": [
-            "Tyskland leder EU-ansträngningar mot Asien för att motverka Ryssland.",
-            "Le Pen träffar Meloni i Rom. Diskussioner speglar påståenden."
+            "Bevakning på X säger att NASA har släppt de första bilderna från Roman-rymdteleskopet.",
+            "Notisen listar släppet bland andra rubriker och beskriver inte bilderna."
           ],
-          "highlightParagraph": 1,
-          "trend": "Regional politics",
+          "highlightParagraph": 0,
+          "trend": "Science",
           "sources": [
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "id": "105-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ]
         }
@@ -398,197 +362,179 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-08T06:33:34.809Z",
+      "updatedAt": "2026-12-09T10:47:32.585Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "High speculation",
-        "Political debate",
-        "Ongoing conflict talk",
-        "Diplomatic chatter",
-        "Regional politics"
+        "Rising",
+        "Watch",
+        "Alert",
+        "Policy",
+        "Science"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Konflikt",
-          "headline": "Iran-Spannungen dominieren X",
+          "category": "Politik",
+          "headline": "Trump knüpft Shutdown an Ukrainehilfe",
           "paragraphs": [
-            "X-Nutzer sagen, Nahost-Spannungen mit Iran dominieren aktuelle Weltnachrichten.",
-            "Beiträge spekulieren über erneuten Krieg. Als unbestätigte Behauptungen behandeln."
+            "Beiträge auf X sagen, Trump könne die Ukrainehilfe kürzen und US-Truppen abziehen, falls es diese Woche zum Shutdown kommt.",
+            "Sie nennen eine Frist am Freitag. Das sind Behauptungen auf X, keine bestätigten Befehle."
           ],
-          "highlightParagraph": 1,
-          "trend": "High speculation",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@ChartzUp",
-              "url": "https://x.com/ChartzUp/status/2129907593632235918"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             },
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+              "label": "DD India",
+              "url": "https://x.com/DDIndialive/status/2130223607808721071"
             },
             {
-              "label": "@AJNlive",
-              "url": "https://x.com/AJNlive/status/2130059266438451617"
+              "label": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@ChartzUp",
-              "url": "https://x.com/ChartzUp/status/2129907593632235918"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             },
             {
               "id": "101-1",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+              "text": "DD India",
+              "url": "https://x.com/DDIndialive/status/2130223607808721071"
             },
             {
               "id": "101-2",
-              "text": "@AJNlive",
-              "url": "https://x.com/AJNlive/status/2130059266438451617"
+              "text": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politik",
-          "headline": "Führungswechsel Israel behauptet",
+          "category": "Europa",
+          "headline": "AfD soll erstes Landesamt übernehmen",
           "paragraphs": [
-            "Diskussionen auf X heben wechselnde Führung in Israel weg von Netanyahu hervor.",
-            "Eisenkot soll sich der Premierministerschaft nähern. Nur Nutzerberichte."
+            "Konten sagen, Deutschlands AfD habe erstmals ein Ministerpräsidentenamt übernommen.",
+            "Briefings nennen es eine Nachkriegspremiere. Die Posts zeigen keine offizielle Bestätigung."
           ],
-          "highlightParagraph": 1,
-          "trend": "Political debate",
+          "highlightParagraph": 0,
+          "trend": "Watch",
           "sources": [
             {
-              "label": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "label": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
-            },
-            {
-              "label": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "label": "World Briefing",
+              "url": "https://x.com/WorldAffairsPro/status/2130431477217440248"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "text": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
               "id": "102-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
-            },
-            {
-              "id": "102-2",
-              "text": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "text": "World Briefing",
+              "url": "https://x.com/WorldAffairsPro/status/2130431477217440248"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Krieg",
-          "headline": "Ukraine-Ausblick verschlechtert",
+          "category": "Konflikt",
+          "headline": "Berichte: LNG-Tanker bei Hormus in Brand",
           "paragraphs": [
-            "X-Beiträge behaupten, Russlands Ukraine-Krieg verschlimmert sich mit neuem US-Kongress.",
-            "Kyjiw soll mit kommissarischen Beamten laufen. Behauptungen umstritten."
+            "X-Briefs sagen, ein katarischer LNG-Tanker sei nahe Hormus getroffen worden und brenne.",
+            "Ein Thread ergänzt, zwei weitere Schiffe seien getroffen worden. Die Berichte sind unbestätigt."
           ],
-          "highlightParagraph": 1,
-          "trend": "Ongoing conflict talk",
+          "highlightParagraph": 0,
+          "trend": "Alert",
           "sources": [
             {
-              "label": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "label": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "label": "Anup Pandey",
+              "url": "https://x.com/dranupkpandey/status/2130272100006985882"
+            },
+            {
+              "label": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "text": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
               "id": "103-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "text": "Anup Pandey",
+              "url": "https://x.com/dranupkpandey/status/2130272100006985882"
+            },
+            {
+              "id": "103-2",
+              "text": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Diplomatie",
-          "headline": "US-Pakistan-Dialog angeblich",
+          "category": "Gesellschaft",
+          "headline": "UK soll Social-Ban für Teens festlegen",
           "paragraphs": [
-            "Nutzer berichten, die USA nehmen Gespräche mit Pakistan wieder auf.",
-            "Teil breiterer Updates. Alles von X, nicht verifiziert."
+            "Ein Live-Briefing auf X sagt, das Vereinigte Königreich habe ein Social-Media-Verbot für Teens festgeschrieben.",
+            "Der Post nennt weder Reichweite noch Startdatum des Gesetzes."
           ],
-          "highlightParagraph": 1,
-          "trend": "Diplomatic chatter",
+          "highlightParagraph": 0,
+          "trend": "Policy",
           "sources": [
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "label": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "id": "104-1",
-              "text": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Europa",
-          "headline": "EU kontert Russland, Italien",
+          "category": "Wissenschaft",
+          "headline": "NASA soll erste Roman-Bilder zeigen",
           "paragraphs": [
-            "Deutschland führt EU-Bemühungen Richtung Asien an, um Russland zu kontern.",
-            "Le Pen trifft Meloni in Rom. Diskussionen spiegeln Behauptungen."
+            "Berichterstattung auf X sagt, die NASA habe die ersten Bilder des Roman-Weltraumteleskops veröffentlicht.",
+            "Die Notiz nennt das Release nur neben anderen Schlagzeilen und beschreibt die Aufnahmen nicht."
           ],
-          "highlightParagraph": 1,
-          "trend": "Regional politics",
+          "highlightParagraph": 0,
+          "trend": "Science",
           "sources": [
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "id": "105-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ]
         }
@@ -596,197 +542,179 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-08T06:33:34.809Z",
+      "updatedAt": "2026-12-09T10:47:32.585Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "High speculation",
-        "Political debate",
-        "Ongoing conflict talk",
-        "Diplomatic chatter",
-        "Regional politics"
+        "Rising",
+        "Watch",
+        "Alert",
+        "Policy",
+        "Science"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Conflicto",
-          "headline": "Tensiones con Irán lideran en X",
+          "category": "Política",
+          "headline": "Trump liga el cierre a la ayuda a Ucrania",
           "paragraphs": [
-            "Usuarios de X dicen que tensiones en Oriente Medio con Irán dominan las noticias.",
-            "Publicaciones especulan sobre guerra renovada. Tratar como no verificadas."
+            "Publicaciones en X dicen que Trump podría cortar la ayuda a Ucrania y retirar tropas si hay un cierre esta semana.",
+            "Citan un plazo el viernes. Son afirmaciones en X, no órdenes confirmadas."
           ],
-          "highlightParagraph": 1,
-          "trend": "High speculation",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@ChartzUp",
-              "url": "https://x.com/ChartzUp/status/2129907593632235918"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             },
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+              "label": "DD India",
+              "url": "https://x.com/DDIndialive/status/2130223607808721071"
             },
             {
-              "label": "@AJNlive",
-              "url": "https://x.com/AJNlive/status/2130059266438451617"
+              "label": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@ChartzUp",
-              "url": "https://x.com/ChartzUp/status/2129907593632235918"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             },
             {
               "id": "101-1",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+              "text": "DD India",
+              "url": "https://x.com/DDIndialive/status/2130223607808721071"
             },
             {
               "id": "101-2",
-              "text": "@AJNlive",
-              "url": "https://x.com/AJNlive/status/2130059266438451617"
+              "text": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Política",
-          "headline": "Cambio liderazgo Israel alegado",
+          "category": "Europa",
+          "headline": "AfD asumiría su primer cargo regional",
           "paragraphs": [
-            "Conversaciones en X destacan cambio de liderazgo en Israel lejos de Netanyahu.",
-            "Se dice que Eisenkot se acerca al cargo. Solo informes de usuarios."
+            "Cuentas dicen que la AfD alemana ha tomado su primera jefatura de un estado.",
+            "Los resúmenes lo llaman una primicia de posguerra. Los posts no muestran confirmación oficial."
           ],
-          "highlightParagraph": 1,
-          "trend": "Political debate",
+          "highlightParagraph": 0,
+          "trend": "Watch",
           "sources": [
             {
-              "label": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "label": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
-            },
-            {
-              "label": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "label": "World Briefing",
+              "url": "https://x.com/WorldAffairsPro/status/2130431477217440248"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "text": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
               "id": "102-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
-            },
-            {
-              "id": "102-2",
-              "text": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "text": "World Briefing",
+              "url": "https://x.com/WorldAffairsPro/status/2130431477217440248"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Guerra",
-          "headline": "Perspectiva Ucrania empeora",
+          "category": "Conflicto",
+          "headline": "Informes: metanero en llamas cerca de Ormuz",
           "paragraphs": [
-            "Publicaciones en X afirman que el atolladero de Rusia en Ucrania empeorará.",
-            "Se dice que Kiev funciona con interinos. Afirmaciones disputadas."
+            "Resúmenes en X dicen que un metanero catarí fue alcanzado y arde cerca de Ormuz.",
+            "Un hilo añade que otros dos barcos fueron golpeados. Los informes siguen sin verificar."
           ],
-          "highlightParagraph": 1,
-          "trend": "Ongoing conflict talk",
+          "highlightParagraph": 0,
+          "trend": "Alert",
           "sources": [
             {
-              "label": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "label": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "label": "Anup Pandey",
+              "url": "https://x.com/dranupkpandey/status/2130272100006985882"
+            },
+            {
+              "label": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "text": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
               "id": "103-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "text": "Anup Pandey",
+              "url": "https://x.com/dranupkpandey/status/2130272100006985882"
+            },
+            {
+              "id": "103-2",
+              "text": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Diplomacia",
-          "headline": "Diálogo EE.UU.-Pakistán alegado",
+          "category": "Sociedad",
+          "headline": "Reino Unido fijaría veto social a teens",
           "paragraphs": [
-            "Usuarios informan que EE.UU. reanuda conversaciones con Pakistán.",
-            "Parte de actualizaciones. Solo de X, no verificado."
+            "Un briefing en directo en X dice que el Reino Unido ha fijado un veto a redes sociales para adolescentes.",
+            "El post no da el alcance de la ley ni la fecha de inicio."
           ],
-          "highlightParagraph": 1,
-          "trend": "Diplomatic chatter",
+          "highlightParagraph": 0,
+          "trend": "Policy",
           "sources": [
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "label": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "id": "104-1",
-              "text": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Europa",
-          "headline": "UE contra Rusia, reunión Italia",
+          "category": "Ciencia",
+          "headline": "NASA mostraría las primeras fotos Roman",
           "paragraphs": [
-            "Alemania lidera esfuerzos de la UE hacia Asia para contrarrestar a Rusia.",
-            "Le Pen se reúne con Meloni en Roma. Charlas reflejan afirmaciones."
+            "La cobertura en X dice que la NASA ha publicado las primeras imágenes del telescopio espacial Roman.",
+            "La nota lo lista entre otros titulares y no describe las fotos."
           ],
-          "highlightParagraph": 1,
-          "trend": "Regional politics",
+          "highlightParagraph": 0,
+          "trend": "Science",
           "sources": [
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "id": "105-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ]
         }
@@ -794,197 +722,179 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-08T06:33:34.809Z",
+      "updatedAt": "2026-12-09T10:47:32.585Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "High speculation",
-        "Political debate",
-        "Ongoing conflict talk",
-        "Diplomatic chatter",
-        "Regional politics"
+        "Rising",
+        "Watch",
+        "Alert",
+        "Policy",
+        "Science"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Conflit",
-          "headline": "Tensions Iran en tête sur X",
+          "category": "Politique",
+          "headline": "Trump lie le shutdown à l'aide Ukraine",
           "paragraphs": [
-            "Des utilisateurs X disent que les tensions au Moyen-Orient avec l'Iran dominent.",
-            "Des posts spéculent sur une guerre renouvelée. À traiter comme non vérifiées."
+            "Des posts sur X disent que Trump pourrait couper l'aide à l'Ukraine et retirer des troupes si un shutdown a lieu cette semaine.",
+            "Ils citent une échéance vendredi. Ce sont des allégations sur X, pas des ordres confirmés."
           ],
-          "highlightParagraph": 1,
-          "trend": "High speculation",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@ChartzUp",
-              "url": "https://x.com/ChartzUp/status/2129907593632235918"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             },
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+              "label": "DD India",
+              "url": "https://x.com/DDIndialive/status/2130223607808721071"
             },
             {
-              "label": "@AJNlive",
-              "url": "https://x.com/AJNlive/status/2130059266438451617"
+              "label": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@ChartzUp",
-              "url": "https://x.com/ChartzUp/status/2129907593632235918"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             },
             {
               "id": "101-1",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
+              "text": "DD India",
+              "url": "https://x.com/DDIndialive/status/2130223607808721071"
             },
             {
               "id": "101-2",
-              "text": "@AJNlive",
-              "url": "https://x.com/AJNlive/status/2130059266438451617"
+              "text": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politique",
-          "headline": "Changement leadership Israël",
+          "category": "Europe",
+          "headline": "L'AfD prendrait un premier poste régional",
           "paragraphs": [
-            "Les discussions sur X soulignent un changement de leadership loin de Netanyahu.",
-            "Eisenkot serait proche du poste. Rapports d'utilisateurs seulement."
+            "Des comptes disent que l'AfD allemande a pris sa première présidence de Land.",
+            "Des briefings parlent d'une première d'après-guerre. Les posts ne montrent pas de confirmation officielle."
           ],
-          "highlightParagraph": 1,
-          "trend": "Political debate",
+          "highlightParagraph": 0,
+          "trend": "Watch",
           "sources": [
             {
-              "label": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "label": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
-            },
-            {
-              "label": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "label": "World Briefing",
+              "url": "https://x.com/WorldAffairsPro/status/2130431477217440248"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "text": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
               "id": "102-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
-            },
-            {
-              "id": "102-2",
-              "text": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "text": "World Briefing",
+              "url": "https://x.com/WorldAffairsPro/status/2130431477217440248"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Guerre",
-          "headline": "Perspectives Ukraine s'aggravent",
+          "category": "Conflit",
+          "headline": "Alertes: méthanier en feu près d'Ormuz",
           "paragraphs": [
-            "Des posts X affirment que l'enlisement russe en Ukraine s'aggravera.",
-            "Kyiv fonctionnerait avec des intérimaires. Affirmations contestées."
+            "Des briefs sur X disent qu'un méthanier qatari a été touché et brûle près d'Ormuz.",
+            "Un fil ajoute que deux autres navires ont été frappés. Ces rapports restent non vérifiés."
           ],
-          "highlightParagraph": 1,
-          "trend": "Ongoing conflict talk",
+          "highlightParagraph": 0,
+          "trend": "Alert",
           "sources": [
             {
-              "label": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "label": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "label": "Anup Pandey",
+              "url": "https://x.com/dranupkpandey/status/2130272100006985882"
+            },
+            {
+              "label": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@cjwilliamslat",
-              "url": "https://x.com/cjwilliamslat/status/2129972879454519795"
+              "text": "Yumeiro",
+              "url": "https://x.com/ComicGo50/status/2130415823143760363"
             },
             {
               "id": "103-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "text": "Anup Pandey",
+              "url": "https://x.com/dranupkpandey/status/2130272100006985882"
+            },
+            {
+              "id": "103-2",
+              "text": "X-World Brief",
+              "url": "https://x.com/pleasegeaux/status/2130143993388269818"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Diplomatie",
-          "headline": "Dialogue USA-Pakistan selon X",
+          "category": "Société",
+          "headline": "Le Royaume-Uni verrouillerait un ban ados",
           "paragraphs": [
-            "Des utilisateurs rapportent que les USA reprennent le dialogue avec le Pakistan.",
-            "Partie de mises à jour. Tout de X, non vérifié."
+            "Un briefing en direct sur X dit que le Royaume-Uni a verrouillé un ban des réseaux sociaux pour les ados.",
+            "Le post ne donne ni la portée de la loi ni la date d'entrée en vigueur."
           ],
-          "highlightParagraph": 1,
-          "trend": "Diplomatic chatter",
+          "highlightParagraph": 0,
+          "trend": "Policy",
           "sources": [
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "label": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "id": "104-1",
-              "text": "@Logan_Lawrence3",
-              "url": "https://x.com/Logan_Lawrence3/status/2130083716328222832"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Europe",
-          "headline": "UE contre Russie, rencontre Italie",
+          "category": "Science",
+          "headline": "La NASA montrerait les premiers clichés Roman",
           "paragraphs": [
-            "L'Allemagne mène les efforts de l'UE vers l'Asie pour contrer la Russie.",
-            "Le Pen rencontre Meloni à Rome. Discussions reflètent des affirmations."
+            "Des comptes sur X disent que la NASA a publié les premières images du télescope spatial Roman.",
+            "La note place la publication parmi d'autres titres et ne décrit pas les clichés."
           ],
-          "highlightParagraph": 1,
-          "trend": "Regional politics",
+          "highlightParagraph": 0,
+          "trend": "Science",
           "sources": [
             {
-              "label": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "label": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "label": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@AcceptChaos_",
-              "url": "https://x.com/AcceptChaos_/status/2130057219748089874"
-            },
-            {
-              "id": "105-1",
-              "text": "@WorldAffairsPro",
-              "url": "https://x.com/WorldAffairsPro/status/2129957205776486662"
+              "text": "Vizoa",
+              "url": "https://x.com/vizoanews/status/2130294159202214048"
             }
           ]
         }
