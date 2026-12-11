@@ -1,135 +1,119 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-10T06:39:41.339Z",
+      "updatedAt": "2026-12-11T06:39:42.922Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Steady",
-        "Rising",
-        "Volatile",
-        "Rising"
+        "Diplomatic",
+        "Disputed",
+        "Proposal",
+        "Contested"
       ],
       "stories": [
         {
           "page": 101,
           "category": "World",
-          "headline": "Gaza ceasefire talks stall again",
+          "headline": "Czech PM hosts Modi in Indian attire",
           "paragraphs": [
-            "Mediators say talks stalled overnight over hostage lists and troop pullback timing. Both sides blame the other.",
-            "Posts on X claim progress, but no deal is confirmed. Treat unverified claims with caution."
+            "Czech PM Andrej Babiš hosted India's PM Modi at dinner in Indian attire Modi gifted after Babiš's re-election, journalist Sidhant Sibal posted on X.",
+            "Sibal said Babiš also wore a turban received from India in 2019. The post describes a courtesy dinner, not a new accord."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Diplomatic",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/1866400000000000001"
+              "label": "Sidhant Sibal on X",
+              "url": "https://x.com/sidhant/status/2131260930067738984"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/1866400000000000001"
+              "text": "Sidhant Sibal on X",
+              "url": "https://x.com/sidhant/status/2131260930067738984"
             }
           ]
         },
         {
           "page": 102,
           "category": "Politics",
-          "headline": "US budget fight heads to deadline",
+          "headline": "India opposition alleges voter software bias",
           "paragraphs": [
-            "Lawmakers trade blame as a funding deadline nears. A short stopgap is discussed, not agreed.",
-            "X posts amplify party lines. No final vote is confirmed in these posts."
+            "Congress figures on X say ECINET is adding and cutting voter names arbitrarily, with full correction access limited to a few officials.",
+            "They allege the inquiry chair is himself under question. These are opposition claims; no Election Commission reply appears in the posts."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady",
+          "highlightParagraph": 1,
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "@AP",
-              "url": "https://x.com/AP/status/1866400000000000002"
+              "label": "Supriya Shrinate on X",
+              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+            },
+            {
+              "label": "Rahul Gandhi on X",
+              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@AP",
-              "url": "https://x.com/AP/status/1866400000000000002"
+              "text": "Supriya Shrinate on X",
+              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+            },
+            {
+              "id": "102-1",
+              "text": "Rahul Gandhi on X",
+              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europe",
-          "headline": "EU leaders weigh Ukraine aid",
+          "category": "Africa",
+          "headline": "Nigeria group seeks death for vote rigging",
           "paragraphs": [
-            "Leaders debate a new aid package as winter fighting continues. Amount and weapons remain disputed.",
-            "X claims of a done deal are not confirmed by official posts in this search."
+            "Rights group HURIWA asked Nigeria's National Assembly to punish election rigging with a firing squad, Nigeria Stories reported on X.",
+            "The post links the demand to the 2027 polls. It is a proposal from the group, not enacted law."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Proposal",
           "sources": [
             {
-              "label": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/1866400000000000003"
+              "label": "Nigeria Stories on X",
+              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/1866400000000000003"
+              "text": "Nigeria Stories on X",
+              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Markets",
-          "headline": "Oil jumps on supply fears",
+          "category": "Europe",
+          "headline": "German row over AfD talk-show coverage",
           "paragraphs": [
-            "Traders cite shipping risk in the Red Sea. Prices rose in early trade; levels vary by feed.",
-            "X posts mix market data with rumor. Confirm prices with official market sources."
+            "An X user said a ZDF talk was not mockery of the AfD, and that Landtag president Rausch argued calmly while the panel pressed him.",
+            "He accused Bild of biased coverage. This is one viewer's dispute, not an official finding."
           ],
           "highlightParagraph": 1,
-          "trend": "Volatile",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/1866400000000000004"
+              "label": "queru_lant on X",
+              "url": "https://x.com/queru_lant/status/2131263832651624516"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/1866400000000000004"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Climate",
-          "headline": "Storms hit southern Europe",
-          "paragraphs": [
-            "Heavy rain and wind are reported across parts of Italy and the Balkans. Local alerts are in force.",
-            "Casualty figures circulating on X are not verified in this search."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
-          "sources": [
-            {
-              "label": "@WMO",
-              "url": "https://x.com/WMO/status/1866400000000000005"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@WMO",
-              "url": "https://x.com/WMO/status/1866400000000000005"
+              "text": "queru_lant on X",
+              "url": "https://x.com/queru_lant/status/2131263832651624516"
             }
           ]
         }
@@ -137,134 +121,118 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-10T06:39:41.339Z",
+      "updatedAt": "2026-12-11T06:39:42.922Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Steady",
-        "Rising",
-        "Volatile",
-        "Rising"
+        "Diplomatic",
+        "Disputed",
+        "Proposal",
+        "Contested"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Världen",
-          "headline": "Gaza-samtal stannar igen",
+          "headline": "Tjeckiens PM tar emot Modi i indisk dräkt",
           "paragraphs": [
-            "Medlare säger att samtalen stannade under natten om gisslanlistor och trupptillbakadragande. Båda sidor skyller på den andra.",
-            "Inlägg på X hävdar framsteg, men inget avtal är bekräftat. Var försiktig med obekräftade påståenden."
+            "Tjeckiens premiärminister Andrej Babiš tog emot Indiens premiärminister Modi till middag i indisk dräkt som Modi skänkt efter Babiš omval, skrev journalisten Sidhant Sibal på X.",
+            "Sibal skrev att Babiš också bar en turban från Indien 2019. Inlägget beskriver en artighetsmiddag, inte ett nytt avtal."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Diplomatic",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/1866400000000000001"
+              "label": "Sidhant Sibal on X",
+              "url": "https://x.com/sidhant/status/2131260930067738984"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/1866400000000000001"
+              "text": "Sidhant Sibal on X",
+              "url": "https://x.com/sidhant/status/2131260930067738984"
             }
           ]
         },
         {
           "page": 102,
           "category": "Politik",
-          "headline": "USA: budgetbråk mot deadline",
+          "headline": "Indisk opposition anklagar röstprogram",
           "paragraphs": [
-            "Politiker skyller på varandra när en finansieringsdeadline närmar sig. Ett kort stoppgap diskuteras, inte avtalat.",
-            "Inlägg på X förstärker partilinjer. Ingen slutlig omröstning är bekräftad i dessa inlägg."
+            "Kongressprofiler på X säger att ECINET godtyckligt lägger till och stryker väljarnamn, med full rättelseåtkomst bara för några tjänstemän.",
+            "De påstår att utredningsordföranden själv är ifrågasatt. Det är oppositionens påståenden; inget svar från valkommissionen syns i inläggen."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady",
+          "highlightParagraph": 1,
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "@AP",
-              "url": "https://x.com/AP/status/1866400000000000002"
+              "label": "Supriya Shrinate on X",
+              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+            },
+            {
+              "label": "Rahul Gandhi on X",
+              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@AP",
-              "url": "https://x.com/AP/status/1866400000000000002"
+              "text": "Supriya Shrinate on X",
+              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+            },
+            {
+              "id": "102-1",
+              "text": "Rahul Gandhi on X",
+              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europa",
-          "headline": "EU väger Ukraina-stöd",
+          "category": "Afrika",
+          "headline": "Nigeriansk grupp vill ha dödsstraff för fusk",
           "paragraphs": [
-            "Ledare debatterar ett nytt stödpaket medan vinterstrider fortsätter. Belopp och vapen är omtvistade.",
-            "Påståenden på X om ett färdigt avtal bekräftas inte av officiella inlägg i denna sökning."
+            "Rättighetsgruppen HURIWA uppmanade Nigerias nationalförsamling att straffa valfusk med arkebusering, rapporterade Nigeria Stories på X.",
+            "Inlägget kopplar kravet till valet 2027. Det är gruppens förslag, inte stiftad lag."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Proposal",
           "sources": [
             {
-              "label": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/1866400000000000003"
+              "label": "Nigeria Stories on X",
+              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/1866400000000000003"
+              "text": "Nigeria Stories on X",
+              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Marknader",
-          "headline": "Oljan stiger på utbudsoro",
+          "category": "Europa",
+          "headline": "Tysk tvist om bevakning av AfD-pratshow",
           "paragraphs": [
-            "Handlare pekar på sjöfartsrisk i Röda havet. Priserna steg i tidig handel; nivåer varierar.",
-            "Inlägg på X blandar marknadsdata med rykten. Bekräfta priser med officiella källor."
+            "En X-användare skrev att en ZDF-pratshow inte hånade AfD och att lantdagspresident Rausch argumenterade lugnt medan panelen pressade honom.",
+            "Han anklagade Bild för vinklad bevakning. Det är en tittarens tvist, inte ett officiellt avgörande."
           ],
           "highlightParagraph": 1,
-          "trend": "Volatile",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/1866400000000000004"
+              "label": "queru_lant on X",
+              "url": "https://x.com/queru_lant/status/2131263832651624516"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/1866400000000000004"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Klimat",
-          "headline": "Stormar drabbar södra Europa",
-          "paragraphs": [
-            "Kraftigt regn och vind rapporteras i delar av Italien och Balkan. Lokala varningar gäller.",
-            "Offerantal som cirkulerar på X är inte verifierade i denna sökning."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
-          "sources": [
-            {
-              "label": "@WMO",
-              "url": "https://x.com/WMO/status/1866400000000000005"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@WMO",
-              "url": "https://x.com/WMO/status/1866400000000000005"
+              "text": "queru_lant on X",
+              "url": "https://x.com/queru_lant/status/2131263832651624516"
             }
           ]
         }
@@ -272,134 +240,118 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-10T06:39:41.339Z",
+      "updatedAt": "2026-12-11T06:39:42.922Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Steady",
-        "Rising",
-        "Volatile",
-        "Rising"
+        "Diplomatic",
+        "Disputed",
+        "Proposal",
+        "Contested"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Welt",
-          "headline": "Gaza-Gespräche stocken erneut",
+          "headline": "Tschechiens Premier empfängt Modi in Tracht",
           "paragraphs": [
-            "Vermittler sagen, Gespräche stockten über Nacht wegen Geisellisten und Truppenabzug. Beide Seiten geben der anderen die Schuld.",
-            "Beiträge auf X behaupten Fortschritte, aber kein Deal ist bestätigt. Unbestätigte Angaben vorsichtig behandeln."
+            "Tschechiens Premier Andrej Babiš empfing Indiens Premier Modi zum Essen in indischer Tracht, die Modi nach Babiš' Wiederwahl schenkte, schrieb Journalist Sidhant Sibal auf X.",
+            "Sibal schrieb, Babiš trug auch einen 2019 aus Indien erhaltenen Turban. Der Beitrag beschreibt ein Höflichkeitsessen, kein neues Abkommen."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Diplomatic",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/1866400000000000001"
+              "label": "Sidhant Sibal on X",
+              "url": "https://x.com/sidhant/status/2131260930067738984"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/1866400000000000001"
+              "text": "Sidhant Sibal on X",
+              "url": "https://x.com/sidhant/status/2131260930067738984"
             }
           ]
         },
         {
           "page": 102,
           "category": "Politik",
-          "headline": "US-Haushalt: Streit vor Frist",
+          "headline": "Indiens Opposition kritisiert Wähler-Software",
           "paragraphs": [
-            "Abgeordnete geben sich gegenseitig die Schuld, während eine Finanzierungsfrist naht. Ein kurzes Provisorium wird diskutiert, nicht vereinbart.",
-            "Beiträge auf X verstärken Parteilinien. Keine endgültige Abstimmung ist in diesen Posts bestätigt."
+            "Kongress-Stimmen auf X sagen, ECINET füge Wählernamen willkürlich hinzu und streiche sie; vollen Korrekturzugriff hätten nur wenige Beamte.",
+            "Sie behaupten, der Untersuchungsvorsitzende sei selbst umstritten. Das sind Oppositionsvorwürfe; eine Antwort der Wahlkommission steht in den Beiträgen nicht."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady",
+          "highlightParagraph": 1,
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "@AP",
-              "url": "https://x.com/AP/status/1866400000000000002"
+              "label": "Supriya Shrinate on X",
+              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+            },
+            {
+              "label": "Rahul Gandhi on X",
+              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@AP",
-              "url": "https://x.com/AP/status/1866400000000000002"
+              "text": "Supriya Shrinate on X",
+              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+            },
+            {
+              "id": "102-1",
+              "text": "Rahul Gandhi on X",
+              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europa",
-          "headline": "EU wägt Ukraine-Hilfe",
+          "category": "Afrika",
+          "headline": "Nigeria-Gruppe will Todesstrafe für Wahlfälschung",
           "paragraphs": [
-            "Führende debattieren ein neues Hilfspaket, während Winterkämpfe andauern. Summe und Waffen bleiben umstritten.",
-            "Behauptungen auf X über einen fertigen Deal werden durch offizielle Posts in dieser Suche nicht bestätigt."
+            "Die Rechtegruppe HURIWA forderte Nigerias Nationalversammlung auf, Wahlfälschung mit Erschiessung zu bestrafen, berichtete Nigeria Stories auf X.",
+            "Der Beitrag verknüpft die Forderung mit der Wahl 2027. Es ist ein Vorschlag der Gruppe, kein Gesetz."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Proposal",
           "sources": [
             {
-              "label": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/1866400000000000003"
+              "label": "Nigeria Stories on X",
+              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/1866400000000000003"
+              "text": "Nigeria Stories on X",
+              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Märkte",
-          "headline": "Öl steigt wegen Angebotsangst",
+          "category": "Europa",
+          "headline": "Streit um AfD-Talk und Bild-Bericht",
           "paragraphs": [
-            "Händler nennen Schifffahrtsrisiko im Roten Meer. Preise stiegen im frühen Handel; Niveaus variieren.",
-            "Beiträge auf X mischen Marktdaten mit Gerüchten. Preise mit offiziellen Quellen prüfen."
+            "Ein X-Nutzer schrieb, eine ZDF-Talkshow habe die AfD nicht verhöhnt und Landtagspräsident Rausch habe ruhig argumentiert, während die Runde ihn bedrängte.",
+            "Er warf Bild tendenziöse Berichte vor. Das ist die Sicht eines Zuschauers, kein amtliches Urteil."
           ],
           "highlightParagraph": 1,
-          "trend": "Volatile",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/1866400000000000004"
+              "label": "queru_lant on X",
+              "url": "https://x.com/queru_lant/status/2131263832651624516"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/1866400000000000004"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Klima",
-          "headline": "Stürme treffen Südeuropa",
-          "paragraphs": [
-            "Starker Regen und Wind werden in Teilen Italiens und des Balkans gemeldet. Lokale Warnungen gelten.",
-            "Opferzahlen, die auf X kursieren, sind in dieser Suche nicht verifiziert."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
-          "sources": [
-            {
-              "label": "@WMO",
-              "url": "https://x.com/WMO/status/1866400000000000005"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@WMO",
-              "url": "https://x.com/WMO/status/1866400000000000005"
+              "text": "queru_lant on X",
+              "url": "https://x.com/queru_lant/status/2131263832651624516"
             }
           ]
         }
@@ -407,134 +359,118 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-10T06:39:41.339Z",
+      "updatedAt": "2026-12-11T06:39:42.922Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Steady",
-        "Rising",
-        "Volatile",
-        "Rising"
+        "Diplomatic",
+        "Disputed",
+        "Proposal",
+        "Contested"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Mundo",
-          "headline": "Negociaciones de Gaza se estancan",
+          "headline": "El premier checo recibe a Modi con traje indio",
           "paragraphs": [
-            "Mediadores dicen que las conversaciones se estancaron por listas de rehenes y el retiro de tropas. Cada lado culpa al otro.",
-            "Publicaciones en X afirman avances, pero no hay acuerdo confirmado. Trate con cautela lo no verificado."
+            "El primer ministro checo Andrej Babiš recibió al primer ministro indio Modi a cenar con atuendo indio que Modi regaló tras la reelección de Babiš, publicó el periodista Sidhant Sibal en X.",
+            "Sibal dijo que Babiš también llevó un turbante recibido de India en 2019. El mensaje describe una cena de cortesía, no un nuevo acuerdo."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Diplomatic",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/1866400000000000001"
+              "label": "Sidhant Sibal on X",
+              "url": "https://x.com/sidhant/status/2131260930067738984"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/1866400000000000001"
+              "text": "Sidhant Sibal on X",
+              "url": "https://x.com/sidhant/status/2131260930067738984"
             }
           ]
         },
         {
           "page": 102,
           "category": "Política",
-          "headline": "EE.UU.: pelea presupuestaria",
+          "headline": "Oposición india denuncia software electoral",
           "paragraphs": [
-            "Los legisladores se culpan mientras se acerca un plazo de financiación. Se discute un parche breve, no acordado.",
-            "Los posts en X amplifican líneas de partido. Ningún voto final está confirmado en estos posts."
+            "Figuras del Congreso en X dicen que ECINET añade y borra nombres de votantes de forma arbitraria, con acceso pleno de corrección solo para unos funcionarios.",
+            "Alegan que quien preside la investigación está él mismo cuestionado. Son denuncias de la oposición; en los mensajes no aparece respuesta de la comisión electoral."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady",
+          "highlightParagraph": 1,
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "@AP",
-              "url": "https://x.com/AP/status/1866400000000000002"
+              "label": "Supriya Shrinate on X",
+              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+            },
+            {
+              "label": "Rahul Gandhi on X",
+              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@AP",
-              "url": "https://x.com/AP/status/1866400000000000002"
+              "text": "Supriya Shrinate on X",
+              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+            },
+            {
+              "id": "102-1",
+              "text": "Rahul Gandhi on X",
+              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europa",
-          "headline": "La UE sopesa ayuda a Ucrania",
+          "category": "África",
+          "headline": "Grupo nigeriano pide muerte por fraude electoral",
           "paragraphs": [
-            "Los líderes debaten un nuevo paquete de ayuda mientras continúan los combates de invierno. Importe y armas siguen en disputa.",
-            "Afirmaciones en X de un acuerdo cerrado no están confirmadas por posts oficiales en esta búsqueda."
+            "El grupo de derechos HURIWA pidió a la Asamblea Nacional de Nigeria castigar el fraude electoral con fusilamiento, informó Nigeria Stories en X.",
+            "El mensaje liga la demanda a los comicios de 2027. Es una propuesta del grupo, no una ley vigente."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Proposal",
           "sources": [
             {
-              "label": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/1866400000000000003"
+              "label": "Nigeria Stories on X",
+              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/1866400000000000003"
+              "text": "Nigeria Stories on X",
+              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Mercados",
-          "headline": "El petróleo sube por temores",
+          "category": "Europa",
+          "headline": "Disputa alemana por un debate sobre la AfD",
           "paragraphs": [
-            "Los operadores citan riesgo de transporte en el mar Rojo. Los precios subieron al inicio; los niveles varían.",
-            "Los posts en X mezclan datos con rumores. Confirme precios con fuentes oficiales."
+            "Un usuario de X dijo que un debate de ZDF no se burló de la AfD y que el presidente del Landtag Rausch argumentó con calma mientras el panel lo presionaba.",
+            "Acusó a Bild de cobertura sesgada. Es la disputa de un espectador, no un fallo oficial."
           ],
           "highlightParagraph": 1,
-          "trend": "Volatile",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/1866400000000000004"
+              "label": "queru_lant on X",
+              "url": "https://x.com/queru_lant/status/2131263832651624516"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/1866400000000000004"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Clima",
-          "headline": "Tormentas golpean el sur de Europa",
-          "paragraphs": [
-            "Se reportan lluvias y viento fuerte en partes de Italia y los Balcanes. Hay alertas locales.",
-            "Las cifras de víctimas que circulan en X no están verificadas en esta búsqueda."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
-          "sources": [
-            {
-              "label": "@WMO",
-              "url": "https://x.com/WMO/status/1866400000000000005"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@WMO",
-              "url": "https://x.com/WMO/status/1866400000000000005"
+              "text": "queru_lant on X",
+              "url": "https://x.com/queru_lant/status/2131263832651624516"
             }
           ]
         }
@@ -542,134 +478,118 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-10T06:39:41.339Z",
+      "updatedAt": "2026-12-11T06:39:42.922Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Steady",
-        "Rising",
-        "Volatile",
-        "Rising"
+        "Diplomatic",
+        "Disputed",
+        "Proposal",
+        "Contested"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Monde",
-          "headline": "Pourparlers de Gaza encore bloqués",
+          "headline": "Le Premier ministre tchèque reçoit Modi",
           "paragraphs": [
-            "Les médiateurs disent que les pourparlers ont bloqué sur les listes d'otages et le retrait des troupes. Chaque camp accuse l'autre.",
-            "Des posts sur X évoquent des progrès, mais aucun accord n'est confirmé. Méfiez-vous des allégations non vérifiées."
+            "Le Premier ministre tchèque Andrej Babiš a reçu le Premier ministre indien Modi à dîner en tenue indienne offerte par Modi après la réélection de Babiš, a écrit le journaliste Sidhant Sibal sur X.",
+            "Sibal a indiqué que Babiš portait aussi un turban reçu d'Inde en 2019. Le message décrit un dîner de courtoisie, pas un nouvel accord."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Diplomatic",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/1866400000000000001"
+              "label": "Sidhant Sibal on X",
+              "url": "https://x.com/sidhant/status/2131260930067738984"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/1866400000000000001"
+              "text": "Sidhant Sibal on X",
+              "url": "https://x.com/sidhant/status/2131260930067738984"
             }
           ]
         },
         {
           "page": 102,
           "category": "Politique",
-          "headline": "Budget US: lutte avant l'échéance",
+          "headline": "L'opposition indienne vise un logiciel électoral",
           "paragraphs": [
-            "Les élus s'accusent alors qu'une échéance de financement approche. Un court provisoire est discuté, non convenu.",
-            "Les posts sur X amplifient les lignes de parti. Aucun vote final n'est confirmé dans ces posts."
+            "Des élus du Congrès sur X disent qu'ECINET ajoute et retire des noms d'électeurs de façon arbitraire, l'accès complet aux corrections étant réservé à quelques fonctionnaires.",
+            "Ils affirment que le président de l'enquête est lui-même mis en cause. Ce sont des allégations de l'opposition; aucune réponse de la commission n'apparaît dans ces messages."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady",
+          "highlightParagraph": 1,
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "@AP",
-              "url": "https://x.com/AP/status/1866400000000000002"
+              "label": "Supriya Shrinate on X",
+              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+            },
+            {
+              "label": "Rahul Gandhi on X",
+              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@AP",
-              "url": "https://x.com/AP/status/1866400000000000002"
+              "text": "Supriya Shrinate on X",
+              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+            },
+            {
+              "id": "102-1",
+              "text": "Rahul Gandhi on X",
+              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europe",
-          "headline": "L'UE pèse l'aide à l'Ukraine",
+          "category": "Afrique",
+          "headline": "Un groupe nigérian veut la mort pour la fraude",
           "paragraphs": [
-            "Les dirigeants débattent d'un nouveau paquet d'aide alors que les combats d'hiver continuent. Montant et armes restent disputés.",
-            "Les allégations sur X d'un accord conclu ne sont pas confirmées par des posts officiels dans cette recherche."
+            "Le groupe de droits HURIWA a demandé à l'Assemblée nationale du Nigeria de punir la fraude électorale par peloton d'exécution, a rapporté Nigeria Stories sur X.",
+            "Le message lie cette demande au scrutin de 2027. C'est une proposition du groupe, pas une loi en vigueur."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Proposal",
           "sources": [
             {
-              "label": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/1866400000000000003"
+              "label": "Nigeria Stories on X",
+              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/1866400000000000003"
+              "text": "Nigeria Stories on X",
+              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Marchés",
-          "headline": "Le pétrole bondit, craintes d'offre",
+          "category": "Europe",
+          "headline": "Polémique allemande sur un débat AfD",
           "paragraphs": [
-            "Les traders citent le risque maritime en mer Rouge. Les prix ont monté en début de séance; les niveaux varient.",
-            "Les posts sur X mêlent données et rumeurs. Confirmez les prix auprès de sources officielles."
+            "Un utilisateur de X a écrit qu'un débat de la ZDF n'a pas moqué l'AfD et que le président du Landtag Rausch a argumenté calmement tandis que le plateau le pressait.",
+            "Il a accusé Bild d'un traitement partial. C'est le différend d'un téléspectateur, pas une décision officielle."
           ],
           "highlightParagraph": 1,
-          "trend": "Volatile",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/1866400000000000004"
+              "label": "queru_lant on X",
+              "url": "https://x.com/queru_lant/status/2131263832651624516"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/1866400000000000004"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Climat",
-          "headline": "Tempêtes dans le sud de l'Europe",
-          "paragraphs": [
-            "De fortes pluies et du vent sont signalés dans des parties de l'Italie et des Balkans. Des alertes locales sont en vigueur.",
-            "Les bilans de victimes qui circulent sur X ne sont pas vérifiés dans cette recherche."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
-          "sources": [
-            {
-              "label": "@WMO",
-              "url": "https://x.com/WMO/status/1866400000000000005"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@WMO",
-              "url": "https://x.com/WMO/status/1866400000000000005"
+              "text": "queru_lant on X",
+              "url": "https://x.com/queru_lant/status/2131263832651624516"
             }
           ]
         }
