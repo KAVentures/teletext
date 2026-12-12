@@ -1,119 +1,268 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-11T06:39:42.922Z",
+      "updatedAt": "2026-12-12T06:36:10.722Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Diplomatic",
-        "Disputed",
-        "Proposal",
-        "Contested"
+        "Leadership claims",
+        "Gulf strike claims",
+        "Market stress",
+        "Disputed war claims",
+        "Summit diplomacy",
+        "Institutional clash"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "World",
-          "headline": "Czech PM hosts Modi in Indian attire",
+          "category": "Politics",
+          "headline": "X: Eisenkot said to unseat Netanyahu",
           "paragraphs": [
-            "Czech PM Andrej Babiš hosted India's PM Modi at dinner in Indian attire Modi gifted after Babiš's re-election, journalist Sidhant Sibal posted on X.",
-            "Sibal said Babiš also wore a turban received from India in 2019. The post describes a courtesy dinner, not a new accord."
+            "Several X briefs say Gadi Eisenkot replaced Benjamin Netanyahu as Israel's PM after a Knesset vote. One post cites 58-50.",
+            "Writers call the coalition fragile. This bulletin treats the change as an X claim, not confirmed fact."
           ],
           "highlightParagraph": 0,
-          "trend": "Diplomatic",
+          "trend": "Leadership claims",
           "sources": [
             {
-              "label": "Sidhant Sibal on X",
-              "url": "https://x.com/sidhant/status/2131260930067738984"
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Sidhant Sibal on X",
-              "url": "https://x.com/sidhant/status/2131260930067738984"
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "101-1",
+              "text": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "id": "101-2",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "101-3",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politics",
-          "headline": "India opposition alleges voter software bias",
+          "category": "Middle East",
+          "headline": "Posts claim Houthi hit on Riyadh tower",
           "paragraphs": [
-            "Congress figures on X say ECINET is adding and cutting voter names arbitrarily, with full correction access limited to a few officials.",
-            "They allege the inquiry chair is himself under question. These are opposition claims; no Election Commission reply appears in the posts."
+            "Accounts say a Houthi projectile struck Riyadh's Kingdom Tower. One post says 13 people were wounded.",
+            "The same feeds claim new US sanctions on Iranian shipping. Casualty and strike details are unverified here."
           ],
-          "highlightParagraph": 1,
-          "trend": "Disputed",
+          "highlightParagraph": 0,
+          "trend": "Gulf strike claims",
           "sources": [
             {
-              "label": "Supriya Shrinate on X",
-              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+              "label": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             },
             {
-              "label": "Rahul Gandhi on X",
-              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
+              "label": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Supriya Shrinate on X",
-              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+              "text": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             },
             {
               "id": "102-1",
-              "text": "Rahul Gandhi on X",
-              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
+              "text": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "id": "102-2",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Africa",
-          "headline": "Nigeria group seeks death for vote rigging",
+          "category": "Markets",
+          "headline": "Briefs cite sharp Wall Street sell-off",
           "paragraphs": [
-            "Rights group HURIWA asked Nigeria's National Assembly to punish election rigging with a firing squad, Nigeria Stories reported on X.",
-            "The post links the demand to the 2027 polls. It is a proposal from the group, not enacted law."
+            "Market posts put the Dow near -3.1% and the S&P near -2.9% on 11 Dec, with November CPI cited at 3.7%.",
+            "They also flag a US funding deadline at midnight Friday and a Fed hike Trump was said to dislike. Figures are as posted, not audited."
           ],
           "highlightParagraph": 0,
-          "trend": "Proposal",
+          "trend": "Market stress",
           "sources": [
             {
-              "label": "Nigeria Stories on X",
-              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            },
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Nigeria Stories on X",
-              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "103-1",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            },
+            {
+              "id": "103-2",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Europe",
-          "headline": "German row over AfD talk-show coverage",
+          "category": "Conflict",
+          "headline": "Kyiv blast and ceasefire claims on X",
           "paragraphs": [
-            "An X user said a ZDF talk was not mockery of the AfD, and that Landtag president Rausch argued calmly while the panel pressed him.",
-            "He accused Bild of biased coverage. This is one viewer's dispute, not an official finding."
+            "One wire-style post says a car bomb in central Kyiv killed a Ukrainian general and three others.",
+            "Another claims Trump announced Russian holiday ceasefires and a large POW swap. Both are disputed claims on X, not proof."
           ],
           "highlightParagraph": 1,
-          "trend": "Contested",
+          "trend": "Disputed war claims",
           "sources": [
             {
-              "label": "queru_lant on X",
-              "url": "https://x.com/queru_lant/status/2131263832651624516"
+              "label": "@Paparazzidotfun",
+              "url": "https://x.com/Paparazzidotfun/status/2131388609504645469"
+            },
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2131519673946517623"
+            },
+            {
+              "label": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "queru_lant on X",
-              "url": "https://x.com/queru_lant/status/2131263832651624516"
+              "text": "@Paparazzidotfun",
+              "url": "https://x.com/Paparazzidotfun/status/2131388609504645469"
+            },
+            {
+              "id": "104-1",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2131519673946517623"
+            },
+            {
+              "id": "104-2",
+              "text": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Diplomacy",
+          "headline": "Posts: US-China truce, Xi to Miami G20",
+          "paragraphs": [
+            "Posts say Trump will extend a US-China trade truce due to expire on 10 Jan, and that Xi is invited to a Miami G20 on 13-16 Dec.",
+            "A separate note says Saudi Arabia's crown prince is skipping the summit amid Houthi attacks. Attendance remains a claim."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Summit diplomacy",
+          "sources": [
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "105-1",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "105-2",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Politics",
+          "headline": "S. Korea chief justice impeachment claim",
+          "paragraphs": [
+            "Briefs say South Korea's parliament impeached Chief Justice Cho Hee-dae, a first, suspending him pending a constitutional review.",
+            "Comment on X links the move to worries over judicial independence. The outcome of that review is not stated as settled."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Institutional clash",
+          "sources": [
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "106-1",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ]
         }
@@ -121,118 +270,267 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-11T06:39:42.922Z",
+      "updatedAt": "2026-12-12T06:36:10.722Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Diplomatic",
-        "Disputed",
-        "Proposal",
-        "Contested"
+        "Leadership claims",
+        "Gulf strike claims",
+        "Market stress",
+        "Disputed war claims",
+        "Summit diplomacy",
+        "Institutional clash"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Världen",
-          "headline": "Tjeckiens PM tar emot Modi i indisk dräkt",
+          "category": "Politik",
+          "headline": "X: Eisenkot ska ha avsatt Netanyahu",
           "paragraphs": [
-            "Tjeckiens premiärminister Andrej Babiš tog emot Indiens premiärminister Modi till middag i indisk dräkt som Modi skänkt efter Babiš omval, skrev journalisten Sidhant Sibal på X.",
-            "Sibal skrev att Babiš också bar en turban från Indien 2019. Inlägget beskriver en artighetsmiddag, inte ett nytt avtal."
+            "Flera X-notiser säger att Gadi Eisenkot ersatt Benjamin Netanyahu som Israels premiärminister efter en omröstning. Ett inlägg anger 58-50.",
+            "Skribenter kallar koalitionen skör. Bulletinen behandlar skiftet som ett X-påstående, inte bekräftat faktum."
           ],
           "highlightParagraph": 0,
-          "trend": "Diplomatic",
+          "trend": "Leadership claims",
           "sources": [
             {
-              "label": "Sidhant Sibal on X",
-              "url": "https://x.com/sidhant/status/2131260930067738984"
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Sidhant Sibal on X",
-              "url": "https://x.com/sidhant/status/2131260930067738984"
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "101-1",
+              "text": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "id": "101-2",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "101-3",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politik",
-          "headline": "Indisk opposition anklagar röstprogram",
+          "category": "Mellanöstern",
+          "headline": "Inlägg: huthislag mot torn i Riyadh",
           "paragraphs": [
-            "Kongressprofiler på X säger att ECINET godtyckligt lägger till och stryker väljarnamn, med full rättelseåtkomst bara för några tjänstemän.",
-            "De påstår att utredningsordföranden själv är ifrågasatt. Det är oppositionens påståenden; inget svar från valkommissionen syns i inläggen."
+            "Konton säger att en huthiprojektil träffade Kingdom Tower i Riyadh. Ett inlägg uppger att 13 skadades.",
+            "Samma flöden påstår nya USA-sanktioner mot iransk sjöfart. Offer- och träffuppgifter är inte verifierade här."
           ],
-          "highlightParagraph": 1,
-          "trend": "Disputed",
+          "highlightParagraph": 0,
+          "trend": "Gulf strike claims",
           "sources": [
             {
-              "label": "Supriya Shrinate on X",
-              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+              "label": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             },
             {
-              "label": "Rahul Gandhi on X",
-              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
+              "label": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Supriya Shrinate on X",
-              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+              "text": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             },
             {
               "id": "102-1",
-              "text": "Rahul Gandhi on X",
-              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
+              "text": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "id": "102-2",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Afrika",
-          "headline": "Nigeriansk grupp vill ha dödsstraff för fusk",
+          "category": "Marknad",
+          "headline": "Notiser: kraftigt fall på Wall Street",
           "paragraphs": [
-            "Rättighetsgruppen HURIWA uppmanade Nigerias nationalförsamling att straffa valfusk med arkebusering, rapporterade Nigeria Stories på X.",
-            "Inlägget kopplar kravet till valet 2027. Det är gruppens förslag, inte stiftad lag."
+            "Marknadsinlägg anger Dow nära -3,1% och S&P nära -2,9% den 11 dec, med november-KPI på 3,7%.",
+            "De flaggar också en USA-budgetdeadline vid midnatt fredag och en Fed-höjning som Trump ska ha ogillat. Siffrorna är som de postats."
           ],
           "highlightParagraph": 0,
-          "trend": "Proposal",
+          "trend": "Market stress",
           "sources": [
             {
-              "label": "Nigeria Stories on X",
-              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            },
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Nigeria Stories on X",
-              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "103-1",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            },
+            {
+              "id": "103-2",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Europa",
-          "headline": "Tysk tvist om bevakning av AfD-pratshow",
+          "category": "Konflikt",
+          "headline": "Kiev-bomb och vapenvila som X-påståenden",
           "paragraphs": [
-            "En X-användare skrev att en ZDF-pratshow inte hånade AfD och att lantdagspresident Rausch argumenterade lugnt medan panelen pressade honom.",
-            "Han anklagade Bild för vinklad bevakning. Det är en tittarens tvist, inte ett officiellt avgörande."
+            "Ett telegramliknande inlägg säger att en bilbomb i centrala Kiev dödade en ukrainsk general och tre andra.",
+            "Ett annat påstår att Trump meddelat ryska helgvapenvilor och ett stort fångutbyte. Båda är omstridda X-påståenden, inte bevis."
           ],
           "highlightParagraph": 1,
-          "trend": "Contested",
+          "trend": "Disputed war claims",
           "sources": [
             {
-              "label": "queru_lant on X",
-              "url": "https://x.com/queru_lant/status/2131263832651624516"
+              "label": "@Paparazzidotfun",
+              "url": "https://x.com/Paparazzidotfun/status/2131388609504645469"
+            },
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2131519673946517623"
+            },
+            {
+              "label": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "queru_lant on X",
-              "url": "https://x.com/queru_lant/status/2131263832651624516"
+              "text": "@Paparazzidotfun",
+              "url": "https://x.com/Paparazzidotfun/status/2131388609504645469"
+            },
+            {
+              "id": "104-1",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2131519673946517623"
+            },
+            {
+              "id": "104-2",
+              "text": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Diplomati",
+          "headline": "Inlägg: USA-Kina-paus, Xi till Miami",
+          "paragraphs": [
+            "Inlägg säger att Trump förlänger en USA-Kina-handelspaus som löper ut 10 jan, och att Xi bjudits till G20 i Miami 13-16 dec.",
+            "En annan notis säger att Saudiarabiens kronprins uteblir mitt i huthiangrepp. Närvaron är fortfarande ett påstående."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Summit diplomacy",
+          "sources": [
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "105-1",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "105-2",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Politik",
+          "headline": "Påstående: Sydkoreas chefsdomare avsatt",
+          "paragraphs": [
+            "Notiser säger att Sydkoreas parlament ställt chefsdomare Cho Hee-dae inför riksrätt, ett första fall, i väntan på författningsprövning.",
+            "Kommentarer på X kopplar steget till oro för domstolarnas oberoende. Prövningens utgång anges inte som avgjord."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Institutional clash",
+          "sources": [
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "106-1",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ]
         }
@@ -240,118 +538,267 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-11T06:39:42.922Z",
+      "updatedAt": "2026-12-12T06:36:10.722Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Diplomatic",
-        "Disputed",
-        "Proposal",
-        "Contested"
+        "Leadership claims",
+        "Gulf strike claims",
+        "Market stress",
+        "Disputed war claims",
+        "Summit diplomacy",
+        "Institutional clash"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Welt",
-          "headline": "Tschechiens Premier empfängt Modi in Tracht",
+          "category": "Politik",
+          "headline": "X: Eisenkot soll Netanyahu ablösen",
           "paragraphs": [
-            "Tschechiens Premier Andrej Babiš empfing Indiens Premier Modi zum Essen in indischer Tracht, die Modi nach Babiš' Wiederwahl schenkte, schrieb Journalist Sidhant Sibal auf X.",
-            "Sibal schrieb, Babiš trug auch einen 2019 aus Indien erhaltenen Turban. Der Beitrag beschreibt ein Höflichkeitsessen, kein neues Abkommen."
+            "Mehrere X-Meldungen sagen, Gadi Eisenkot habe Benjamin Netanyahu nach einer Abstimmung als Israels Premier abgelöst. Ein Post nennt 58-50.",
+            "Autoren nennen die Koalition fragil. Dieses Bulletin behandelt den Wechsel als X-Behauptung, nicht als bestätigte Tatsache."
           ],
           "highlightParagraph": 0,
-          "trend": "Diplomatic",
+          "trend": "Leadership claims",
           "sources": [
             {
-              "label": "Sidhant Sibal on X",
-              "url": "https://x.com/sidhant/status/2131260930067738984"
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Sidhant Sibal on X",
-              "url": "https://x.com/sidhant/status/2131260930067738984"
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "101-1",
+              "text": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "id": "101-2",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "101-3",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politik",
-          "headline": "Indiens Opposition kritisiert Wähler-Software",
+          "category": "Nahost",
+          "headline": "Posts: Huthi-Treffer am Riad-Turm",
           "paragraphs": [
-            "Kongress-Stimmen auf X sagen, ECINET füge Wählernamen willkürlich hinzu und streiche sie; vollen Korrekturzugriff hätten nur wenige Beamte.",
-            "Sie behaupten, der Untersuchungsvorsitzende sei selbst umstritten. Das sind Oppositionsvorwürfe; eine Antwort der Wahlkommission steht in den Beiträgen nicht."
+            "Konten sagen, ein Huthi-Geschoss habe den Kingdom Tower in Riad getroffen. Ein Post nennt 13 Verletzte.",
+            "Dieselben Feeds behaupten neue US-Sanktionen gegen iranische Schifffahrt. Opfer- und Trefferangaben sind hier nicht geprüft."
           ],
-          "highlightParagraph": 1,
-          "trend": "Disputed",
+          "highlightParagraph": 0,
+          "trend": "Gulf strike claims",
           "sources": [
             {
-              "label": "Supriya Shrinate on X",
-              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+              "label": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             },
             {
-              "label": "Rahul Gandhi on X",
-              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
+              "label": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Supriya Shrinate on X",
-              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+              "text": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             },
             {
               "id": "102-1",
-              "text": "Rahul Gandhi on X",
-              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
+              "text": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "id": "102-2",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Afrika",
-          "headline": "Nigeria-Gruppe will Todesstrafe für Wahlfälschung",
+          "category": "Märkte",
+          "headline": "Meldungen: scharfer Wall-Street-Fall",
           "paragraphs": [
-            "Die Rechtegruppe HURIWA forderte Nigerias Nationalversammlung auf, Wahlfälschung mit Erschiessung zu bestrafen, berichtete Nigeria Stories auf X.",
-            "Der Beitrag verknüpft die Forderung mit der Wahl 2027. Es ist ein Vorschlag der Gruppe, kein Gesetz."
+            "Marktposts setzen den Dow nahe -3,1% und den S&P nahe -2,9% am 11. Dez., mit November-VPI bei 3,7%.",
+            "Sie nennen auch eine US-Finanzierungsfrist um Mitternacht Freitag und eine Fed-Erhöhung, die Trump missfallen haben soll. Zahlen wie gepostet."
           ],
           "highlightParagraph": 0,
-          "trend": "Proposal",
+          "trend": "Market stress",
           "sources": [
             {
-              "label": "Nigeria Stories on X",
-              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            },
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Nigeria Stories on X",
-              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "103-1",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            },
+            {
+              "id": "103-2",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Europa",
-          "headline": "Streit um AfD-Talk und Bild-Bericht",
+          "category": "Konflikt",
+          "headline": "Kiew-Anschlag und Waffenruhe nur als Claims",
           "paragraphs": [
-            "Ein X-Nutzer schrieb, eine ZDF-Talkshow habe die AfD nicht verhöhnt und Landtagspräsident Rausch habe ruhig argumentiert, während die Runde ihn bedrängte.",
-            "Er warf Bild tendenziöse Berichte vor. Das ist die Sicht eines Zuschauers, kein amtliches Urteil."
+            "Ein drahtartiger Post sagt, eine Autobombe in Kiew habe einen ukrainischen General und drei weitere getötet.",
+            "Ein anderer behauptet, Trump habe russische Feiertags-Waffenruhen und einen großen Gefangenentausch verkündet. Beides sind strittige X-Claims, kein Beweis."
           ],
           "highlightParagraph": 1,
-          "trend": "Contested",
+          "trend": "Disputed war claims",
           "sources": [
             {
-              "label": "queru_lant on X",
-              "url": "https://x.com/queru_lant/status/2131263832651624516"
+              "label": "@Paparazzidotfun",
+              "url": "https://x.com/Paparazzidotfun/status/2131388609504645469"
+            },
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2131519673946517623"
+            },
+            {
+              "label": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "queru_lant on X",
-              "url": "https://x.com/queru_lant/status/2131263832651624516"
+              "text": "@Paparazzidotfun",
+              "url": "https://x.com/Paparazzidotfun/status/2131388609504645469"
+            },
+            {
+              "id": "104-1",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2131519673946517623"
+            },
+            {
+              "id": "104-2",
+              "text": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Diplomatie",
+          "headline": "Posts: US-China-Pause, Xi nach Miami",
+          "paragraphs": [
+            "Posts sagen, Trump verlängere eine US-China-Handelspause, die am 10. Jan. ausläuft, und Xi sei zum G20 in Miami am 13.-16. Dez. geladen.",
+            "Eine weitere Notiz sagt, Saudi-Arabiens Kronprinz bleibe dem Gipfel fern. Die Teilnahme bleibt eine Behauptung."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Summit diplomacy",
+          "sources": [
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "105-1",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "105-2",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Politik",
+          "headline": "Claim: Südkoreas Oberrichter angeklagt",
+          "paragraphs": [
+            "Meldungen sagen, Südkoreas Parlament habe Oberrichter Cho Hee-dae erstmals des Amtes enthoben, bis zu einer Verfassungsklage.",
+            "Kommentare auf X verknüpfen den Schritt mit Sorge um die Justizunabhängigkeit. Der Ausgang gilt hier nicht als entschieden."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Institutional clash",
+          "sources": [
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "106-1",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ]
         }
@@ -359,118 +806,267 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-11T06:39:42.922Z",
+      "updatedAt": "2026-12-12T06:36:10.722Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Diplomatic",
-        "Disputed",
-        "Proposal",
-        "Contested"
+        "Leadership claims",
+        "Gulf strike claims",
+        "Market stress",
+        "Disputed war claims",
+        "Summit diplomacy",
+        "Institutional clash"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Mundo",
-          "headline": "El premier checo recibe a Modi con traje indio",
+          "category": "Política",
+          "headline": "X: Eisenkot habría desplazado a Netanyahu",
           "paragraphs": [
-            "El primer ministro checo Andrej Babiš recibió al primer ministro indio Modi a cenar con atuendo indio que Modi regaló tras la reelección de Babiš, publicó el periodista Sidhant Sibal en X.",
-            "Sibal dijo que Babiš también llevó un turbante recibido de India en 2019. El mensaje describe una cena de cortesía, no un nuevo acuerdo."
+            "Varios resúmenes en X dicen que Gadi Eisenkot sustituyó a Benjamin Netanyahu como primer ministro de Israel tras una votación. Un post cita 58-50.",
+            "Los autores llaman frágil a la coalición. Este boletín trata el cambio como una afirmación en X, no como hecho confirmado."
           ],
           "highlightParagraph": 0,
-          "trend": "Diplomatic",
+          "trend": "Leadership claims",
           "sources": [
             {
-              "label": "Sidhant Sibal on X",
-              "url": "https://x.com/sidhant/status/2131260930067738984"
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Sidhant Sibal on X",
-              "url": "https://x.com/sidhant/status/2131260930067738984"
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "101-1",
+              "text": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "id": "101-2",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "101-3",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Política",
-          "headline": "Oposición india denuncia software electoral",
+          "category": "Oriente Medio",
+          "headline": "Posts: impacto hutí en torre de Riad",
           "paragraphs": [
-            "Figuras del Congreso en X dicen que ECINET añade y borra nombres de votantes de forma arbitraria, con acceso pleno de corrección solo para unos funcionarios.",
-            "Alegan que quien preside la investigación está él mismo cuestionado. Son denuncias de la oposición; en los mensajes no aparece respuesta de la comisión electoral."
+            "Cuentas dicen que un proyectil hutí golpeó la Kingdom Tower de Riad. Un post afirma que 13 personas resultaron heridas.",
+            "Los mismos hilos alegan nuevas sanciones de EE. UU. al transporte marítimo iraní. Bajas y el impacto no están verificados aquí."
           ],
-          "highlightParagraph": 1,
-          "trend": "Disputed",
+          "highlightParagraph": 0,
+          "trend": "Gulf strike claims",
           "sources": [
             {
-              "label": "Supriya Shrinate on X",
-              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+              "label": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             },
             {
-              "label": "Rahul Gandhi on X",
-              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
+              "label": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Supriya Shrinate on X",
-              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+              "text": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             },
             {
               "id": "102-1",
-              "text": "Rahul Gandhi on X",
-              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
+              "text": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "id": "102-2",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ]
         },
         {
           "page": 103,
-          "category": "África",
-          "headline": "Grupo nigeriano pide muerte por fraude electoral",
+          "category": "Mercados",
+          "headline": "Resúmenes: fuerte caída en Wall Street",
           "paragraphs": [
-            "El grupo de derechos HURIWA pidió a la Asamblea Nacional de Nigeria castigar el fraude electoral con fusilamiento, informó Nigeria Stories en X.",
-            "El mensaje liga la demanda a los comicios de 2027. Es una propuesta del grupo, no una ley vigente."
+            "Posts de mercado sitúan el Dow cerca de -3,1% y el S&P cerca de -2,9% el 11 dic, con el IPC de noviembre en 3,7%.",
+            "También señalan un plazo de financiación de EE. UU. a medianoche del viernes y una subida de la Fed que Trump habría criticado. Cifras tal como se publicaron."
           ],
           "highlightParagraph": 0,
-          "trend": "Proposal",
+          "trend": "Market stress",
           "sources": [
             {
-              "label": "Nigeria Stories on X",
-              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            },
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Nigeria Stories on X",
-              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "103-1",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            },
+            {
+              "id": "103-2",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Europa",
-          "headline": "Disputa alemana por un debate sobre la AfD",
+          "category": "Conflicto",
+          "headline": "Atentado en Kiev y treguas, solo claims",
           "paragraphs": [
-            "Un usuario de X dijo que un debate de ZDF no se burló de la AfD y que el presidente del Landtag Rausch argumentó con calma mientras el panel lo presionaba.",
-            "Acusó a Bild de cobertura sesgada. Es la disputa de un espectador, no un fallo oficial."
+            "Un post tipo cable dice que un coche bomba en el centro de Kiev mató a un general ucraniano y a otras tres personas.",
+            "Otro afirma que Trump anunció treguas rusas en festivos y un gran canje de prisioneros. Ambos son claims disputados en X, no prueba."
           ],
           "highlightParagraph": 1,
-          "trend": "Contested",
+          "trend": "Disputed war claims",
           "sources": [
             {
-              "label": "queru_lant on X",
-              "url": "https://x.com/queru_lant/status/2131263832651624516"
+              "label": "@Paparazzidotfun",
+              "url": "https://x.com/Paparazzidotfun/status/2131388609504645469"
+            },
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2131519673946517623"
+            },
+            {
+              "label": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "queru_lant on X",
-              "url": "https://x.com/queru_lant/status/2131263832651624516"
+              "text": "@Paparazzidotfun",
+              "url": "https://x.com/Paparazzidotfun/status/2131388609504645469"
+            },
+            {
+              "id": "104-1",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2131519673946517623"
+            },
+            {
+              "id": "104-2",
+              "text": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Diplomacia",
+          "headline": "Posts: tregua EE. UU.-China, Xi a Miami",
+          "paragraphs": [
+            "Posts dicen que Trump ampliará una tregua comercial EE. UU.-China que vence el 10 ene, y que Xi está invitado al G20 de Miami del 13 al 16 dic.",
+            "Otra nota dice que el príncipe heredero saudí no irá a la cumbre. La asistencia sigue siendo una afirmación."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Summit diplomacy",
+          "sources": [
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "105-1",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "105-2",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Política",
+          "headline": "Claim: juicio político al juez jefe coreano",
+          "paragraphs": [
+            "Resúmenes dicen que el parlamento de Corea del Sur destituyó al presidente del Supremo Cho Hee-dae, un caso inédito, a la espera de revisión constitucional.",
+            "Comentarios en X ligan el paso a temores por la independencia judicial. El resultado no se da por cerrado."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Institutional clash",
+          "sources": [
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "106-1",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ]
         }
@@ -478,118 +1074,267 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-11T06:39:42.922Z",
+      "updatedAt": "2026-12-12T06:36:10.722Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Diplomatic",
-        "Disputed",
-        "Proposal",
-        "Contested"
+        "Leadership claims",
+        "Gulf strike claims",
+        "Market stress",
+        "Disputed war claims",
+        "Summit diplomacy",
+        "Institutional clash"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Monde",
-          "headline": "Le Premier ministre tchèque reçoit Modi",
+          "category": "Politique",
+          "headline": "X: Eisenkot aurait remplacé Netanyahu",
           "paragraphs": [
-            "Le Premier ministre tchèque Andrej Babiš a reçu le Premier ministre indien Modi à dîner en tenue indienne offerte par Modi après la réélection de Babiš, a écrit le journaliste Sidhant Sibal sur X.",
-            "Sibal a indiqué que Babiš portait aussi un turban reçu d'Inde en 2019. Le message décrit un dîner de courtoisie, pas un nouvel accord."
+            "Plusieurs brèves sur X disent que Gadi Eisenkot a remplacé Benjamin Netanyahu comme Premier ministre d'Israël après un vote. Un post cite 58-50.",
+            "Des auteurs jugent la coalition fragile. Ce bulletin traite le changement comme une affirmation sur X, pas un fait confirmé."
           ],
           "highlightParagraph": 0,
-          "trend": "Diplomatic",
+          "trend": "Leadership claims",
           "sources": [
             {
-              "label": "Sidhant Sibal on X",
-              "url": "https://x.com/sidhant/status/2131260930067738984"
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Sidhant Sibal on X",
-              "url": "https://x.com/sidhant/status/2131260930067738984"
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "101-1",
+              "text": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "id": "101-2",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "101-3",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politique",
-          "headline": "L'opposition indienne vise un logiciel électoral",
+          "category": "Moyen-Orient",
+          "headline": "Posts: frappe houthie sur tour à Riyad",
           "paragraphs": [
-            "Des élus du Congrès sur X disent qu'ECINET ajoute et retire des noms d'électeurs de façon arbitraire, l'accès complet aux corrections étant réservé à quelques fonctionnaires.",
-            "Ils affirment que le président de l'enquête est lui-même mis en cause. Ce sont des allégations de l'opposition; aucune réponse de la commission n'apparaît dans ces messages."
+            "Des comptes disent qu'un projectile houthi a frappé la Kingdom Tower à Riyad. Un post parle de 13 blessés.",
+            "Les mêmes fils affirment de nouvelles sanctions américaines sur le transport maritime iranien. Victimes et impact ne sont pas vérifiés ici."
           ],
-          "highlightParagraph": 1,
-          "trend": "Disputed",
+          "highlightParagraph": 0,
+          "trend": "Gulf strike claims",
           "sources": [
             {
-              "label": "Supriya Shrinate on X",
-              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+              "label": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             },
             {
-              "label": "Rahul Gandhi on X",
-              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
+              "label": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Supriya Shrinate on X",
-              "url": "https://x.com/SupriyaShrinate/status/2131257751213097321"
+              "text": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             },
             {
               "id": "102-1",
-              "text": "Rahul Gandhi on X",
-              "url": "https://x.com/RahulGandhi/status/2131020154134032634"
+              "text": "@faultlineworld",
+              "url": "https://x.com/faultlineworld/status/2131456482038153652"
+            },
+            {
+              "id": "102-2",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Afrique",
-          "headline": "Un groupe nigérian veut la mort pour la fraude",
+          "category": "Marchés",
+          "headline": "Brèves: forte baisse à Wall Street",
           "paragraphs": [
-            "Le groupe de droits HURIWA a demandé à l'Assemblée nationale du Nigeria de punir la fraude électorale par peloton d'exécution, a rapporté Nigeria Stories sur X.",
-            "Le message lie cette demande au scrutin de 2027. C'est une proposition du groupe, pas une loi en vigueur."
+            "Des posts de marché placent le Dow près de -3,1% et le S&P près de -2,9% le 11 déc., avec un IPC de novembre à 3,7%.",
+            "Ils signalent aussi une échéance budgétaire américaine à minuit vendredi et une hausse de la Fed que Trump aurait critiquée. Chiffres tels que publiés."
           ],
           "highlightParagraph": 0,
-          "trend": "Proposal",
+          "trend": "Market stress",
           "sources": [
             {
-              "label": "Nigeria Stories on X",
-              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            },
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Nigeria Stories on X",
-              "url": "https://x.com/NigeriaStories/status/2131256663340351761"
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "103-1",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            },
+            {
+              "id": "103-2",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Europe",
-          "headline": "Polémique allemande sur un débat AfD",
+          "category": "Conflit",
+          "headline": "Attentat à Kiev et trêves: claims sur X",
           "paragraphs": [
-            "Un utilisateur de X a écrit qu'un débat de la ZDF n'a pas moqué l'AfD et que le président du Landtag Rausch a argumenté calmement tandis que le plateau le pressait.",
-            "Il a accusé Bild d'un traitement partial. C'est le différend d'un téléspectateur, pas une décision officielle."
+            "Un post style dépêche dit qu'une voiture piégée au centre de Kiev a tué un général ukrainien et trois autres personnes.",
+            "Un autre affirme que Trump a annoncé des trêves russes pendant les fêtes et un large échange de prisonniers. Ce sont des claims contestés, pas des preuves."
           ],
           "highlightParagraph": 1,
-          "trend": "Contested",
+          "trend": "Disputed war claims",
           "sources": [
             {
-              "label": "queru_lant on X",
-              "url": "https://x.com/queru_lant/status/2131263832651624516"
+              "label": "@Paparazzidotfun",
+              "url": "https://x.com/Paparazzidotfun/status/2131388609504645469"
+            },
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2131519673946517623"
+            },
+            {
+              "label": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "queru_lant on X",
-              "url": "https://x.com/queru_lant/status/2131263832651624516"
+              "text": "@Paparazzidotfun",
+              "url": "https://x.com/Paparazzidotfun/status/2131388609504645469"
+            },
+            {
+              "id": "104-1",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2131519673946517623"
+            },
+            {
+              "id": "104-2",
+              "text": "@AfroGlobalEvent",
+              "url": "https://x.com/AfroGlobalEvent/status/2131189218223468898"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Diplomatie",
+          "headline": "Posts: trêve USA-Chine, Xi à Miami",
+          "paragraphs": [
+            "Des posts disent que Trump prolonge une trêve commerciale USA-Chine qui expire le 10 janv., et que Xi est invité au G20 de Miami du 13 au 16 déc.",
+            "Une autre note dit que le prince héritier saoudien boycotte le sommet. La présence reste une affirmation."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Summit diplomacy",
+          "sources": [
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            },
+            {
+              "id": "105-1",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "105-2",
+              "text": "@ErnieMilleur",
+              "url": "https://x.com/ErnieMilleur/status/2131307230259826913"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Politique",
+          "headline": "Claim: destitution du juge en chef coréen",
+          "paragraphs": [
+            "Des brèves disent que le parlement sud-coréen a destitué le président de la Cour suprême Cho Hee-dae, une première, dans l'attente d'un contrôle constitutionnel.",
+            "Des commentaires sur X lient ce pas à des craintes pour l'indépendance judiciaire. L'issue n'est pas présentée comme tranchée."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Institutional clash",
+          "sources": [
+            {
+              "label": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "label": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@Aya_Muzi",
+              "url": "https://x.com/Aya_Muzi/status/2131420162473472454"
+            },
+            {
+              "id": "106-1",
+              "text": "@kurpan_t",
+              "url": "https://x.com/kurpan_t/status/2131343253593354308"
             }
           ]
         }
