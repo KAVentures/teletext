@@ -1,135 +1,135 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-13T06:36:27.995Z",
+      "updatedAt": "2026-12-14T06:56:12.990Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Claimed",
-        "Unverified",
-        "Low reach",
-        "Claimed",
-        "Claimed"
+        "Widely shared claims",
+        "Circulating claims",
+        "Low-engagement claim",
+        "Unsourced list",
+        "Sparse claims"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Diplomacy",
-          "headline": "Ukraine ceasefire claim posted on X",
+          "category": "World",
+          "headline": "X users share Russia-NATO tension claims",
           "paragraphs": [
-            "A 12 Dec X roundup claims a holiday ceasefire is proposed in the Russia-Ukraine war.",
-            "It says major disagreements remain. The post is unverified and had very low reach."
+            "X users claim Russia and NATO are trading cyber and sabotage charges. UK and France are said to deny Moscow nuclear claims.",
+            "A shared post cites a reported UK atomic cyber breach and a WSJ line on Europe. These are unverified platform claims."
           ],
           "highlightParagraph": 1,
-          "trend": "Claimed",
+          "trend": "Widely shared claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europe",
-          "headline": "EU Russia sanctions claimed on X",
+          "category": "US",
+          "headline": "Claims of long Trump stay and WH security",
           "paragraphs": [
-            "The same roundup says new EU sanctions target Russia's financial networks and shadow fleet.",
-            "This X search shows no corroboration. Treat it only as a claim."
+            "A post claims Trump left for a 23-day Mar-a-Lago stay, called his longest in office.",
+            "It also claims extra White House fencing after undisclosed intelligence. This circulates as an unverified X claim."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unverified",
+          "highlightParagraph": 1,
+          "trend": "Circulating claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Security",
-          "headline": "Claim: cyberattacks hit US systems",
+          "category": "Europe",
+          "headline": "Serbia blast toll claimed in brief X post",
           "paragraphs": [
-            "An X geopolitics post claims cyberattacks exposed gaps in US government systems.",
-            "The account gives no evidence. Views on the post were very low."
+            "One X account claims a Serbia factory blast killed 13 and injured over 1,700, with days of mourning.",
+            "The post has almost no engagement. Treat the toll as an unverified social-media claim only."
           ],
-          "highlightParagraph": 1,
-          "trend": "Low reach",
+          "highlightParagraph": 0,
+          "trend": "Low-engagement claim",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Summit",
-          "headline": "Posts flag tense Trump-Xi G20",
+          "category": "Politics",
+          "headline": "G20 and Belgium PM exit listed as claims",
           "paragraphs": [
-            "The roundup claims Xi is preparing a high-stakes G20 meeting with Trump.",
-            "It also says US-Brazil rows over trade and energy show G20 splits. Unverified."
+            "The same account claims a Miami G20 with Putin on video, and that Belgium's PM quit after a budget failure.",
+            "No sources are attached in the post. Read both items as unverified X claims."
           ],
-          "highlightParagraph": 0,
-          "trend": "Claimed",
+          "highlightParagraph": 1,
+          "trend": "Unsourced list",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Africa",
-          "headline": "Sudan and Congo crises cited",
+          "category": "Middle East",
+          "headline": "Sparse X post lists MidEast unrest claims",
           "paragraphs": [
-            "An X roundup says UN divisions complicate efforts to contain Sudan's civil war.",
-            "It also claims Ebola in DR Congo is worsening as conflict blocks medical aid. Claims only."
+            "A short post lists Israel riots, blasts in Saudi Arabia and Yemen, and other incidents.",
+            "Details and engagement are minimal. This is only an unverified summary on X."
           ],
           "highlightParagraph": 1,
-          "trend": "Claimed",
+          "trend": "Sparse claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@mLSzh87ogaHi1Jk",
+              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@mLSzh87ogaHi1Jk",
+              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
             }
           ]
         }
@@ -137,134 +137,134 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-13T06:36:27.995Z",
+      "updatedAt": "2026-12-14T06:56:12.990Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Claimed",
-        "Unverified",
-        "Low reach",
-        "Claimed",
-        "Claimed"
+        "Widely shared claims",
+        "Circulating claims",
+        "Low-engagement claim",
+        "Unsourced list",
+        "Sparse claims"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Diplomati",
-          "headline": "X-påstående om vapenvila i Ukraina",
+          "category": "Världen",
+          "headline": "X-påståenden om Ryssland-Nato",
           "paragraphs": [
-            "En X-sammanfattning 12 dec påstår att ett julvapenstillestånd föreslås i kriget Ryssland-Ukraina.",
-            "Den säger att stora meningsskiljaktigheter kvarstår. Inlägget är obekräftat och hade mycket låg räckvidd."
+            "Användare på X hävdar att Ryssland och Nato byter cyber- och sabotageanklagelser. Storbritannien och Frankrike ska ha förnekat Moskvas kärnvapenpåståenden.",
+            "Ett delat inlägg nämner ett rapporterat cyberintrång hos brittisk atomenergi och en WSJ-rad om Europa. Obekräftade plattformspåståenden."
           ],
           "highlightParagraph": 1,
-          "trend": "Claimed",
+          "trend": "Widely shared claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europa",
-          "headline": "Påstådda nya EU-sanktioner",
+          "category": "USA",
+          "headline": "Påståenden om Trumps vistelse",
           "paragraphs": [
-            "Samma sammanfattning säger att nya EU-sanktioner riktas mot Rysslands finansnät och skuggflotta.",
-            "Denna X-sökning visar ingen bekräftelse. Se det endast som ett påstående."
+            "Ett inlägg hävdar att Trump åkte till Mar-a-Lago i 23 dagar, kallat hans längsta under ämbetet.",
+            "Det hävdar också extra stängsel vid Vita huset efter hemlig underrättelse. Cirkulerar som ett obekräftat X-påstående."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unverified",
+          "highlightParagraph": 1,
+          "trend": "Circulating claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Säkerhet",
-          "headline": "Påstående om cyberangrepp i USA",
+          "category": "Europa",
+          "headline": "Serbien-olycka påstås i kort X-inlägg",
           "paragraphs": [
-            "Ett geopolitikinlägg på X påstår att cyberangrepp blottade luckor i USA:s myndighetssystem.",
-            "Kontot ger inga bevis. Inlägget hade mycket få visningar."
+            "Ett X-konto hävdar att en fabriksolycka i Serbien dödade 13 och skadade över 1 700, med sorgedagar.",
+            "Inlägget har nästan ingen spridning. Se dödstalet bara som ett obekräftat påstående i sociala medier."
           ],
-          "highlightParagraph": 1,
-          "trend": "Low reach",
+          "highlightParagraph": 0,
+          "trend": "Low-engagement claim",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Toppmöte",
-          "headline": "Trump–Xi-möte på G20 nämns",
+          "category": "Politik",
+          "headline": "G20 och Belgiens statsminister som påståenden",
           "paragraphs": [
-            "Sammanfattningen påstår att Xi förbereder ett högriskinriktat G20-möte med Trump.",
-            "Den säger också att bråk mellan USA och Brasilien om handel och energi visar splittring. Obekräftat."
+            "Kontot hävdar också ett G20 i Miami med Putin på video och att Belgiens statsminister avgick efter budgetfiasko.",
+            "Inga källor anges i inlägget. Läs båda som obekräftade X-påståenden."
           ],
-          "highlightParagraph": 0,
-          "trend": "Claimed",
+          "highlightParagraph": 1,
+          "trend": "Unsourced list",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Afrika",
-          "headline": "Sudan och Kongo nämns på X",
+          "category": "Mellanöstern",
+          "headline": "Kort X-inlägg listar oroligheter",
           "paragraphs": [
-            "En X-sammanfattning säger att FN-splittring försvårar försöken att begränsa inbördeskriget i Sudan.",
-            "Den påstår också att ebola i DR Kongo förvärras när konflikten hindrar sjukvård. Endast påståenden."
+            "Ett kort inlägg listar upplopp i Israel, explosioner i Saudiarabien och Jemen samt andra händelser.",
+            "Detaljer och spridning är minimala. Detta är bara en obekräftad sammanfattning på X."
           ],
           "highlightParagraph": 1,
-          "trend": "Claimed",
+          "trend": "Sparse claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@mLSzh87ogaHi1Jk",
+              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@mLSzh87ogaHi1Jk",
+              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
             }
           ]
         }
@@ -272,134 +272,134 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-13T06:36:27.995Z",
+      "updatedAt": "2026-12-14T06:56:12.990Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Claimed",
-        "Unverified",
-        "Low reach",
-        "Claimed",
-        "Claimed"
+        "Widely shared claims",
+        "Circulating claims",
+        "Low-engagement claim",
+        "Unsourced list",
+        "Sparse claims"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Diplomatie",
-          "headline": "X-Behauptung zu Ukraine-Waffenruhe",
+          "category": "Welt",
+          "headline": "X-Behauptungen zu Russland-Nato",
           "paragraphs": [
-            "Eine X-Übersicht vom 12. Dez. behauptet, eine Feiertags-Waffenruhe im Krieg Russland-Ukraine sei vorgeschlagen.",
-            "Sie sagt, große Differenzen blieben. Der Beitrag ist unbestätigt und hatte sehr geringe Reichweite."
+            "Nutzer auf X behaupten, Russland und die Nato tauschten Cyber- und Sabotagevorwürfe. Großbritannien und Frankreich sollen Moskaus Atomvorwürfe dementiert haben.",
+            "Ein geteilter Beitrag nennt einen gemeldeten Cyberangriff auf die britische Atombehörde und eine WSJ-Zeile zu Europa. Unbestätigte Plattformbehauptungen."
           ],
           "highlightParagraph": 1,
-          "trend": "Claimed",
+          "trend": "Widely shared claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europa",
-          "headline": "Behauptete neue EU-Sanktionen",
+          "category": "USA",
+          "headline": "Behauptungen zu Trump-Aufenthalt",
           "paragraphs": [
-            "Dieselbe Übersicht sagt, neue EU-Sanktionen zielten auf Russlands Finanznetze und Schattenflotte.",
-            "Diese X-Suche zeigt keine Bestätigung. Nur als Behauptung zu werten."
+            "Ein Beitrag behauptet, Trump sei 23 Tage nach Mar-a-Lago gereist, der längste Aufenthalt im Amt.",
+            "Er behauptet auch extra Zäune am Weißen Haus nach geheimer Aufklärung. Zirkuliert als unbestätigte X-Behauptung."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unverified",
+          "highlightParagraph": 1,
+          "trend": "Circulating claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Sicherheit",
-          "headline": "Behauptung: Cyberangriff auf USA",
+          "category": "Europa",
+          "headline": "Serbien-Unglück in kurzem X-Post",
           "paragraphs": [
-            "Ein Geopolitik-Beitrag auf X behauptet, Cyberangriffe hätten Lücken in US-Behördensystemen offengelegt.",
-            "Das Konto liefert keine Belege. Der Beitrag hatte sehr wenige Aufrufe."
+            "Ein X-Konto behauptet, eine Fabrikexplosion in Serbien habe 13 getötet und über 1.700 verletzt, mit Trauertagen.",
+            "Der Beitrag hat fast keine Reichweite. Die Zahl nur als unbestätigte Social-Media-Behauptung werten."
           ],
-          "highlightParagraph": 1,
-          "trend": "Low reach",
+          "highlightParagraph": 0,
+          "trend": "Low-engagement claim",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Gipfel",
-          "headline": "Gespanntes Trump-Xi-G20 genannt",
+          "category": "Politik",
+          "headline": "G20 und Belgiens PM als Behauptungen",
           "paragraphs": [
-            "Die Übersicht behauptet, Xi bereite ein heikles G20-Treffen mit Trump vor.",
-            "Sie sagt auch, Streit USA-Brasilien über Handel und Energie zeige G20-Spaltung. Unbestätigt."
+            "Das Konto behauptet auch ein G20 in Miami mit Putin per Video und den Rücktritt des belgischen Premiers nach Budgetscheitern.",
+            "Keine Quellen im Beitrag. Beide Punkte als unbestätigte X-Behauptungen lesen."
           ],
-          "highlightParagraph": 0,
-          "trend": "Claimed",
+          "highlightParagraph": 1,
+          "trend": "Unsourced list",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Afrika",
-          "headline": "Sudan- und Kongo-Krisen genannt",
+          "category": "Naher Osten",
+          "headline": "Kurzer X-Post listet Unruhen",
           "paragraphs": [
-            "Eine X-Übersicht sagt, UN-Spaltung erschwere Bemühungen, Sudans Bürgerkrieg einzudämmen.",
-            "Sie behauptet auch, Ebola in der DR Kongo verschlimmere sich, weil Konflikt Hilfe blockiere. Nur Behauptungen."
+            "Ein kurzer Beitrag listet Unruhen in Israel, Explosionen in Saudi-Arabien und Jemen sowie weitere Vorfälle.",
+            "Details und Reichweite sind minimal. Nur eine unbestätigte Zusammenfassung auf X."
           ],
           "highlightParagraph": 1,
-          "trend": "Claimed",
+          "trend": "Sparse claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@mLSzh87ogaHi1Jk",
+              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@mLSzh87ogaHi1Jk",
+              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
             }
           ]
         }
@@ -407,134 +407,134 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-13T06:36:27.995Z",
+      "updatedAt": "2026-12-14T06:56:12.990Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Claimed",
-        "Unverified",
-        "Low reach",
-        "Claimed",
-        "Claimed"
+        "Widely shared claims",
+        "Circulating claims",
+        "Low-engagement claim",
+        "Unsourced list",
+        "Sparse claims"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Diplomacia",
-          "headline": "Afirman tregua navideña en Ucrania",
+          "category": "Mundo",
+          "headline": "Afirmaciones en X sobre Rusia y OTAN",
           "paragraphs": [
-            "Un resumen en X del 12 dic. afirma que se propone un alto el fuego navideño en la guerra Rusia-Ucrania.",
-            "Dice que persisten grandes desacuerdos. El mensaje no está verificado y tuvo muy poco alcance."
+            "Usuarios en X afirman que Rusia y la OTAN intercambian cargos de ciberataques y sabotaje. Reino Unido y Francia habrían negado acusaciones nucleares de Moscú.",
+            "Un post compartido cita un supuesto ciberataque a la agencia atómica británica y una línea del WSJ sobre Europa. Afirmaciones no verificadas de la plataforma."
           ],
           "highlightParagraph": 1,
-          "trend": "Claimed",
+          "trend": "Widely shared claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europa",
-          "headline": "Afirman nuevas sanciones de la UE",
+          "category": "EE.UU.",
+          "headline": "Afirmaciones sobre estancia de Trump",
           "paragraphs": [
-            "El mismo resumen dice que nuevas sanciones de la UE apuntan a redes financieras y flota en la sombra de Rusia.",
-            "Esta búsqueda en X no muestra corroboración. Trátelo solo como una afirmación."
+            "Un post afirma que Trump partió a Mar-a-Lago por 23 días, la estancia más larga en el cargo.",
+            "También afirma vallas extra en la Casa Blanca tras inteligencia no divulgada. Circula como afirmación no verificada en X."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unverified",
+          "highlightParagraph": 1,
+          "trend": "Circulating claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Seguridad",
-          "headline": "Afirman ciberataques a sistemas de EE. UU.",
+          "category": "Europa",
+          "headline": "Cifra de explosión en Serbia en X",
           "paragraphs": [
-            "Un mensaje de geopolítica en X afirma que ciberataques expusieron fallos en sistemas del gobierno de EE. UU.",
-            "La cuenta no aporta pruebas. El mensaje tuvo muy pocas vistas."
+            "Una cuenta en X afirma que una explosión fabril en Serbia mató a 13 e hirió a más de 1.700, con días de luto.",
+            "El post casi no tiene interacción. Trate la cifra solo como afirmación no verificada en redes."
           ],
-          "highlightParagraph": 1,
-          "trend": "Low reach",
+          "highlightParagraph": 0,
+          "trend": "Low-engagement claim",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Cumbre",
-          "headline": "Mencionan tensa cita Trump-Xi",
+          "category": "Política",
+          "headline": "G20 y dimisión belga como afirmaciones",
           "paragraphs": [
-            "El resumen afirma que Xi prepara una reunión de alto riesgo del G20 con Trump.",
-            "También dice que disputas EE. UU.-Brasil sobre comercio y energía muestran división en el G20. Sin verificar."
+            "La cuenta también afirma un G20 en Miami con Putin por video y que el primer ministro belga dimitió tras fallar el presupuesto.",
+            "El post no adjunta fuentes. Lea ambos puntos como afirmaciones no verificadas en X."
           ],
-          "highlightParagraph": 0,
-          "trend": "Claimed",
+          "highlightParagraph": 1,
+          "trend": "Unsourced list",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ]
         },
         {
           "page": 105,
-          "category": "África",
-          "headline": "Citan crisis de Sudán y Congo",
+          "category": "Oriente Medio",
+          "headline": "Post breve lista disturbios en X",
           "paragraphs": [
-            "Un resumen en X dice que divisiones en la ONU complican los esfuerzos por contener la guerra civil de Sudán.",
-            "También afirma que el ébola en RD Congo empeora porque el conflicto bloquea la ayuda médica. Solo afirmaciones."
+            "Un post breve lista disturbios en Israel, explosiones en Arabia Saudí y Yemen y otros incidentes.",
+            "Los detalles y la interacción son mínimos. Es solo un resumen no verificado en X."
           ],
           "highlightParagraph": 1,
-          "trend": "Claimed",
+          "trend": "Sparse claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@mLSzh87ogaHi1Jk",
+              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@mLSzh87ogaHi1Jk",
+              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
             }
           ]
         }
@@ -542,134 +542,134 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-13T06:36:27.995Z",
+      "updatedAt": "2026-12-14T06:56:12.990Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Claimed",
-        "Unverified",
-        "Low reach",
-        "Claimed",
-        "Claimed"
+        "Widely shared claims",
+        "Circulating claims",
+        "Low-engagement claim",
+        "Unsourced list",
+        "Sparse claims"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Diplomatie",
-          "headline": "Trêve en Ukraine affirmée sur X",
+          "category": "Monde",
+          "headline": "Affirmations X sur Russie et OTAN",
           "paragraphs": [
-            "Un récapitulatif du 12 déc. sur X affirme qu'une trêve des fêtes est proposée dans la guerre Russie-Ukraine.",
-            "Il dit que de forts désaccords demeurent. Message non vérifié, à très faible portée."
+            "Des utilisateurs sur X affirment que la Russie et l'OTAN échangent des accusations de cyberattaques et de sabotage. Le Royaume-Uni et la France auraient nié les accusations nucléaires de Moscou.",
+            "Un post partagé cite une intrusion signalée à l'agence atomique britannique et une ligne du WSJ sur l'Europe. Affirmations non vérifiées de la plateforme."
           ],
           "highlightParagraph": 1,
-          "trend": "Claimed",
+          "trend": "Widely shared claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Europe",
-          "headline": "Sanctions UE contre la Russie citées",
+          "category": "États-Unis",
+          "headline": "Affirmations sur séjour de Trump",
           "paragraphs": [
-            "Le même message dit que de nouvelles sanctions de l'UE visent les réseaux financiers et la flotte fantôme de la Russie.",
-            "Cette recherche sur X n'apporte pas de confirmation. À traiter seulement comme une affirmation."
+            "Un post affirme que Trump est parti 23 jours à Mar-a-Lago, le plus long séjour en fonction.",
+            "Il affirme aussi des clôtures supplémentaires à la Maison-Blanche après des renseignements non divulgués. Cela circule comme affirmation non vérifiée sur X."
           ],
-          "highlightParagraph": 0,
-          "trend": "Unverified",
+          "highlightParagraph": 1,
+          "trend": "Circulating claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@beholdisrael",
+              "url": "https://x.com/beholdisrael/status/2132120932705873968"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Sécurité",
-          "headline": "Cyberattaques aux USA affirmées",
+          "category": "Europe",
+          "headline": "Bilan serbe affirmé dans un post X",
           "paragraphs": [
-            "Un message de géopolitique sur X affirme que des cyberattaques ont révélé des failles dans les systèmes publics américains.",
-            "Le compte ne fournit aucune preuve. Le message a eu très peu de vues."
+            "Un compte X affirme qu'une explosion d'usine en Serbie a tué 13 personnes et blessé plus de 1 700, avec des jours de deuil.",
+            "Le post n'a presque pas d'engagement. Ne traiter le bilan que comme une affirmation non vérifiée."
           ],
-          "highlightParagraph": 1,
-          "trend": "Low reach",
+          "highlightParagraph": 0,
+          "trend": "Low-engagement claim",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Sommet",
-          "headline": "G20 tendu Trump-Xi cité sur X",
+          "category": "Politique",
+          "headline": "G20 et départ belge comme affirmations",
           "paragraphs": [
-            "Le récapitulatif affirme que Xi prépare une rencontre G20 à haut risque avec Trump.",
-            "Il dit aussi que des différends États-Unis-Brésil sur le commerce et l'énergie montrent des divisions. Non vérifié."
+            "Le compte affirme aussi un G20 à Miami avec Poutine en vidéo et la démission du Premier ministre belge après l'échec du budget.",
+            "Aucune source n'est jointe. Lire les deux points comme des affirmations non vérifiées sur X."
           ],
-          "highlightParagraph": 0,
-          "trend": "Claimed",
+          "highlightParagraph": 1,
+          "trend": "Unsourced list",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@Master_Debunker",
+              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Afrique",
-          "headline": "Crises au Soudan et au Congo citées",
+          "category": "Moyen-Orient",
+          "headline": "Court post X sur des troubles",
           "paragraphs": [
-            "Un récapitulatif sur X dit que des divisions à l'ONU compliquent les efforts pour contenir la guerre civile au Soudan.",
-            "Il affirme aussi que l'Ebola en RD Congo s'aggrave car le conflit bloque l'aide médicale. Affirmations seulement."
+            "Un court post liste des émeutes en Israël, des explosions en Arabie saoudite et au Yémen et d'autres incidents.",
+            "Les détails et l'engagement sont minimes. Ce n'est qu'un résumé non vérifié sur X."
           ],
           "highlightParagraph": 1,
-          "trend": "Claimed",
+          "trend": "Sparse claims",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "label": "@mLSzh87ogaHi1Jk",
+              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2131651402736754872"
+              "text": "@mLSzh87ogaHi1Jk",
+              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
             }
           ]
         }
