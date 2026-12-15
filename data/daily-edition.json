@@ -1,135 +1,146 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-14T06:56:12.990Z",
+      "updatedAt": "2026-12-15T18:46:06.037Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Widely shared claims",
-        "Circulating claims",
-        "Low-engagement claim",
-        "Unsourced list",
-        "Sparse claims"
+        "Debate",
+        "Recurring",
+        "Contested",
+        "Unverified"
       ],
       "stories": [
         {
           "page": 101,
           "category": "World",
-          "headline": "X users share Russia-NATO tension claims",
+          "headline": "Sanctions alone may not topple Iran",
           "paragraphs": [
-            "X users claim Russia and NATO are trading cyber and sabotage charges. UK and France are said to deny Moscow nuclear claims.",
-            "A shared post cites a reported UK atomic cyber breach and a WSJ line on Europe. These are unverified platform claims."
+            "Ghasseminejad argues economic pressure can weaken Iran's regime but will not by itself let the opposition win the street.",
+            "A reply says regimes protect security forces first. Both posts are analysis, not a confirmed policy shift."
           ],
-          "highlightParagraph": 1,
-          "trend": "Widely shared claims",
+          "highlightParagraph": 0,
+          "trend": "Debate",
           "sources": [
             {
-              "label": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "label": "Saeed Ghasseminejad",
+              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+            },
+            {
+              "label": "LiveIranNews",
+              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "text": "Saeed Ghasseminejad",
+              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+            },
+            {
+              "id": "101-1",
+              "text": "LiveIranNews",
+              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
             }
           ]
         },
         {
           "page": 102,
-          "category": "US",
-          "headline": "Claims of long Trump stay and WH security",
+          "category": "Markets",
+          "headline": "Clarity Act still cited on X",
           "paragraphs": [
-            "A post claims Trump left for a 23-day Mar-a-Lago stay, called his longest in office.",
-            "It also claims extra White House fencing after undisclosed intelligence. This circulates as an unverified X claim."
+            "Users cite Sen. Tim Scott's case that the Clarity Act would set rules for digital assets and protect Main Street.",
+            "The Scott post they quote is from May 2026. Backers say crypto holders want the same safeguards as other assets."
           ],
           "highlightParagraph": 1,
-          "trend": "Circulating claims",
+          "trend": "Recurring",
           "sources": [
             {
-              "label": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "label": "Senator Tim Scott",
+              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+            },
+            {
+              "label": "BRDGHX",
+              "url": "https://x.com/BRDGHX/status/2132909721610747979"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "text": "Senator Tim Scott",
+              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+            },
+            {
+              "id": "102-1",
+              "text": "BRDGHX",
+              "url": "https://x.com/BRDGHX/status/2132909721610747979"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europe",
-          "headline": "Serbia blast toll claimed in brief X post",
+          "category": "World",
+          "headline": "Clash over India coverage of Russia",
           "paragraphs": [
-            "One X account claims a Serbia factory blast killed 13 and injured over 1,700, with days of mourning.",
-            "The post has almost no engagement. Treat the toll as an unverified social-media claim only."
+            "A post with thousands of likes praised Indian reporting. A reply says the reader called Russia an aggressor.",
+            "Critics claim NATO expansion imposed the war and that Indian media follows a Western line. That claim is disputed."
           ],
-          "highlightParagraph": 0,
-          "trend": "Low-engagement claim",
+          "highlightParagraph": 1,
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "label": "Krishna Anand",
+              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+            },
+            {
+              "label": "iAsura_",
+              "url": "https://x.com/iAsura_/status/2132909683266744793"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "text": "Krishna Anand",
+              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+            },
+            {
+              "id": "103-1",
+              "text": "iAsura_",
+              "url": "https://x.com/iAsura_/status/2132909683266744793"
             }
           ]
         },
         {
           "page": 104,
           "category": "Politics",
-          "headline": "G20 and Belgium PM exit listed as claims",
+          "headline": "Posts claim US defers to Putin",
           "paragraphs": [
-            "The same account claims a Miami G20 with Putin on video, and that Belgium's PM quit after a budget failure.",
-            "No sources are attached in the post. Read both items as unverified X claims."
+            "Low-engagement replies say a US figure hurt America's standing and defers to Putin, whom they call a war criminal.",
+            "The posts do not name new evidence or a verified event. Treat them as opinion in a thread, not fact."
           ],
           "highlightParagraph": 1,
-          "trend": "Unsourced list",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "label": "Stephen Neale",
+              "url": "https://x.com/steveneale88/status/2132909654879748270"
+            },
+            {
+              "label": "Cutthecrap",
+              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Middle East",
-          "headline": "Sparse X post lists MidEast unrest claims",
-          "paragraphs": [
-            "A short post lists Israel riots, blasts in Saudi Arabia and Yemen, and other incidents.",
-            "Details and engagement are minimal. This is only an unverified summary on X."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Sparse claims",
-          "sources": [
+              "text": "Stephen Neale",
+              "url": "https://x.com/steveneale88/status/2132909654879748270"
+            },
             {
-              "label": "@mLSzh87ogaHi1Jk",
-              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@mLSzh87ogaHi1Jk",
-              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
+              "id": "104-1",
+              "text": "Cutthecrap",
+              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
             }
           ]
         }
@@ -137,134 +148,145 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-14T06:56:12.990Z",
+      "updatedAt": "2026-12-15T18:46:06.037Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Widely shared claims",
-        "Circulating claims",
-        "Low-engagement claim",
-        "Unsourced list",
-        "Sparse claims"
+        "Debate",
+        "Recurring",
+        "Contested",
+        "Unverified"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Världen",
-          "headline": "X-påståenden om Ryssland-Nato",
+          "headline": "Sanktioner fäller inte Iran ensamma",
           "paragraphs": [
-            "Användare på X hävdar att Ryssland och Nato byter cyber- och sabotageanklagelser. Storbritannien och Frankrike ska ha förnekat Moskvas kärnvapenpåståenden.",
-            "Ett delat inlägg nämner ett rapporterat cyberintrång hos brittisk atomenergi och en WSJ-rad om Europa. Obekräftade plattformspåståenden."
+            "Ghasseminejad menar att ekonomiskt tryck kan försvaga Irans regim men inte i sig låta oppositionen vinna gatan.",
+            "Ett svar säger att regimer skyddar säkerhetsstyrkorna först. Båda är analys, inte en bekräftad kursändring."
           ],
-          "highlightParagraph": 1,
-          "trend": "Widely shared claims",
+          "highlightParagraph": 0,
+          "trend": "Debate",
           "sources": [
             {
-              "label": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "label": "Saeed Ghasseminejad",
+              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+            },
+            {
+              "label": "LiveIranNews",
+              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "text": "Saeed Ghasseminejad",
+              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+            },
+            {
+              "id": "101-1",
+              "text": "LiveIranNews",
+              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
             }
           ]
         },
         {
           "page": 102,
-          "category": "USA",
-          "headline": "Påståenden om Trumps vistelse",
+          "category": "Marknad",
+          "headline": "Clarity Act citeras fortfarande",
           "paragraphs": [
-            "Ett inlägg hävdar att Trump åkte till Mar-a-Lago i 23 dagar, kallat hans längsta under ämbetet.",
-            "Det hävdar också extra stängsel vid Vita huset efter hemlig underrättelse. Cirkulerar som ett obekräftat X-påstående."
+            "Användare hänvisar till senator Tim Scott: Clarity Act skulle ge regler för digitala tillgångar och skydda vanligt folk.",
+            "Scott-inlägget är från maj 2026. Förespråkare vill att kryptoinnehavare ska ha samma skydd som andra tillgångar."
           ],
           "highlightParagraph": 1,
-          "trend": "Circulating claims",
+          "trend": "Recurring",
           "sources": [
             {
-              "label": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "label": "Senator Tim Scott",
+              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+            },
+            {
+              "label": "BRDGHX",
+              "url": "https://x.com/BRDGHX/status/2132909721610747979"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "text": "Senator Tim Scott",
+              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+            },
+            {
+              "id": "102-1",
+              "text": "BRDGHX",
+              "url": "https://x.com/BRDGHX/status/2132909721610747979"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europa",
-          "headline": "Serbien-olycka påstås i kort X-inlägg",
+          "category": "Världen",
+          "headline": "Bråk om Indiens Rysslandsbevakning",
           "paragraphs": [
-            "Ett X-konto hävdar att en fabriksolycka i Serbien dödade 13 och skadade över 1 700, med sorgedagar.",
-            "Inlägget har nästan ingen spridning. Se dödstalet bara som ett obekräftat påstående i sociala medier."
+            "Ett inlägg med tusentals gillanden hyllade indisk rapportering. Ett svar säger att uppläsaren kallade Ryssland angripare.",
+            "Kritiker hävdar att Nato-utvidgning påtvingade kriget och att indisk media följer en västlinje. Påståendet är omstritt."
           ],
-          "highlightParagraph": 0,
-          "trend": "Low-engagement claim",
+          "highlightParagraph": 1,
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "label": "Krishna Anand",
+              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+            },
+            {
+              "label": "iAsura_",
+              "url": "https://x.com/iAsura_/status/2132909683266744793"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "text": "Krishna Anand",
+              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+            },
+            {
+              "id": "103-1",
+              "text": "iAsura_",
+              "url": "https://x.com/iAsura_/status/2132909683266744793"
             }
           ]
         },
         {
           "page": 104,
           "category": "Politik",
-          "headline": "G20 och Belgiens statsminister som påståenden",
+          "headline": "Inlägg: USA fogar sig för Putin",
           "paragraphs": [
-            "Kontot hävdar också ett G20 i Miami med Putin på video och att Belgiens statsminister avgick efter budgetfiasko.",
-            "Inga källor anges i inlägget. Läs båda som obekräftade X-påståenden."
+            "Svar med låg spridning säger att en USA-profil skadat landets ställning och fogar sig för Putin, kallad krigsförbrytare.",
+            "Inläggen anger ingen ny bevisning eller verifierad händelse. Se dem som åsikter i en tråd, inte som fakta."
           ],
           "highlightParagraph": 1,
-          "trend": "Unsourced list",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "label": "Stephen Neale",
+              "url": "https://x.com/steveneale88/status/2132909654879748270"
+            },
+            {
+              "label": "Cutthecrap",
+              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Mellanöstern",
-          "headline": "Kort X-inlägg listar oroligheter",
-          "paragraphs": [
-            "Ett kort inlägg listar upplopp i Israel, explosioner i Saudiarabien och Jemen samt andra händelser.",
-            "Detaljer och spridning är minimala. Detta är bara en obekräftad sammanfattning på X."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Sparse claims",
-          "sources": [
+              "text": "Stephen Neale",
+              "url": "https://x.com/steveneale88/status/2132909654879748270"
+            },
             {
-              "label": "@mLSzh87ogaHi1Jk",
-              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@mLSzh87ogaHi1Jk",
-              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
+              "id": "104-1",
+              "text": "Cutthecrap",
+              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
             }
           ]
         }
@@ -272,134 +294,145 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-14T06:56:12.990Z",
+      "updatedAt": "2026-12-15T18:46:06.037Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Widely shared claims",
-        "Circulating claims",
-        "Low-engagement claim",
-        "Unsourced list",
-        "Sparse claims"
+        "Debate",
+        "Recurring",
+        "Contested",
+        "Unverified"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Welt",
-          "headline": "X-Behauptungen zu Russland-Nato",
+          "headline": "Sanktionen stürzen Iran nicht allein",
           "paragraphs": [
-            "Nutzer auf X behaupten, Russland und die Nato tauschten Cyber- und Sabotagevorwürfe. Großbritannien und Frankreich sollen Moskaus Atomvorwürfe dementiert haben.",
-            "Ein geteilter Beitrag nennt einen gemeldeten Cyberangriff auf die britische Atombehörde und eine WSJ-Zeile zu Europa. Unbestätigte Plattformbehauptungen."
+            "Ghasseminejad sagt, wirtschaftlicher Druck könne Irans Regime schwächen, die Opposition aber nicht allein siegen lassen.",
+            "Eine Antwort: Regime schützen zuerst die Sicherheitskräfte. Beides ist Analyse, kein bestätigter Kurswechsel."
           ],
-          "highlightParagraph": 1,
-          "trend": "Widely shared claims",
+          "highlightParagraph": 0,
+          "trend": "Debate",
           "sources": [
             {
-              "label": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "label": "Saeed Ghasseminejad",
+              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+            },
+            {
+              "label": "LiveIranNews",
+              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "text": "Saeed Ghasseminejad",
+              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+            },
+            {
+              "id": "101-1",
+              "text": "LiveIranNews",
+              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
             }
           ]
         },
         {
           "page": 102,
-          "category": "USA",
-          "headline": "Behauptungen zu Trump-Aufenthalt",
+          "category": "Märkte",
+          "headline": "Clarity Act weiter zitiert",
           "paragraphs": [
-            "Ein Beitrag behauptet, Trump sei 23 Tage nach Mar-a-Lago gereist, der längste Aufenthalt im Amt.",
-            "Er behauptet auch extra Zäune am Weißen Haus nach geheimer Aufklärung. Zirkuliert als unbestätigte X-Behauptung."
+            "Nutzer verweisen auf Senator Tim Scott: Der Clarity Act solle Regeln für Digitalwerte setzen und die Breite schützen.",
+            "Der zitierte Scott-Post ist vom Mai 2026. Befürworter wollen für Krypto denselben Schutz wie für andere Anlagen."
           ],
           "highlightParagraph": 1,
-          "trend": "Circulating claims",
+          "trend": "Recurring",
           "sources": [
             {
-              "label": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "label": "Senator Tim Scott",
+              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+            },
+            {
+              "label": "BRDGHX",
+              "url": "https://x.com/BRDGHX/status/2132909721610747979"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "text": "Senator Tim Scott",
+              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+            },
+            {
+              "id": "102-1",
+              "text": "BRDGHX",
+              "url": "https://x.com/BRDGHX/status/2132909721610747979"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europa",
-          "headline": "Serbien-Unglück in kurzem X-Post",
+          "category": "Welt",
+          "headline": "Streit um Indiens Russland-Berichterstattung",
           "paragraphs": [
-            "Ein X-Konto behauptet, eine Fabrikexplosion in Serbien habe 13 getötet und über 1.700 verletzt, mit Trauertagen.",
-            "Der Beitrag hat fast keine Reichweite. Die Zahl nur als unbestätigte Social-Media-Behauptung werten."
+            "Ein Post mit Tausenden Likes lobte indische Berichte. Eine Antwort sagt, die Sprecherin habe Russland Angreifer genannt.",
+            "Kritiker behaupten, die Nato-Erweiterung habe den Krieg erzwungen. Diese Sicht ist umstritten, keine feststehende Tatsache."
           ],
-          "highlightParagraph": 0,
-          "trend": "Low-engagement claim",
+          "highlightParagraph": 1,
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "label": "Krishna Anand",
+              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+            },
+            {
+              "label": "iAsura_",
+              "url": "https://x.com/iAsura_/status/2132909683266744793"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "text": "Krishna Anand",
+              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+            },
+            {
+              "id": "103-1",
+              "text": "iAsura_",
+              "url": "https://x.com/iAsura_/status/2132909683266744793"
             }
           ]
         },
         {
           "page": 104,
           "category": "Politik",
-          "headline": "G20 und Belgiens PM als Behauptungen",
+          "headline": "Posts: USA gibt Putin nach",
           "paragraphs": [
-            "Das Konto behauptet auch ein G20 in Miami mit Putin per Video und den Rücktritt des belgischen Premiers nach Budgetscheitern.",
-            "Keine Quellen im Beitrag. Beide Punkte als unbestätigte X-Behauptungen lesen."
+            "Wenig beachtete Antworten sagen, eine US-Figur schade dem Ansehen und kusche vor Putin, den sie Kriegsverbrecher nennen.",
+            "Die Posts nennen keine neuen Belege und kein geprüftes Ereignis. Das ist Meinung im Thread, keine Tatsache."
           ],
           "highlightParagraph": 1,
-          "trend": "Unsourced list",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "label": "Stephen Neale",
+              "url": "https://x.com/steveneale88/status/2132909654879748270"
+            },
+            {
+              "label": "Cutthecrap",
+              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Naher Osten",
-          "headline": "Kurzer X-Post listet Unruhen",
-          "paragraphs": [
-            "Ein kurzer Beitrag listet Unruhen in Israel, Explosionen in Saudi-Arabien und Jemen sowie weitere Vorfälle.",
-            "Details und Reichweite sind minimal. Nur eine unbestätigte Zusammenfassung auf X."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Sparse claims",
-          "sources": [
+              "text": "Stephen Neale",
+              "url": "https://x.com/steveneale88/status/2132909654879748270"
+            },
             {
-              "label": "@mLSzh87ogaHi1Jk",
-              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@mLSzh87ogaHi1Jk",
-              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
+              "id": "104-1",
+              "text": "Cutthecrap",
+              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
             }
           ]
         }
@@ -407,134 +440,145 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-14T06:56:12.990Z",
+      "updatedAt": "2026-12-15T18:46:06.037Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Widely shared claims",
-        "Circulating claims",
-        "Low-engagement claim",
-        "Unsourced list",
-        "Sparse claims"
+        "Debate",
+        "Recurring",
+        "Contested",
+        "Unverified"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Mundo",
-          "headline": "Afirmaciones en X sobre Rusia y OTAN",
+          "headline": "Sanciones solas no derrocan a Irán",
           "paragraphs": [
-            "Usuarios en X afirman que Rusia y la OTAN intercambian cargos de ciberataques y sabotaje. Reino Unido y Francia habrían negado acusaciones nucleares de Moscú.",
-            "Un post compartido cita un supuesto ciberataque a la agencia atómica británica y una línea del WSJ sobre Europa. Afirmaciones no verificadas de la plataforma."
+            "Ghasseminejad sostiene que la presión económica debilita al régimen iraní, pero no basta para que gane la oposición.",
+            "Una respuesta dice que el régimen protege primero a las fuerzas de seguridad. Es análisis, no un cambio confirmado."
           ],
-          "highlightParagraph": 1,
-          "trend": "Widely shared claims",
+          "highlightParagraph": 0,
+          "trend": "Debate",
           "sources": [
             {
-              "label": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "label": "Saeed Ghasseminejad",
+              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+            },
+            {
+              "label": "LiveIranNews",
+              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "text": "Saeed Ghasseminejad",
+              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+            },
+            {
+              "id": "101-1",
+              "text": "LiveIranNews",
+              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
             }
           ]
         },
         {
           "page": 102,
-          "category": "EE.UU.",
-          "headline": "Afirmaciones sobre estancia de Trump",
+          "category": "Mercados",
+          "headline": "Clarity Act sigue citada en X",
           "paragraphs": [
-            "Un post afirma que Trump partió a Mar-a-Lago por 23 días, la estancia más larga en el cargo.",
-            "También afirma vallas extra en la Casa Blanca tras inteligencia no divulgada. Circula como afirmación no verificada en X."
+            "Usuarios citan al senador Tim Scott: la Clarity Act fijaría reglas para activos digitales y protegería a la gente.",
+            "El mensaje de Scott es de mayo de 2026. Defensores piden para el cripto la misma protección que para otros activos."
           ],
           "highlightParagraph": 1,
-          "trend": "Circulating claims",
+          "trend": "Recurring",
           "sources": [
             {
-              "label": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "label": "Senator Tim Scott",
+              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+            },
+            {
+              "label": "BRDGHX",
+              "url": "https://x.com/BRDGHX/status/2132909721610747979"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "text": "Senator Tim Scott",
+              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+            },
+            {
+              "id": "102-1",
+              "text": "BRDGHX",
+              "url": "https://x.com/BRDGHX/status/2132909721610747979"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europa",
-          "headline": "Cifra de explosión en Serbia en X",
+          "category": "Mundo",
+          "headline": "Choque por la cobertura india de Rusia",
           "paragraphs": [
-            "Una cuenta en X afirma que una explosión fabril en Serbia mató a 13 e hirió a más de 1.700, con días de luto.",
-            "El post casi no tiene interacción. Trate la cifra solo como afirmación no verificada en redes."
+            "Un post con miles de me gusta elogió la cobertura india. Una respuesta dice que la lectora llamó agresor a Rusia.",
+            "Críticos afirman que la expansión de la OTAN impuso la guerra. Esa afirmación está en disputa, no es un hecho."
           ],
-          "highlightParagraph": 0,
-          "trend": "Low-engagement claim",
+          "highlightParagraph": 1,
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "label": "Krishna Anand",
+              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+            },
+            {
+              "label": "iAsura_",
+              "url": "https://x.com/iAsura_/status/2132909683266744793"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "text": "Krishna Anand",
+              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+            },
+            {
+              "id": "103-1",
+              "text": "iAsura_",
+              "url": "https://x.com/iAsura_/status/2132909683266744793"
             }
           ]
         },
         {
           "page": 104,
           "category": "Política",
-          "headline": "G20 y dimisión belga como afirmaciones",
+          "headline": "Posts: EE.UU. cede ante Putin",
           "paragraphs": [
-            "La cuenta también afirma un G20 en Miami con Putin por video y que el primer ministro belga dimitió tras fallar el presupuesto.",
-            "El post no adjunta fuentes. Lea ambos puntos como afirmaciones no verificadas en X."
+            "Respuestas con poco alcance dicen que una figura de EE.UU. dañó su prestigio y cede ante Putin, al que llaman criminal de guerra.",
+            "No citan pruebas nuevas ni un hecho verificado. Son opiniones en un hilo, no información confirmada."
           ],
           "highlightParagraph": 1,
-          "trend": "Unsourced list",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "label": "Stephen Neale",
+              "url": "https://x.com/steveneale88/status/2132909654879748270"
+            },
+            {
+              "label": "Cutthecrap",
+              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Oriente Medio",
-          "headline": "Post breve lista disturbios en X",
-          "paragraphs": [
-            "Un post breve lista disturbios en Israel, explosiones en Arabia Saudí y Yemen y otros incidentes.",
-            "Los detalles y la interacción son mínimos. Es solo un resumen no verificado en X."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Sparse claims",
-          "sources": [
+              "text": "Stephen Neale",
+              "url": "https://x.com/steveneale88/status/2132909654879748270"
+            },
             {
-              "label": "@mLSzh87ogaHi1Jk",
-              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@mLSzh87ogaHi1Jk",
-              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
+              "id": "104-1",
+              "text": "Cutthecrap",
+              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
             }
           ]
         }
@@ -542,134 +586,145 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-14T06:56:12.990Z",
+      "updatedAt": "2026-12-15T18:46:06.037Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Widely shared claims",
-        "Circulating claims",
-        "Low-engagement claim",
-        "Unsourced list",
-        "Sparse claims"
+        "Debate",
+        "Recurring",
+        "Contested",
+        "Unverified"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Monde",
-          "headline": "Affirmations X sur Russie et OTAN",
+          "headline": "Les sanctions seules ne font pas tomber l'Iran",
           "paragraphs": [
-            "Des utilisateurs sur X affirment que la Russie et l'OTAN échangent des accusations de cyberattaques et de sabotage. Le Royaume-Uni et la France auraient nié les accusations nucléaires de Moscou.",
-            "Un post partagé cite une intrusion signalée à l'agence atomique britannique et une ligne du WSJ sur l'Europe. Affirmations non vérifiées de la plateforme."
+            "Ghasseminejad estime que la pression économique affaiblit le régime iranien sans permettre seule à l'opposition de l'emporter.",
+            "Une réponse dit que le régime protège d'abord ses forces. Les deux textes sont une analyse, pas un tournant confirmé."
           ],
-          "highlightParagraph": 1,
-          "trend": "Widely shared claims",
+          "highlightParagraph": 0,
+          "trend": "Debate",
           "sources": [
             {
-              "label": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "label": "Saeed Ghasseminejad",
+              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+            },
+            {
+              "label": "LiveIranNews",
+              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "text": "Saeed Ghasseminejad",
+              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+            },
+            {
+              "id": "101-1",
+              "text": "LiveIranNews",
+              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
             }
           ]
         },
         {
           "page": 102,
-          "category": "États-Unis",
-          "headline": "Affirmations sur séjour de Trump",
+          "category": "Marchés",
+          "headline": "Clarity Act encore cité sur X",
           "paragraphs": [
-            "Un post affirme que Trump est parti 23 jours à Mar-a-Lago, le plus long séjour en fonction.",
-            "Il affirme aussi des clôtures supplémentaires à la Maison-Blanche après des renseignements non divulgués. Cela circule comme affirmation non vérifiée sur X."
+            "Des utilisateurs citent le sénateur Tim Scott : le Clarity Act fixerait des règles pour les actifs numériques.",
+            "Le message cité date de mai 2026. Ses soutiens veulent pour la crypto la même protection que les autres actifs."
           ],
           "highlightParagraph": 1,
-          "trend": "Circulating claims",
+          "trend": "Recurring",
           "sources": [
             {
-              "label": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "label": "Senator Tim Scott",
+              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+            },
+            {
+              "label": "BRDGHX",
+              "url": "https://x.com/BRDGHX/status/2132909721610747979"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@beholdisrael",
-              "url": "https://x.com/beholdisrael/status/2132120932705873968"
+              "text": "Senator Tim Scott",
+              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+            },
+            {
+              "id": "102-1",
+              "text": "BRDGHX",
+              "url": "https://x.com/BRDGHX/status/2132909721610747979"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europe",
-          "headline": "Bilan serbe affirmé dans un post X",
+          "category": "Monde",
+          "headline": "Accrochage sur la couverture indienne",
           "paragraphs": [
-            "Un compte X affirme qu'une explosion d'usine en Serbie a tué 13 personnes et blessé plus de 1 700, avec des jours de deuil.",
-            "Le post n'a presque pas d'engagement. Ne traiter le bilan que comme une affirmation non vérifiée."
+            "Un post aux milliers de likes a salué un reportage indien. Une réponse dit que la présentatrice a traité la Russie d'agresseur.",
+            "Des critiques imputent la guerre à l'élargissement de l'OTAN. Ce point de vue est contesté, pas un fait établi."
           ],
-          "highlightParagraph": 0,
-          "trend": "Low-engagement claim",
+          "highlightParagraph": 1,
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "label": "Krishna Anand",
+              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+            },
+            {
+              "label": "iAsura_",
+              "url": "https://x.com/iAsura_/status/2132909683266744793"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "text": "Krishna Anand",
+              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+            },
+            {
+              "id": "103-1",
+              "text": "iAsura_",
+              "url": "https://x.com/iAsura_/status/2132909683266744793"
             }
           ]
         },
         {
           "page": 104,
           "category": "Politique",
-          "headline": "G20 et départ belge comme affirmations",
+          "headline": "Des posts disent les États-Unis céder",
           "paragraphs": [
-            "Le compte affirme aussi un G20 à Miami avec Poutine en vidéo et la démission du Premier ministre belge après l'échec du budget.",
-            "Aucune source n'est jointe. Lire les deux points comme des affirmations non vérifiées sur X."
+            "Des réponses peu vues affirment qu'une figure américaine nuit au prestige du pays et cède à Poutine, dit criminel de guerre.",
+            "Elles ne citent ni preuve nouvelle ni fait vérifié. Ce sont des opinions dans un fil, pas des faits."
           ],
           "highlightParagraph": 1,
-          "trend": "Unsourced list",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
+              "label": "Stephen Neale",
+              "url": "https://x.com/steveneale88/status/2132909654879748270"
+            },
+            {
+              "label": "Cutthecrap",
+              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@Master_Debunker",
-              "url": "https://x.com/Master_Debunker/status/2132124725736284664"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Moyen-Orient",
-          "headline": "Court post X sur des troubles",
-          "paragraphs": [
-            "Un court post liste des émeutes en Israël, des explosions en Arabie saoudite et au Yémen et d'autres incidents.",
-            "Les détails et l'engagement sont minimes. Ce n'est qu'un résumé non vérifié sur X."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Sparse claims",
-          "sources": [
+              "text": "Stephen Neale",
+              "url": "https://x.com/steveneale88/status/2132909654879748270"
+            },
             {
-              "label": "@mLSzh87ogaHi1Jk",
-              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@mLSzh87ogaHi1Jk",
-              "url": "https://x.com/mLSzh87ogaHi1Jk/status/2132056665092452827"
+              "id": "104-1",
+              "text": "Cutthecrap",
+              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
             }
           ]
         }
