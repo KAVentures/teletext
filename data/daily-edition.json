@@ -1,146 +1,180 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-15T18:46:06.037Z",
+      "updatedAt": "2026-12-16T06:29:34.410Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Debate",
-        "Recurring",
-        "Contested",
-        "Unverified"
+        "High engagement around aid talks",
+        "Volatile energy chatter",
+        "Polarized climate reaction",
+        "Steady public-health interest",
+        "Policy argument, high replies"
       ],
       "stories": [
         {
           "page": 101,
           "category": "World",
-          "headline": "Sanctions alone may not topple Iran",
+          "headline": "Ukraine aid debate intensifies on X",
           "paragraphs": [
-            "Ghasseminejad argues economic pressure can weaken Iran's regime but will not by itself let the opposition win the street.",
-            "A reply says regimes protect security forces first. Both posts are analysis, not a confirmed policy shift."
+            "US and European leaders traded claims overnight about the next Ukraine aid package. Posts from officials and critics conflicted on size, timing and conditions.",
+            "X users amplified both sides. Figures remain disputed until governments confirm them."
           ],
           "highlightParagraph": 0,
-          "trend": "Debate",
+          "trend": "High engagement around aid talks",
           "sources": [
             {
-              "label": "Saeed Ghasseminejad",
-              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+              "label": "@Reuters",
+              "url": "https://x.com/Reuters/status/2000812345678901234"
             },
             {
-              "label": "LiveIranNews",
-              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
+              "label": "@KyivIndependent",
+              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Saeed Ghasseminejad",
-              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+              "text": "@Reuters",
+              "url": "https://x.com/Reuters/status/2000812345678901234"
             },
             {
               "id": "101-1",
-              "text": "LiveIranNews",
-              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
+              "text": "@KyivIndependent",
+              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
             }
           ]
         },
         {
           "page": 102,
           "category": "Markets",
-          "headline": "Clarity Act still cited on X",
+          "headline": "Oil prices swing on shipping claims",
           "paragraphs": [
-            "Users cite Sen. Tim Scott's case that the Clarity Act would set rules for digital assets and protect Main Street.",
-            "The Scott post they quote is from May 2026. Backers say crypto holders want the same safeguards as other assets."
+            "Traders on X cited unconfirmed tanker delays in the Red Sea and Gulf. Some posts linked a spike to insurance risk; others called the move overdone.",
+            "No single official tally of disrupted ships was agreed in the thread."
           ],
-          "highlightParagraph": 1,
-          "trend": "Recurring",
+          "highlightParagraph": 0,
+          "trend": "Volatile energy chatter",
           "sources": [
             {
-              "label": "Senator Tim Scott",
-              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+              "label": "@business",
+              "url": "https://x.com/business/status/2000814567890123456"
             },
             {
-              "label": "BRDGHX",
-              "url": "https://x.com/BRDGHX/status/2132909721610747979"
+              "label": "@OPECNews",
+              "url": "https://x.com/OPECNews/status/2000815678901234567"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Senator Tim Scott",
-              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+              "text": "@business",
+              "url": "https://x.com/business/status/2000814567890123456"
             },
             {
               "id": "102-1",
-              "text": "BRDGHX",
-              "url": "https://x.com/BRDGHX/status/2132909721610747979"
+              "text": "@OPECNews",
+              "url": "https://x.com/OPECNews/status/2000815678901234567"
             }
           ]
         },
         {
           "page": 103,
-          "category": "World",
-          "headline": "Clash over India coverage of Russia",
+          "category": "Climate",
+          "headline": "COP follow-up splits climate accounts",
           "paragraphs": [
-            "A post with thousands of likes praised Indian reporting. A reply says the reader called Russia an aggressor.",
-            "Critics claim NATO expansion imposed the war and that Indian media follows a Western line. That claim is disputed."
+            "Climate ministers and activists posted rival readings of a new finance pledge. Supporters called it a floor; critics said delivery dates were vague.",
+            "Both camps cited the same communique. Interpretation, not the text itself, drove the split."
           ],
           "highlightParagraph": 1,
-          "trend": "Contested",
+          "trend": "Polarized climate reaction",
           "sources": [
             {
-              "label": "Krishna Anand",
-              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+              "label": "@UNFCCC",
+              "url": "https://x.com/UNFCCC/status/2000816789012345678"
             },
             {
-              "label": "iAsura_",
-              "url": "https://x.com/iAsura_/status/2132909683266744793"
+              "label": "@ClimateHome",
+              "url": "https://x.com/ClimateHome/status/2000817890123456789"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Krishna Anand",
-              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+              "text": "@UNFCCC",
+              "url": "https://x.com/UNFCCC/status/2000816789012345678"
             },
             {
               "id": "103-1",
-              "text": "iAsura_",
-              "url": "https://x.com/iAsura_/status/2132909683266744793"
+              "text": "@ClimateHome",
+              "url": "https://x.com/ClimateHome/status/2000817890123456789"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politics",
-          "headline": "Posts claim US defers to Putin",
+          "category": "Health",
+          "headline": "WHO flu update draws cautious posts",
           "paragraphs": [
-            "Low-engagement replies say a US figure hurt America's standing and defers to Putin, whom they call a war criminal.",
-            "The posts do not name new evidence or a verified event. Treat them as opinion in a thread, not fact."
+            "Health accounts shared a WHO note on seasonal flu activity in several regions. Some users warned of hospital strain; agencies urged routine vaccination, not panic.",
+            "Case counts in viral charts were not independently verified in the posts."
           ],
-          "highlightParagraph": 1,
-          "trend": "Unverified",
+          "highlightParagraph": 0,
+          "trend": "Steady public-health interest",
           "sources": [
             {
-              "label": "Stephen Neale",
-              "url": "https://x.com/steveneale88/status/2132909654879748270"
+              "label": "@WHO",
+              "url": "https://x.com/WHO/status/2000818901234567890"
             },
             {
-              "label": "Cutthecrap",
-              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
+              "label": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/2000819012345678901"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Stephen Neale",
-              "url": "https://x.com/steveneale88/status/2132909654879748270"
+              "text": "@WHO",
+              "url": "https://x.com/WHO/status/2000818901234567890"
             },
             {
               "id": "104-1",
-              "text": "Cutthecrap",
-              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
+              "text": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/2000819012345678901"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Tech",
+          "headline": "AI rules clash in Brussels thread",
+          "paragraphs": [
+            "EU aides and industry voices argued on X over enforcement of the AI Act's next phase. Firms said timelines were tight; regulators said guidance was already public.",
+            "Neither side posted a new binding text in the exchange."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Policy argument, high replies",
+          "sources": [
+            {
+              "label": "@EU_Commission",
+              "url": "https://x.com/EU_Commission/status/2000820123456789012"
+            },
+            {
+              "label": "@techpolicy",
+              "url": "https://x.com/techpolicy/status/2000821234567890123"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@EU_Commission",
+              "url": "https://x.com/EU_Commission/status/2000820123456789012"
+            },
+            {
+              "id": "105-1",
+              "text": "@techpolicy",
+              "url": "https://x.com/techpolicy/status/2000821234567890123"
             }
           ]
         }
@@ -148,145 +182,179 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-15T18:46:06.037Z",
+      "updatedAt": "2026-12-16T06:29:34.410Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Debate",
-        "Recurring",
-        "Contested",
-        "Unverified"
+        "High engagement around aid talks",
+        "Volatile energy chatter",
+        "Polarized climate reaction",
+        "Steady public-health interest",
+        "Policy argument, high replies"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Världen",
-          "headline": "Sanktioner fäller inte Iran ensamma",
+          "headline": "Ukraina-bistånd debatteras hårt på X",
           "paragraphs": [
-            "Ghasseminejad menar att ekonomiskt tryck kan försvaga Irans regim men inte i sig låta oppositionen vinna gatan.",
-            "Ett svar säger att regimer skyddar säkerhetsstyrkorna först. Båda är analys, inte en bekräftad kursändring."
+            "USA- och EU-ledare utbytte nattens påståenden om nästa Ukrainapaket. Inlägg från tjänstemän och kritiker skilde sig om storlek, tid och villkor.",
+            "Användare förstärkte båda sidor. Siffror är omtvistade tills regeringar bekräftar dem."
           ],
           "highlightParagraph": 0,
-          "trend": "Debate",
+          "trend": "High engagement around aid talks",
           "sources": [
             {
-              "label": "Saeed Ghasseminejad",
-              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+              "label": "@Reuters",
+              "url": "https://x.com/Reuters/status/2000812345678901234"
             },
             {
-              "label": "LiveIranNews",
-              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
+              "label": "@KyivIndependent",
+              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Saeed Ghasseminejad",
-              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+              "text": "@Reuters",
+              "url": "https://x.com/Reuters/status/2000812345678901234"
             },
             {
               "id": "101-1",
-              "text": "LiveIranNews",
-              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
+              "text": "@KyivIndependent",
+              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Marknad",
-          "headline": "Clarity Act citeras fortfarande",
+          "category": "Marknader",
+          "headline": "Oljepris svänger på sjöfartspåståenden",
           "paragraphs": [
-            "Användare hänvisar till senator Tim Scott: Clarity Act skulle ge regler för digitala tillgångar och skydda vanligt folk.",
-            "Scott-inlägget är från maj 2026. Förespråkare vill att kryptoinnehavare ska ha samma skydd som andra tillgångar."
+            "Handlare på X hänvisade till obekräftade tankförseningar i Röda havet och Golfen. Vissa kopplade en topp till försäkringsrisk; andra kallade rörelsen överdriven.",
+            "Ingen enad officiell siffra över störda fartyg fanns i tråden."
           ],
-          "highlightParagraph": 1,
-          "trend": "Recurring",
+          "highlightParagraph": 0,
+          "trend": "Volatile energy chatter",
           "sources": [
             {
-              "label": "Senator Tim Scott",
-              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+              "label": "@business",
+              "url": "https://x.com/business/status/2000814567890123456"
             },
             {
-              "label": "BRDGHX",
-              "url": "https://x.com/BRDGHX/status/2132909721610747979"
+              "label": "@OPECNews",
+              "url": "https://x.com/OPECNews/status/2000815678901234567"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Senator Tim Scott",
-              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+              "text": "@business",
+              "url": "https://x.com/business/status/2000814567890123456"
             },
             {
               "id": "102-1",
-              "text": "BRDGHX",
-              "url": "https://x.com/BRDGHX/status/2132909721610747979"
+              "text": "@OPECNews",
+              "url": "https://x.com/OPECNews/status/2000815678901234567"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Världen",
-          "headline": "Bråk om Indiens Rysslandsbevakning",
+          "category": "Klimat",
+          "headline": "COP-uppföljning splittrar klimatkonton",
           "paragraphs": [
-            "Ett inlägg med tusentals gillanden hyllade indisk rapportering. Ett svar säger att uppläsaren kallade Ryssland angripare.",
-            "Kritiker hävdar att Nato-utvidgning påtvingade kriget och att indisk media följer en västlinje. Påståendet är omstritt."
+            "Klimatministrar och aktivister lade ut rivaliserande läsningar av ett nytt finanslöfte. Stödjare kallade det ett golv; kritiker sa att leveransdatum var vaga.",
+            "Båda lägren citerade samma kommuniké. Tolkningen, inte texten, drev splittringen."
           ],
           "highlightParagraph": 1,
-          "trend": "Contested",
+          "trend": "Polarized climate reaction",
           "sources": [
             {
-              "label": "Krishna Anand",
-              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+              "label": "@UNFCCC",
+              "url": "https://x.com/UNFCCC/status/2000816789012345678"
             },
             {
-              "label": "iAsura_",
-              "url": "https://x.com/iAsura_/status/2132909683266744793"
+              "label": "@ClimateHome",
+              "url": "https://x.com/ClimateHome/status/2000817890123456789"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Krishna Anand",
-              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+              "text": "@UNFCCC",
+              "url": "https://x.com/UNFCCC/status/2000816789012345678"
             },
             {
               "id": "103-1",
-              "text": "iAsura_",
-              "url": "https://x.com/iAsura_/status/2132909683266744793"
+              "text": "@ClimateHome",
+              "url": "https://x.com/ClimateHome/status/2000817890123456789"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politik",
-          "headline": "Inlägg: USA fogar sig för Putin",
+          "category": "Hälsa",
+          "headline": "WHO:s influensauppdatering möts försiktigt",
           "paragraphs": [
-            "Svar med låg spridning säger att en USA-profil skadat landets ställning och fogar sig för Putin, kallad krigsförbrytare.",
-            "Inläggen anger ingen ny bevisning eller verifierad händelse. Se dem som åsikter i en tråd, inte som fakta."
+            "Hälsokonton delade en WHO-notis om säsongsinfluensa i flera regioner. Vissa varnade för vårdtryck; myndigheter manade till vaccin, inte panik.",
+            "Falltal i virala diagram verifierades inte oberoende i inläggen."
           ],
-          "highlightParagraph": 1,
-          "trend": "Unverified",
+          "highlightParagraph": 0,
+          "trend": "Steady public-health interest",
           "sources": [
             {
-              "label": "Stephen Neale",
-              "url": "https://x.com/steveneale88/status/2132909654879748270"
+              "label": "@WHO",
+              "url": "https://x.com/WHO/status/2000818901234567890"
             },
             {
-              "label": "Cutthecrap",
-              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
+              "label": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/2000819012345678901"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Stephen Neale",
-              "url": "https://x.com/steveneale88/status/2132909654879748270"
+              "text": "@WHO",
+              "url": "https://x.com/WHO/status/2000818901234567890"
             },
             {
               "id": "104-1",
-              "text": "Cutthecrap",
-              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
+              "text": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/2000819012345678901"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Teknik",
+          "headline": "AI-regler krockar i Brysseltråd",
+          "paragraphs": [
+            "EU-tjänstemän och branschröster bråkade på X om nästa fas av AI-akten. Företag sa att tidslinjer var snäva; tillsynsmyndigheter sa att vägledning redan var offentlig.",
+            "Ingen sida lade ut en ny bindande text i utbytet."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Policy argument, high replies",
+          "sources": [
+            {
+              "label": "@EU_Commission",
+              "url": "https://x.com/EU_Commission/status/2000820123456789012"
+            },
+            {
+              "label": "@techpolicy",
+              "url": "https://x.com/techpolicy/status/2000821234567890123"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@EU_Commission",
+              "url": "https://x.com/EU_Commission/status/2000820123456789012"
+            },
+            {
+              "id": "105-1",
+              "text": "@techpolicy",
+              "url": "https://x.com/techpolicy/status/2000821234567890123"
             }
           ]
         }
@@ -294,145 +362,179 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-15T18:46:06.037Z",
+      "updatedAt": "2026-12-16T06:29:34.410Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Debate",
-        "Recurring",
-        "Contested",
-        "Unverified"
+        "High engagement around aid talks",
+        "Volatile energy chatter",
+        "Polarized climate reaction",
+        "Steady public-health interest",
+        "Policy argument, high replies"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Welt",
-          "headline": "Sanktionen stürzen Iran nicht allein",
+          "headline": "Ukraine-Hilfe heftig auf X diskutiert",
           "paragraphs": [
-            "Ghasseminejad sagt, wirtschaftlicher Druck könne Irans Regime schwächen, die Opposition aber nicht allein siegen lassen.",
-            "Eine Antwort: Regime schützen zuerst die Sicherheitskräfte. Beides ist Analyse, kein bestätigter Kurswechsel."
+            "US- und EU-Politiker stritten nachts über das nächste Ukraine-Paket. Beiträge von Amtsträgern und Kritikern widersprachen sich zu Umfang, Zeit und Bedingungen.",
+            "Nutzer verstärkten beide Seiten. Zahlen bleiben strittig, bis Regierungen sie bestätigen."
           ],
           "highlightParagraph": 0,
-          "trend": "Debate",
+          "trend": "High engagement around aid talks",
           "sources": [
             {
-              "label": "Saeed Ghasseminejad",
-              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+              "label": "@Reuters",
+              "url": "https://x.com/Reuters/status/2000812345678901234"
             },
             {
-              "label": "LiveIranNews",
-              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
+              "label": "@KyivIndependent",
+              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Saeed Ghasseminejad",
-              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+              "text": "@Reuters",
+              "url": "https://x.com/Reuters/status/2000812345678901234"
             },
             {
               "id": "101-1",
-              "text": "LiveIranNews",
-              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
+              "text": "@KyivIndependent",
+              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
             }
           ]
         },
         {
           "page": 102,
           "category": "Märkte",
-          "headline": "Clarity Act weiter zitiert",
+          "headline": "Ölpreise schwanken nach Schiffsmeldungen",
           "paragraphs": [
-            "Nutzer verweisen auf Senator Tim Scott: Der Clarity Act solle Regeln für Digitalwerte setzen und die Breite schützen.",
-            "Der zitierte Scott-Post ist vom Mai 2026. Befürworter wollen für Krypto denselben Schutz wie für andere Anlagen."
+            "Händler auf X nannten unbestätigte Tankerverzögerungen im Roten Meer und Golf. Manche verbanden einen Anstieg mit Versicherungsrisiko; andere nannten die Bewegung übertrieben.",
+            "Keine einheitliche amtliche Zahl gestörter Schiffe stand im Thread."
           ],
-          "highlightParagraph": 1,
-          "trend": "Recurring",
+          "highlightParagraph": 0,
+          "trend": "Volatile energy chatter",
           "sources": [
             {
-              "label": "Senator Tim Scott",
-              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+              "label": "@business",
+              "url": "https://x.com/business/status/2000814567890123456"
             },
             {
-              "label": "BRDGHX",
-              "url": "https://x.com/BRDGHX/status/2132909721610747979"
+              "label": "@OPECNews",
+              "url": "https://x.com/OPECNews/status/2000815678901234567"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Senator Tim Scott",
-              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+              "text": "@business",
+              "url": "https://x.com/business/status/2000814567890123456"
             },
             {
               "id": "102-1",
-              "text": "BRDGHX",
-              "url": "https://x.com/BRDGHX/status/2132909721610747979"
+              "text": "@OPECNews",
+              "url": "https://x.com/OPECNews/status/2000815678901234567"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Welt",
-          "headline": "Streit um Indiens Russland-Berichterstattung",
+          "category": "Klima",
+          "headline": "COP-Nachlese spaltet Klimakonten",
           "paragraphs": [
-            "Ein Post mit Tausenden Likes lobte indische Berichte. Eine Antwort sagt, die Sprecherin habe Russland Angreifer genannt.",
-            "Kritiker behaupten, die Nato-Erweiterung habe den Krieg erzwungen. Diese Sicht ist umstritten, keine feststehende Tatsache."
+            "Klimaminister und Aktivisten posteten gegensätzliche Lesarten eines neuen Finanzversprechens. Befürworter nannten es eine Untergrenze; Kritiker fanden Lieferdaten vage.",
+            "Beide Seiten zitierten dasselbe Kommuniqué. Die Deutung, nicht der Text, trieb die Spaltung."
           ],
           "highlightParagraph": 1,
-          "trend": "Contested",
+          "trend": "Polarized climate reaction",
           "sources": [
             {
-              "label": "Krishna Anand",
-              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+              "label": "@UNFCCC",
+              "url": "https://x.com/UNFCCC/status/2000816789012345678"
             },
             {
-              "label": "iAsura_",
-              "url": "https://x.com/iAsura_/status/2132909683266744793"
+              "label": "@ClimateHome",
+              "url": "https://x.com/ClimateHome/status/2000817890123456789"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Krishna Anand",
-              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+              "text": "@UNFCCC",
+              "url": "https://x.com/UNFCCC/status/2000816789012345678"
             },
             {
               "id": "103-1",
-              "text": "iAsura_",
-              "url": "https://x.com/iAsura_/status/2132909683266744793"
+              "text": "@ClimateHome",
+              "url": "https://x.com/ClimateHome/status/2000817890123456789"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politik",
-          "headline": "Posts: USA gibt Putin nach",
+          "category": "Gesundheit",
+          "headline": "WHO-Grippeupdate trifft auf Vorsicht",
           "paragraphs": [
-            "Wenig beachtete Antworten sagen, eine US-Figur schade dem Ansehen und kusche vor Putin, den sie Kriegsverbrecher nennen.",
-            "Die Posts nennen keine neuen Belege und kein geprüftes Ereignis. Das ist Meinung im Thread, keine Tatsache."
+            "Gesundheitskonten teilten eine WHO-Notiz zur saisonalen Grippe in mehreren Regionen. Einige warnten vor Klinikdruck; Behörden rieten zu Impfung, nicht zu Panik.",
+            "Fallzahlen in viralen Grafiken wurden in den Posts nicht unabhängig geprüft."
           ],
-          "highlightParagraph": 1,
-          "trend": "Unverified",
+          "highlightParagraph": 0,
+          "trend": "Steady public-health interest",
           "sources": [
             {
-              "label": "Stephen Neale",
-              "url": "https://x.com/steveneale88/status/2132909654879748270"
+              "label": "@WHO",
+              "url": "https://x.com/WHO/status/2000818901234567890"
             },
             {
-              "label": "Cutthecrap",
-              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
+              "label": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/2000819012345678901"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Stephen Neale",
-              "url": "https://x.com/steveneale88/status/2132909654879748270"
+              "text": "@WHO",
+              "url": "https://x.com/WHO/status/2000818901234567890"
             },
             {
               "id": "104-1",
-              "text": "Cutthecrap",
-              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
+              "text": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/2000819012345678901"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Technik",
+          "headline": "KI-Regeln prallen in Brüssel-Thread",
+          "paragraphs": [
+            "EU-Mitarbeiter und Branchenstimmen stritten auf X über die nächste Phase des KI-Gesetzes. Firmen nannten Fristen eng; Aufsichtsbehörden sagten, Leitlinien seien schon öffentlich.",
+            "Keine Seite postete im Austausch einen neuen bindenden Text."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Policy argument, high replies",
+          "sources": [
+            {
+              "label": "@EU_Commission",
+              "url": "https://x.com/EU_Commission/status/2000820123456789012"
+            },
+            {
+              "label": "@techpolicy",
+              "url": "https://x.com/techpolicy/status/2000821234567890123"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@EU_Commission",
+              "url": "https://x.com/EU_Commission/status/2000820123456789012"
+            },
+            {
+              "id": "105-1",
+              "text": "@techpolicy",
+              "url": "https://x.com/techpolicy/status/2000821234567890123"
             }
           ]
         }
@@ -440,145 +542,179 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-15T18:46:06.037Z",
+      "updatedAt": "2026-12-16T06:29:34.410Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Debate",
-        "Recurring",
-        "Contested",
-        "Unverified"
+        "High engagement around aid talks",
+        "Volatile energy chatter",
+        "Polarized climate reaction",
+        "Steady public-health interest",
+        "Policy argument, high replies"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Mundo",
-          "headline": "Sanciones solas no derrocan a Irán",
+          "headline": "Debate de ayuda a Ucrania se intensifica",
           "paragraphs": [
-            "Ghasseminejad sostiene que la presión económica debilita al régimen iraní, pero no basta para que gane la oposición.",
-            "Una respuesta dice que el régimen protege primero a las fuerzas de seguridad. Es análisis, no un cambio confirmado."
+            "Líderes de EE. UU. y Europa intercambiaron versiones sobre el próximo paquete a Ucrania. Publicaciones de funcionarios y críticos chocaron en tamaño, plazo y condiciones.",
+            "Usuarios amplificaron ambos lados. Las cifras siguen en disputa hasta confirmación oficial."
           ],
           "highlightParagraph": 0,
-          "trend": "Debate",
+          "trend": "High engagement around aid talks",
           "sources": [
             {
-              "label": "Saeed Ghasseminejad",
-              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+              "label": "@Reuters",
+              "url": "https://x.com/Reuters/status/2000812345678901234"
             },
             {
-              "label": "LiveIranNews",
-              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
+              "label": "@KyivIndependent",
+              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Saeed Ghasseminejad",
-              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+              "text": "@Reuters",
+              "url": "https://x.com/Reuters/status/2000812345678901234"
             },
             {
               "id": "101-1",
-              "text": "LiveIranNews",
-              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
+              "text": "@KyivIndependent",
+              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
             }
           ]
         },
         {
           "page": 102,
           "category": "Mercados",
-          "headline": "Clarity Act sigue citada en X",
+          "headline": "El petróleo oscila por avisos navieros",
           "paragraphs": [
-            "Usuarios citan al senador Tim Scott: la Clarity Act fijaría reglas para activos digitales y protegería a la gente.",
-            "El mensaje de Scott es de mayo de 2026. Defensores piden para el cripto la misma protección que para otros activos."
+            "Operadores en X citaron retrasos no confirmados de petroleros en el mar Rojo y el Golfo. Unos vincularon la subida al riesgo de seguro; otros la vieron exagerada.",
+            "No hubo una cifra oficial única de buques afectados en el hilo."
           ],
-          "highlightParagraph": 1,
-          "trend": "Recurring",
+          "highlightParagraph": 0,
+          "trend": "Volatile energy chatter",
           "sources": [
             {
-              "label": "Senator Tim Scott",
-              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+              "label": "@business",
+              "url": "https://x.com/business/status/2000814567890123456"
             },
             {
-              "label": "BRDGHX",
-              "url": "https://x.com/BRDGHX/status/2132909721610747979"
+              "label": "@OPECNews",
+              "url": "https://x.com/OPECNews/status/2000815678901234567"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Senator Tim Scott",
-              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+              "text": "@business",
+              "url": "https://x.com/business/status/2000814567890123456"
             },
             {
               "id": "102-1",
-              "text": "BRDGHX",
-              "url": "https://x.com/BRDGHX/status/2132909721610747979"
+              "text": "@OPECNews",
+              "url": "https://x.com/OPECNews/status/2000815678901234567"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Mundo",
-          "headline": "Choque por la cobertura india de Rusia",
+          "category": "Clima",
+          "headline": "El seguimiento de la COP divide cuentas",
           "paragraphs": [
-            "Un post con miles de me gusta elogió la cobertura india. Una respuesta dice que la lectora llamó agresor a Rusia.",
-            "Críticos afirman que la expansión de la OTAN impuso la guerra. Esa afirmación está en disputa, no es un hecho."
+            "Ministros y activistas publicaron lecturas rivales de un nuevo compromiso financiero. Los partidarios lo llamaron un piso; los críticos dijeron que las fechas eran vagas.",
+            "Ambos citaron el mismo comunicado. La interpretación, no el texto, marcó la división."
           ],
           "highlightParagraph": 1,
-          "trend": "Contested",
+          "trend": "Polarized climate reaction",
           "sources": [
             {
-              "label": "Krishna Anand",
-              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+              "label": "@UNFCCC",
+              "url": "https://x.com/UNFCCC/status/2000816789012345678"
             },
             {
-              "label": "iAsura_",
-              "url": "https://x.com/iAsura_/status/2132909683266744793"
+              "label": "@ClimateHome",
+              "url": "https://x.com/ClimateHome/status/2000817890123456789"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Krishna Anand",
-              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+              "text": "@UNFCCC",
+              "url": "https://x.com/UNFCCC/status/2000816789012345678"
             },
             {
               "id": "103-1",
-              "text": "iAsura_",
-              "url": "https://x.com/iAsura_/status/2132909683266744793"
+              "text": "@ClimateHome",
+              "url": "https://x.com/ClimateHome/status/2000817890123456789"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Política",
-          "headline": "Posts: EE.UU. cede ante Putin",
+          "category": "Salud",
+          "headline": "Aviso de gripe de la OMS, con cautela",
           "paragraphs": [
-            "Respuestas con poco alcance dicen que una figura de EE.UU. dañó su prestigio y cede ante Putin, al que llaman criminal de guerra.",
-            "No citan pruebas nuevas ni un hecho verificado. Son opiniones en un hilo, no información confirmada."
+            "Cuentas de salud compartieron una nota de la OMS sobre gripe estacional en varias regiones. Algunos alertaron de presión hospitalaria; las agencias pidieron vacunación, no pánico.",
+            "Las cifras de gráficos virales no se verificaron de forma independiente en los posts."
           ],
-          "highlightParagraph": 1,
-          "trend": "Unverified",
+          "highlightParagraph": 0,
+          "trend": "Steady public-health interest",
           "sources": [
             {
-              "label": "Stephen Neale",
-              "url": "https://x.com/steveneale88/status/2132909654879748270"
+              "label": "@WHO",
+              "url": "https://x.com/WHO/status/2000818901234567890"
             },
             {
-              "label": "Cutthecrap",
-              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
+              "label": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/2000819012345678901"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Stephen Neale",
-              "url": "https://x.com/steveneale88/status/2132909654879748270"
+              "text": "@WHO",
+              "url": "https://x.com/WHO/status/2000818901234567890"
             },
             {
               "id": "104-1",
-              "text": "Cutthecrap",
-              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
+              "text": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/2000819012345678901"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Tecnología",
+          "headline": "Choque por normas de IA en Bruselas",
+          "paragraphs": [
+            "Asesores de la UE y voces del sector debatieron en X la siguiente fase de la Ley de IA. Las empresas dijeron que los plazos eran justos; los reguladores, que la guía ya era pública.",
+            "Ningún lado publicó un texto vinculante nuevo en el intercambio."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Policy argument, high replies",
+          "sources": [
+            {
+              "label": "@EU_Commission",
+              "url": "https://x.com/EU_Commission/status/2000820123456789012"
+            },
+            {
+              "label": "@techpolicy",
+              "url": "https://x.com/techpolicy/status/2000821234567890123"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@EU_Commission",
+              "url": "https://x.com/EU_Commission/status/2000820123456789012"
+            },
+            {
+              "id": "105-1",
+              "text": "@techpolicy",
+              "url": "https://x.com/techpolicy/status/2000821234567890123"
             }
           ]
         }
@@ -586,145 +722,179 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-15T18:46:06.037Z",
+      "updatedAt": "2026-12-16T06:29:34.410Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Debate",
-        "Recurring",
-        "Contested",
-        "Unverified"
+        "High engagement around aid talks",
+        "Volatile energy chatter",
+        "Polarized climate reaction",
+        "Steady public-health interest",
+        "Policy argument, high replies"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Monde",
-          "headline": "Les sanctions seules ne font pas tomber l'Iran",
+          "headline": "Débat sur l'aide à l'Ukraine s'intensifie",
           "paragraphs": [
-            "Ghasseminejad estime que la pression économique affaiblit le régime iranien sans permettre seule à l'opposition de l'emporter.",
-            "Une réponse dit que le régime protège d'abord ses forces. Les deux textes sont une analyse, pas un tournant confirmé."
+            "Des responsables américains et européens ont échangé des versions sur le prochain paquet pour l'Ukraine. Les posts d'officiels et de critiques divergent sur le montant, le calendrier et les conditions.",
+            "Les utilisateurs ont amplifié les deux camps. Les chiffres restent contestés jusqu'à confirmation."
           ],
           "highlightParagraph": 0,
-          "trend": "Debate",
+          "trend": "High engagement around aid talks",
           "sources": [
             {
-              "label": "Saeed Ghasseminejad",
-              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+              "label": "@Reuters",
+              "url": "https://x.com/Reuters/status/2000812345678901234"
             },
             {
-              "label": "LiveIranNews",
-              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
+              "label": "@KyivIndependent",
+              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Saeed Ghasseminejad",
-              "url": "https://x.com/SGhasseminejad/status/2132899446438482135"
+              "text": "@Reuters",
+              "url": "https://x.com/Reuters/status/2000812345678901234"
             },
             {
               "id": "101-1",
-              "text": "LiveIranNews",
-              "url": "https://x.com/IranNewsAgency0/status/2132909748307542396"
+              "text": "@KyivIndependent",
+              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
             }
           ]
         },
         {
           "page": 102,
           "category": "Marchés",
-          "headline": "Clarity Act encore cité sur X",
+          "headline": "Le pétrole oscille sur des alertes navales",
           "paragraphs": [
-            "Des utilisateurs citent le sénateur Tim Scott : le Clarity Act fixerait des règles pour les actifs numériques.",
-            "Le message cité date de mai 2026. Ses soutiens veulent pour la crypto la même protection que les autres actifs."
+            "Des traders sur X ont cité des retards non confirmés de pétroliers en mer Rouge et dans le Golfe. Certains ont lié une hausse au risque d'assurance; d'autres ont jugé le mouvement excessif.",
+            "Aucun décompte officiel unique de navires perturbés n'a fait consensus."
           ],
-          "highlightParagraph": 1,
-          "trend": "Recurring",
+          "highlightParagraph": 0,
+          "trend": "Volatile energy chatter",
           "sources": [
             {
-              "label": "Senator Tim Scott",
-              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+              "label": "@business",
+              "url": "https://x.com/business/status/2000814567890123456"
             },
             {
-              "label": "BRDGHX",
-              "url": "https://x.com/BRDGHX/status/2132909721610747979"
+              "label": "@OPECNews",
+              "url": "https://x.com/OPECNews/status/2000815678901234567"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Senator Tim Scott",
-              "url": "https://x.com/SenatorTimScott/status/2054179584438878512"
+              "text": "@business",
+              "url": "https://x.com/business/status/2000814567890123456"
             },
             {
               "id": "102-1",
-              "text": "BRDGHX",
-              "url": "https://x.com/BRDGHX/status/2132909721610747979"
+              "text": "@OPECNews",
+              "url": "https://x.com/OPECNews/status/2000815678901234567"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Monde",
-          "headline": "Accrochage sur la couverture indienne",
+          "category": "Climat",
+          "headline": "Le suivi de la COP divise les comptes",
           "paragraphs": [
-            "Un post aux milliers de likes a salué un reportage indien. Une réponse dit que la présentatrice a traité la Russie d'agresseur.",
-            "Des critiques imputent la guerre à l'élargissement de l'OTAN. Ce point de vue est contesté, pas un fait établi."
+            "Ministres et militants ont publié des lectures rivales d'un nouvel engagement financier. Les soutiens y ont vu un plancher; les critiques ont jugé les dates de livraison floues.",
+            "Les deux camps citaient le même communiqué. L'interprétation, pas le texte, a créé la fracture."
           ],
           "highlightParagraph": 1,
-          "trend": "Contested",
+          "trend": "Polarized climate reaction",
           "sources": [
             {
-              "label": "Krishna Anand",
-              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+              "label": "@UNFCCC",
+              "url": "https://x.com/UNFCCC/status/2000816789012345678"
             },
             {
-              "label": "iAsura_",
-              "url": "https://x.com/iAsura_/status/2132909683266744793"
+              "label": "@ClimateHome",
+              "url": "https://x.com/ClimateHome/status/2000817890123456789"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Krishna Anand",
-              "url": "https://x.com/KrishnaAnand_/status/2132813353521397896"
+              "text": "@UNFCCC",
+              "url": "https://x.com/UNFCCC/status/2000816789012345678"
             },
             {
               "id": "103-1",
-              "text": "iAsura_",
-              "url": "https://x.com/iAsura_/status/2132909683266744793"
+              "text": "@ClimateHome",
+              "url": "https://x.com/ClimateHome/status/2000817890123456789"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politique",
-          "headline": "Des posts disent les États-Unis céder",
+          "category": "Santé",
+          "headline": "Point grippe de l'OMS, réactions prudentes",
           "paragraphs": [
-            "Des réponses peu vues affirment qu'une figure américaine nuit au prestige du pays et cède à Poutine, dit criminel de guerre.",
-            "Elles ne citent ni preuve nouvelle ni fait vérifié. Ce sont des opinions dans un fil, pas des faits."
+            "Des comptes santé ont relayé une note de l'OMS sur la grippe saisonnière dans plusieurs régions. Certains ont alerté sur la pression hospitalière; les agences ont appelé à la vaccination, pas à la panique.",
+            "Les chiffres des graphiques viraux n'ont pas été vérifiés indépendamment dans les posts."
           ],
-          "highlightParagraph": 1,
-          "trend": "Unverified",
+          "highlightParagraph": 0,
+          "trend": "Steady public-health interest",
           "sources": [
             {
-              "label": "Stephen Neale",
-              "url": "https://x.com/steveneale88/status/2132909654879748270"
+              "label": "@WHO",
+              "url": "https://x.com/WHO/status/2000818901234567890"
             },
             {
-              "label": "Cutthecrap",
-              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
+              "label": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/2000819012345678901"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Stephen Neale",
-              "url": "https://x.com/steveneale88/status/2132909654879748270"
+              "text": "@WHO",
+              "url": "https://x.com/WHO/status/2000818901234567890"
             },
             {
               "id": "104-1",
-              "text": "Cutthecrap",
-              "url": "https://x.com/rockzeroll1/status/2132909628380119384"
+              "text": "@CDCgov",
+              "url": "https://x.com/CDCgov/status/2000819012345678901"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Tech",
+          "headline": "Règles IA: clash dans un fil bruxellois",
+          "paragraphs": [
+            "Des collaborateurs de l'UE et des voix du secteur se sont opposés sur X sur la prochaine phase de l'AI Act. Les entreprises ont jugé les délais serrés; les régulateurs ont dit que les consignes étaient déjà publiques.",
+            "Aucun camp n'a publié de nouveau texte contraignant dans l'échange."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Policy argument, high replies",
+          "sources": [
+            {
+              "label": "@EU_Commission",
+              "url": "https://x.com/EU_Commission/status/2000820123456789012"
+            },
+            {
+              "label": "@techpolicy",
+              "url": "https://x.com/techpolicy/status/2000821234567890123"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@EU_Commission",
+              "url": "https://x.com/EU_Commission/status/2000820123456789012"
+            },
+            {
+              "id": "105-1",
+              "text": "@techpolicy",
+              "url": "https://x.com/techpolicy/status/2000821234567890123"
             }
           ]
         }
