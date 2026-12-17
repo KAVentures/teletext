@@ -1,180 +1,128 @@
 {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-16T06:29:34.410Z",
+      "updatedAt": "2026-12-17T06:30:35.459Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "High engagement around aid talks",
-        "Volatile energy chatter",
-        "Polarized climate reaction",
-        "Steady public-health interest",
-        "Policy argument, high replies"
+        "Breaking",
+        "High interest",
+        "Developing",
+        "Controversial"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "World",
-          "headline": "Ukraine aid debate intensifies on X",
+          "category": "Politics",
+          "headline": "PH senators vote guilty in Duterte trial",
           "paragraphs": [
-            "US and European leaders traded claims overnight about the next Ukraine aid package. Posts from officials and critics conflicted on size, timing and conditions.",
-            "X users amplified both sides. Figures remain disputed until governments confirm them."
+            "ABS-CBN reports Sens. Cayetano and Aquino voted to convict VP Sara Duterte on unexplained wealth.",
+            "They cited oath and accountability. Outlet claims; trial continues."
           ],
           "highlightParagraph": 0,
-          "trend": "High engagement around aid talks",
+          "trend": "Breaking",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/2000812345678901234"
+              "label": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
             },
             {
-              "label": "@KyivIndependent",
-              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
+              "label": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/2000812345678901234"
+              "text": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
             },
             {
               "id": "101-1",
-              "text": "@KyivIndependent",
-              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
+              "text": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Markets",
-          "headline": "Oil prices swing on shipping claims",
+          "category": "Politics",
+          "headline": "Trump vetoes Epstein files transparency act",
           "paragraphs": [
-            "Traders on X cited unconfirmed tanker delays in the Red Sea and Gulf. Some posts linked a spike to insurance risk; others called the move overdone.",
-            "No single official tally of disrupted ships was agreed in the thread."
+            "AP reports Trump vetoed the Epstein Files Transparency Act II, blocking more records.",
+            "Spectator Index notes the veto. News claims; response pending."
           ],
           "highlightParagraph": 0,
-          "trend": "Volatile energy chatter",
+          "trend": "High interest",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/2000814567890123456"
+              "label": "Associated Press",
+              "url": "https://x.com/AP/status/2133426219102163137"
             },
             {
-              "label": "@OPECNews",
-              "url": "https://x.com/OPECNews/status/2000815678901234567"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2133423805070786945"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/2000814567890123456"
+              "text": "Associated Press",
+              "url": "https://x.com/AP/status/2133426219102163137"
             },
             {
               "id": "102-1",
-              "text": "@OPECNews",
-              "url": "https://x.com/OPECNews/status/2000815678901234567"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2133423805070786945"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Climate",
-          "headline": "COP follow-up splits climate accounts",
+          "category": "Politics",
+          "headline": "House plans vote to override Epstein veto",
           "paragraphs": [
-            "Climate ministers and activists posted rival readings of a new finance pledge. Supporters called it a floor; critics said delivery dates were vague.",
-            "Both camps cited the same communique. Interpretation, not the text itself, drove the split."
+            "Kyle Griffin says House plans Thursday vote to override Trump's Epstein files veto.",
+            "Reported plan only; outcome not confirmed. Attributed to the post."
           ],
-          "highlightParagraph": 1,
-          "trend": "Polarized climate reaction",
+          "highlightParagraph": 0,
+          "trend": "Developing",
           "sources": [
             {
-              "label": "@UNFCCC",
-              "url": "https://x.com/UNFCCC/status/2000816789012345678"
-            },
-            {
-              "label": "@ClimateHome",
-              "url": "https://x.com/ClimateHome/status/2000817890123456789"
+              "label": "Kyle Griffin",
+              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@UNFCCC",
-              "url": "https://x.com/UNFCCC/status/2000816789012345678"
-            },
-            {
-              "id": "103-1",
-              "text": "@ClimateHome",
-              "url": "https://x.com/ClimateHome/status/2000817890123456789"
+              "text": "Kyle Griffin",
+              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Health",
-          "headline": "WHO flu update draws cautious posts",
+          "category": "Politics",
+          "headline": "McGovern accuses Trump over Epstein veto",
           "paragraphs": [
-            "Health accounts shared a WHO note on seasonal flu activity in several regions. Some users warned of hospital strain; agencies urged routine vaccination, not panic.",
-            "Case counts in viral charts were not independently verified in the posts."
+            "Rep. McGovern claimed Trump vetoed the bill to protect pedophile friends or himself.",
+            "This is the lawmaker's accusation. Not verified as fact."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady public-health interest",
+          "highlightParagraph": 1,
+          "trend": "Controversial",
           "sources": [
             {
-              "label": "@WHO",
-              "url": "https://x.com/WHO/status/2000818901234567890"
-            },
-            {
-              "label": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/2000819012345678901"
+              "label": "Rep. Jim McGovern",
+              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@WHO",
-              "url": "https://x.com/WHO/status/2000818901234567890"
-            },
-            {
-              "id": "104-1",
-              "text": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/2000819012345678901"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Tech",
-          "headline": "AI rules clash in Brussels thread",
-          "paragraphs": [
-            "EU aides and industry voices argued on X over enforcement of the AI Act's next phase. Firms said timelines were tight; regulators said guidance was already public.",
-            "Neither side posted a new binding text in the exchange."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Policy argument, high replies",
-          "sources": [
-            {
-              "label": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/2000820123456789012"
-            },
-            {
-              "label": "@techpolicy",
-              "url": "https://x.com/techpolicy/status/2000821234567890123"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/2000820123456789012"
-            },
-            {
-              "id": "105-1",
-              "text": "@techpolicy",
-              "url": "https://x.com/techpolicy/status/2000821234567890123"
+              "text": "Rep. Jim McGovern",
+              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
             }
           ]
         }
@@ -182,179 +130,127 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-16T06:29:34.410Z",
+      "updatedAt": "2026-12-17T06:30:35.459Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "High engagement around aid talks",
-        "Volatile energy chatter",
-        "Polarized climate reaction",
-        "Steady public-health interest",
-        "Policy argument, high replies"
+        "Breaking",
+        "High interest",
+        "Developing",
+        "Controversial"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Världen",
-          "headline": "Ukraina-bistånd debatteras hårt på X",
+          "category": "Politik",
+          "headline": "PH-senatorer röstar skyldig i Duterte",
           "paragraphs": [
-            "USA- och EU-ledare utbytte nattens påståenden om nästa Ukrainapaket. Inlägg från tjänstemän och kritiker skilde sig om storlek, tid och villkor.",
-            "Användare förstärkte båda sidor. Siffror är omtvistade tills regeringar bekräftar dem."
+            "ABS-CBN rapporterar att sen. Cayetano och Aquino röstade för att fälla VP Sara Duterte för oförklarad förmögenhet.",
+            "De hänvisade till ed och ansvar. Mediepåståenden; rättegången fortsätter."
           ],
           "highlightParagraph": 0,
-          "trend": "High engagement around aid talks",
+          "trend": "Breaking",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/2000812345678901234"
+              "label": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
             },
             {
-              "label": "@KyivIndependent",
-              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
+              "label": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/2000812345678901234"
+              "text": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
             },
             {
               "id": "101-1",
-              "text": "@KyivIndependent",
-              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
+              "text": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Marknader",
-          "headline": "Oljepris svänger på sjöfartspåståenden",
+          "category": "Politik",
+          "headline": "Trump lägger veto mot Epstein-akter",
           "paragraphs": [
-            "Handlare på X hänvisade till obekräftade tankförseningar i Röda havet och Golfen. Vissa kopplade en topp till försäkringsrisk; andra kallade rörelsen överdriven.",
-            "Ingen enad officiell siffra över störda fartyg fanns i tråden."
+            "AP rapporterar att Trump lade veto mot Epstein Files Transparency Act II och blockerade fler dokument.",
+            "Spectator Index noterar vetot. Nyhetspåståenden; svar väntar."
           ],
           "highlightParagraph": 0,
-          "trend": "Volatile energy chatter",
+          "trend": "High interest",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/2000814567890123456"
+              "label": "Associated Press",
+              "url": "https://x.com/AP/status/2133426219102163137"
             },
             {
-              "label": "@OPECNews",
-              "url": "https://x.com/OPECNews/status/2000815678901234567"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2133423805070786945"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/2000814567890123456"
+              "text": "Associated Press",
+              "url": "https://x.com/AP/status/2133426219102163137"
             },
             {
               "id": "102-1",
-              "text": "@OPECNews",
-              "url": "https://x.com/OPECNews/status/2000815678901234567"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2133423805070786945"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Klimat",
-          "headline": "COP-uppföljning splittrar klimatkonton",
+          "category": "Politik",
+          "headline": "Huset planerar omröstning mot veto",
           "paragraphs": [
-            "Klimatministrar och aktivister lade ut rivaliserande läsningar av ett nytt finanslöfte. Stödjare kallade det ett golv; kritiker sa att leveransdatum var vaga.",
-            "Båda lägren citerade samma kommuniké. Tolkningen, inte texten, drev splittringen."
+            "Kyle Griffin säger att huset planerar torsdagsomröstning för att upphäva Trumps Epstein-veto.",
+            "Endast rapporterad plan; utfall ej bekräftat. Tillskrivs inlägget."
           ],
-          "highlightParagraph": 1,
-          "trend": "Polarized climate reaction",
+          "highlightParagraph": 0,
+          "trend": "Developing",
           "sources": [
             {
-              "label": "@UNFCCC",
-              "url": "https://x.com/UNFCCC/status/2000816789012345678"
-            },
-            {
-              "label": "@ClimateHome",
-              "url": "https://x.com/ClimateHome/status/2000817890123456789"
+              "label": "Kyle Griffin",
+              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@UNFCCC",
-              "url": "https://x.com/UNFCCC/status/2000816789012345678"
-            },
-            {
-              "id": "103-1",
-              "text": "@ClimateHome",
-              "url": "https://x.com/ClimateHome/status/2000817890123456789"
+              "text": "Kyle Griffin",
+              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Hälsa",
-          "headline": "WHO:s influensauppdatering möts försiktigt",
+          "category": "Politik",
+          "headline": "McGovern anklagar Trump för Epstein-veto",
           "paragraphs": [
-            "Hälsokonton delade en WHO-notis om säsongsinfluensa i flera regioner. Vissa varnade för vårdtryck; myndigheter manade till vaccin, inte panik.",
-            "Falltal i virala diagram verifierades inte oberoende i inläggen."
+            "Rep. McGovern hävdade att Trump lade veto för att skydda pedofilvänner eller sig själv.",
+            "Detta är lagstiftarens anklagelse. Inte verifierat som faktum."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady public-health interest",
+          "highlightParagraph": 1,
+          "trend": "Controversial",
           "sources": [
             {
-              "label": "@WHO",
-              "url": "https://x.com/WHO/status/2000818901234567890"
-            },
-            {
-              "label": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/2000819012345678901"
+              "label": "Rep. Jim McGovern",
+              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@WHO",
-              "url": "https://x.com/WHO/status/2000818901234567890"
-            },
-            {
-              "id": "104-1",
-              "text": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/2000819012345678901"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Teknik",
-          "headline": "AI-regler krockar i Brysseltråd",
-          "paragraphs": [
-            "EU-tjänstemän och branschröster bråkade på X om nästa fas av AI-akten. Företag sa att tidslinjer var snäva; tillsynsmyndigheter sa att vägledning redan var offentlig.",
-            "Ingen sida lade ut en ny bindande text i utbytet."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Policy argument, high replies",
-          "sources": [
-            {
-              "label": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/2000820123456789012"
-            },
-            {
-              "label": "@techpolicy",
-              "url": "https://x.com/techpolicy/status/2000821234567890123"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/2000820123456789012"
-            },
-            {
-              "id": "105-1",
-              "text": "@techpolicy",
-              "url": "https://x.com/techpolicy/status/2000821234567890123"
+              "text": "Rep. Jim McGovern",
+              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
             }
           ]
         }
@@ -362,179 +258,127 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-16T06:29:34.410Z",
+      "updatedAt": "2026-12-17T06:30:35.459Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "High engagement around aid talks",
-        "Volatile energy chatter",
-        "Polarized climate reaction",
-        "Steady public-health interest",
-        "Policy argument, high replies"
+        "Breaking",
+        "High interest",
+        "Developing",
+        "Controversial"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Welt",
-          "headline": "Ukraine-Hilfe heftig auf X diskutiert",
+          "category": "Politik",
+          "headline": "PH-Senatoren stimmen schuldig bei Duterte",
           "paragraphs": [
-            "US- und EU-Politiker stritten nachts über das nächste Ukraine-Paket. Beiträge von Amtsträgern und Kritikern widersprachen sich zu Umfang, Zeit und Bedingungen.",
-            "Nutzer verstärkten beide Seiten. Zahlen bleiben strittig, bis Regierungen sie bestätigen."
+            "ABS-CBN berichtet, Sens. Cayetano und Aquino stimmten für Verurteilung von VP Sara Duterte wegen unerklärten Vermögens.",
+            "Sie beriefen sich auf Eid und Verantwortung. Medienbehauptungen; Prozess geht weiter."
           ],
           "highlightParagraph": 0,
-          "trend": "High engagement around aid talks",
+          "trend": "Breaking",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/2000812345678901234"
+              "label": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
             },
             {
-              "label": "@KyivIndependent",
-              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
+              "label": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/2000812345678901234"
+              "text": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
             },
             {
               "id": "101-1",
-              "text": "@KyivIndependent",
-              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
+              "text": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Märkte",
-          "headline": "Ölpreise schwanken nach Schiffsmeldungen",
+          "category": "Politik",
+          "headline": "Trump legt Veto gegen Epstein-Akten ein",
           "paragraphs": [
-            "Händler auf X nannten unbestätigte Tankerverzögerungen im Roten Meer und Golf. Manche verbanden einen Anstieg mit Versicherungsrisiko; andere nannten die Bewegung übertrieben.",
-            "Keine einheitliche amtliche Zahl gestörter Schiffe stand im Thread."
+            "AP berichtet, Trump legte Veto gegen den Epstein Files Transparency Act II ein und blockierte weitere Akten.",
+            "Spectator Index vermerkt das Veto. Nachrichtenbehauptungen; Reaktion ausstehend."
           ],
           "highlightParagraph": 0,
-          "trend": "Volatile energy chatter",
+          "trend": "High interest",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/2000814567890123456"
+              "label": "Associated Press",
+              "url": "https://x.com/AP/status/2133426219102163137"
             },
             {
-              "label": "@OPECNews",
-              "url": "https://x.com/OPECNews/status/2000815678901234567"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2133423805070786945"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/2000814567890123456"
+              "text": "Associated Press",
+              "url": "https://x.com/AP/status/2133426219102163137"
             },
             {
               "id": "102-1",
-              "text": "@OPECNews",
-              "url": "https://x.com/OPECNews/status/2000815678901234567"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2133423805070786945"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Klima",
-          "headline": "COP-Nachlese spaltet Klimakonten",
+          "category": "Politik",
+          "headline": "Haus plant Abstimmung gegen Epstein-Veto",
           "paragraphs": [
-            "Klimaminister und Aktivisten posteten gegensätzliche Lesarten eines neuen Finanzversprechens. Befürworter nannten es eine Untergrenze; Kritiker fanden Lieferdaten vage.",
-            "Beide Seiten zitierten dasselbe Kommuniqué. Die Deutung, nicht der Text, trieb die Spaltung."
+            "Kyle Griffin sagt, das Haus plane Donnerstagsabstimmung zur Aufhebung von Trumps Epstein-Veto.",
+            "Nur gemeldeter Plan; Ergebnis unbestätigt. Dem Post zugeschrieben."
           ],
-          "highlightParagraph": 1,
-          "trend": "Polarized climate reaction",
+          "highlightParagraph": 0,
+          "trend": "Developing",
           "sources": [
             {
-              "label": "@UNFCCC",
-              "url": "https://x.com/UNFCCC/status/2000816789012345678"
-            },
-            {
-              "label": "@ClimateHome",
-              "url": "https://x.com/ClimateHome/status/2000817890123456789"
+              "label": "Kyle Griffin",
+              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@UNFCCC",
-              "url": "https://x.com/UNFCCC/status/2000816789012345678"
-            },
-            {
-              "id": "103-1",
-              "text": "@ClimateHome",
-              "url": "https://x.com/ClimateHome/status/2000817890123456789"
+              "text": "Kyle Griffin",
+              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Gesundheit",
-          "headline": "WHO-Grippeupdate trifft auf Vorsicht",
+          "category": "Politik",
+          "headline": "McGovern wirft Trump Epstein-Veto vor",
           "paragraphs": [
-            "Gesundheitskonten teilten eine WHO-Notiz zur saisonalen Grippe in mehreren Regionen. Einige warnten vor Klinikdruck; Behörden rieten zu Impfung, nicht zu Panik.",
-            "Fallzahlen in viralen Grafiken wurden in den Posts nicht unabhängig geprüft."
+            "Rep. McGovern behauptete, Trump habe das Veto eingelegt, um Pädophilen-Freunde oder sich selbst zu schützen.",
+            "Dies ist die Anschuldigung des Abgeordneten. Nicht als Fakt verifiziert."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady public-health interest",
+          "highlightParagraph": 1,
+          "trend": "Controversial",
           "sources": [
             {
-              "label": "@WHO",
-              "url": "https://x.com/WHO/status/2000818901234567890"
-            },
-            {
-              "label": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/2000819012345678901"
+              "label": "Rep. Jim McGovern",
+              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@WHO",
-              "url": "https://x.com/WHO/status/2000818901234567890"
-            },
-            {
-              "id": "104-1",
-              "text": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/2000819012345678901"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Technik",
-          "headline": "KI-Regeln prallen in Brüssel-Thread",
-          "paragraphs": [
-            "EU-Mitarbeiter und Branchenstimmen stritten auf X über die nächste Phase des KI-Gesetzes. Firmen nannten Fristen eng; Aufsichtsbehörden sagten, Leitlinien seien schon öffentlich.",
-            "Keine Seite postete im Austausch einen neuen bindenden Text."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Policy argument, high replies",
-          "sources": [
-            {
-              "label": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/2000820123456789012"
-            },
-            {
-              "label": "@techpolicy",
-              "url": "https://x.com/techpolicy/status/2000821234567890123"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/2000820123456789012"
-            },
-            {
-              "id": "105-1",
-              "text": "@techpolicy",
-              "url": "https://x.com/techpolicy/status/2000821234567890123"
+              "text": "Rep. Jim McGovern",
+              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
             }
           ]
         }
@@ -542,179 +386,127 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-16T06:29:34.410Z",
+      "updatedAt": "2026-12-17T06:30:35.459Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "High engagement around aid talks",
-        "Volatile energy chatter",
-        "Polarized climate reaction",
-        "Steady public-health interest",
-        "Policy argument, high replies"
+        "Breaking",
+        "High interest",
+        "Developing",
+        "Controversial"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Mundo",
-          "headline": "Debate de ayuda a Ucrania se intensifica",
+          "category": "Política",
+          "headline": "Senadores PH votan culpable a Duterte",
           "paragraphs": [
-            "Líderes de EE. UU. y Europa intercambiaron versiones sobre el próximo paquete a Ucrania. Publicaciones de funcionarios y críticos chocaron en tamaño, plazo y condiciones.",
-            "Usuarios amplificaron ambos lados. Las cifras siguen en disputa hasta confirmación oficial."
+            "ABS-CBN informa que los sen. Cayetano y Aquino votaron condenar a la VP Sara Duterte por riqueza no explicada.",
+            "Citaron juramento y rendición de cuentas. Afirmaciones del medio; juicio sigue."
           ],
           "highlightParagraph": 0,
-          "trend": "High engagement around aid talks",
+          "trend": "Breaking",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/2000812345678901234"
+              "label": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
             },
             {
-              "label": "@KyivIndependent",
-              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
+              "label": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/2000812345678901234"
+              "text": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
             },
             {
               "id": "101-1",
-              "text": "@KyivIndependent",
-              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
+              "text": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Mercados",
-          "headline": "El petróleo oscila por avisos navieros",
+          "category": "Política",
+          "headline": "Trump veta ley de archivos Epstein",
           "paragraphs": [
-            "Operadores en X citaron retrasos no confirmados de petroleros en el mar Rojo y el Golfo. Unos vincularon la subida al riesgo de seguro; otros la vieron exagerada.",
-            "No hubo una cifra oficial única de buques afectados en el hilo."
+            "AP informa que Trump vetó la Ley de Transparencia de Archivos Epstein II, bloqueando más registros.",
+            "Spectator Index señala el veto. Afirmaciones de noticias; respuesta pendiente."
           ],
           "highlightParagraph": 0,
-          "trend": "Volatile energy chatter",
+          "trend": "High interest",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/2000814567890123456"
+              "label": "Associated Press",
+              "url": "https://x.com/AP/status/2133426219102163137"
             },
             {
-              "label": "@OPECNews",
-              "url": "https://x.com/OPECNews/status/2000815678901234567"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2133423805070786945"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/2000814567890123456"
+              "text": "Associated Press",
+              "url": "https://x.com/AP/status/2133426219102163137"
             },
             {
               "id": "102-1",
-              "text": "@OPECNews",
-              "url": "https://x.com/OPECNews/status/2000815678901234567"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2133423805070786945"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Clima",
-          "headline": "El seguimiento de la COP divide cuentas",
+          "category": "Política",
+          "headline": "Cámara planea votar anular veto Epstein",
           "paragraphs": [
-            "Ministros y activistas publicaron lecturas rivales de un nuevo compromiso financiero. Los partidarios lo llamaron un piso; los críticos dijeron que las fechas eran vagas.",
-            "Ambos citaron el mismo comunicado. La interpretación, no el texto, marcó la división."
+            "Kyle Griffin dice que la Cámara planea votación el jueves para anular el veto de Trump a archivos Epstein.",
+            "Solo plan reportado; resultado no confirmado. Atribuido a la publicación."
           ],
-          "highlightParagraph": 1,
-          "trend": "Polarized climate reaction",
+          "highlightParagraph": 0,
+          "trend": "Developing",
           "sources": [
             {
-              "label": "@UNFCCC",
-              "url": "https://x.com/UNFCCC/status/2000816789012345678"
-            },
-            {
-              "label": "@ClimateHome",
-              "url": "https://x.com/ClimateHome/status/2000817890123456789"
+              "label": "Kyle Griffin",
+              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@UNFCCC",
-              "url": "https://x.com/UNFCCC/status/2000816789012345678"
-            },
-            {
-              "id": "103-1",
-              "text": "@ClimateHome",
-              "url": "https://x.com/ClimateHome/status/2000817890123456789"
+              "text": "Kyle Griffin",
+              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Salud",
-          "headline": "Aviso de gripe de la OMS, con cautela",
+          "category": "Política",
+          "headline": "McGovern acusa a Trump por veto Epstein",
           "paragraphs": [
-            "Cuentas de salud compartieron una nota de la OMS sobre gripe estacional en varias regiones. Algunos alertaron de presión hospitalaria; las agencias pidieron vacunación, no pánico.",
-            "Las cifras de gráficos virales no se verificaron de forma independiente en los posts."
+            "El rep. McGovern afirmó que Trump vetó la ley para proteger a amigos pedófilos o a sí mismo.",
+            "Esta es la acusación del legislador. No verificada como hecho."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady public-health interest",
+          "highlightParagraph": 1,
+          "trend": "Controversial",
           "sources": [
             {
-              "label": "@WHO",
-              "url": "https://x.com/WHO/status/2000818901234567890"
-            },
-            {
-              "label": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/2000819012345678901"
+              "label": "Rep. Jim McGovern",
+              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@WHO",
-              "url": "https://x.com/WHO/status/2000818901234567890"
-            },
-            {
-              "id": "104-1",
-              "text": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/2000819012345678901"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Tecnología",
-          "headline": "Choque por normas de IA en Bruselas",
-          "paragraphs": [
-            "Asesores de la UE y voces del sector debatieron en X la siguiente fase de la Ley de IA. Las empresas dijeron que los plazos eran justos; los reguladores, que la guía ya era pública.",
-            "Ningún lado publicó un texto vinculante nuevo en el intercambio."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Policy argument, high replies",
-          "sources": [
-            {
-              "label": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/2000820123456789012"
-            },
-            {
-              "label": "@techpolicy",
-              "url": "https://x.com/techpolicy/status/2000821234567890123"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/2000820123456789012"
-            },
-            {
-              "id": "105-1",
-              "text": "@techpolicy",
-              "url": "https://x.com/techpolicy/status/2000821234567890123"
+              "text": "Rep. Jim McGovern",
+              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
             }
           ]
         }
@@ -722,179 +514,127 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-16T06:29:34.410Z",
+      "updatedAt": "2026-12-17T06:30:35.459Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "High engagement around aid talks",
-        "Volatile energy chatter",
-        "Polarized climate reaction",
-        "Steady public-health interest",
-        "Policy argument, high replies"
+        "Breaking",
+        "High interest",
+        "Developing",
+        "Controversial"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Monde",
-          "headline": "Débat sur l'aide à l'Ukraine s'intensifie",
+          "category": "Politique",
+          "headline": "Sénateurs PH votent coupable Duterte",
           "paragraphs": [
-            "Des responsables américains et européens ont échangé des versions sur le prochain paquet pour l'Ukraine. Les posts d'officiels et de critiques divergent sur le montant, le calendrier et les conditions.",
-            "Les utilisateurs ont amplifié les deux camps. Les chiffres restent contestés jusqu'à confirmation."
+            "ABS-CBN rapporte que les sén. Cayetano et Aquino ont voté condamner la VP Sara Duterte pour richesse inexpliquée.",
+            "Ils ont cité serment et responsabilité. Allégations du média ; procès continue."
           ],
           "highlightParagraph": 0,
-          "trend": "High engagement around aid talks",
+          "trend": "Breaking",
           "sources": [
             {
-              "label": "@Reuters",
-              "url": "https://x.com/Reuters/status/2000812345678901234"
+              "label": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
             },
             {
-              "label": "@KyivIndependent",
-              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
+              "label": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@Reuters",
-              "url": "https://x.com/Reuters/status/2000812345678901234"
+              "text": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
             },
             {
               "id": "101-1",
-              "text": "@KyivIndependent",
-              "url": "https://x.com/KyivIndependent/status/2000813456789012345"
+              "text": "ABS-CBN News",
+              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Marchés",
-          "headline": "Le pétrole oscille sur des alertes navales",
+          "category": "Politique",
+          "headline": "Trump oppose veto aux dossiers Epstein",
           "paragraphs": [
-            "Des traders sur X ont cité des retards non confirmés de pétroliers en mer Rouge et dans le Golfe. Certains ont lié une hausse au risque d'assurance; d'autres ont jugé le mouvement excessif.",
-            "Aucun décompte officiel unique de navires perturbés n'a fait consensus."
+            "L'AP rapporte que Trump a opposé son veto à l'Epstein Files Transparency Act II, bloquant d'autres dossiers.",
+            "Spectator Index note le veto. Allégations d'info ; réponse en attente."
           ],
           "highlightParagraph": 0,
-          "trend": "Volatile energy chatter",
+          "trend": "High interest",
           "sources": [
             {
-              "label": "@business",
-              "url": "https://x.com/business/status/2000814567890123456"
+              "label": "Associated Press",
+              "url": "https://x.com/AP/status/2133426219102163137"
             },
             {
-              "label": "@OPECNews",
-              "url": "https://x.com/OPECNews/status/2000815678901234567"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2133423805070786945"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@business",
-              "url": "https://x.com/business/status/2000814567890123456"
+              "text": "Associated Press",
+              "url": "https://x.com/AP/status/2133426219102163137"
             },
             {
               "id": "102-1",
-              "text": "@OPECNews",
-              "url": "https://x.com/OPECNews/status/2000815678901234567"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2133423805070786945"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Climat",
-          "headline": "Le suivi de la COP divise les comptes",
+          "category": "Politique",
+          "headline": "Chambre prévoit vote contre veto Epstein",
           "paragraphs": [
-            "Ministres et militants ont publié des lectures rivales d'un nouvel engagement financier. Les soutiens y ont vu un plancher; les critiques ont jugé les dates de livraison floues.",
-            "Les deux camps citaient le même communiqué. L'interprétation, pas le texte, a créé la fracture."
+            "Kyle Griffin dit que la Chambre prévoit un vote jeudi pour annuler le veto de Trump sur dossiers Epstein.",
+            "Plan rapporté seulement ; résultat non confirmé. Attribué au post."
           ],
-          "highlightParagraph": 1,
-          "trend": "Polarized climate reaction",
+          "highlightParagraph": 0,
+          "trend": "Developing",
           "sources": [
             {
-              "label": "@UNFCCC",
-              "url": "https://x.com/UNFCCC/status/2000816789012345678"
-            },
-            {
-              "label": "@ClimateHome",
-              "url": "https://x.com/ClimateHome/status/2000817890123456789"
+              "label": "Kyle Griffin",
+              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@UNFCCC",
-              "url": "https://x.com/UNFCCC/status/2000816789012345678"
-            },
-            {
-              "id": "103-1",
-              "text": "@ClimateHome",
-              "url": "https://x.com/ClimateHome/status/2000817890123456789"
+              "text": "Kyle Griffin",
+              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Santé",
-          "headline": "Point grippe de l'OMS, réactions prudentes",
+          "category": "Politique",
+          "headline": "McGovern accuse Trump sur veto Epstein",
           "paragraphs": [
-            "Des comptes santé ont relayé une note de l'OMS sur la grippe saisonnière dans plusieurs régions. Certains ont alerté sur la pression hospitalière; les agences ont appelé à la vaccination, pas à la panique.",
-            "Les chiffres des graphiques viraux n'ont pas été vérifiés indépendamment dans les posts."
+            "Le rep. McGovern a affirmé que Trump a opposé son veto pour protéger des amis pédophiles ou lui-même.",
+            "C'est l'accusation du législateur. Non vérifiée comme fait."
           ],
-          "highlightParagraph": 0,
-          "trend": "Steady public-health interest",
+          "highlightParagraph": 1,
+          "trend": "Controversial",
           "sources": [
             {
-              "label": "@WHO",
-              "url": "https://x.com/WHO/status/2000818901234567890"
-            },
-            {
-              "label": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/2000819012345678901"
+              "label": "Rep. Jim McGovern",
+              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@WHO",
-              "url": "https://x.com/WHO/status/2000818901234567890"
-            },
-            {
-              "id": "104-1",
-              "text": "@CDCgov",
-              "url": "https://x.com/CDCgov/status/2000819012345678901"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Tech",
-          "headline": "Règles IA: clash dans un fil bruxellois",
-          "paragraphs": [
-            "Des collaborateurs de l'UE et des voix du secteur se sont opposés sur X sur la prochaine phase de l'AI Act. Les entreprises ont jugé les délais serrés; les régulateurs ont dit que les consignes étaient déjà publiques.",
-            "Aucun camp n'a publié de nouveau texte contraignant dans l'échange."
-          ],
-          "highlightParagraph": 0,
-          "trend": "Policy argument, high replies",
-          "sources": [
-            {
-              "label": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/2000820123456789012"
-            },
-            {
-              "label": "@techpolicy",
-              "url": "https://x.com/techpolicy/status/2000821234567890123"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@EU_Commission",
-              "url": "https://x.com/EU_Commission/status/2000820123456789012"
-            },
-            {
-              "id": "105-1",
-              "text": "@techpolicy",
-              "url": "https://x.com/techpolicy/status/2000821234567890123"
+              "text": "Rep. Jim McGovern",
+              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
             }
           ]
         }
