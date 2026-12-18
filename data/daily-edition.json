@@ -1,128 +1,223 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-17T06:30:35.459Z",
+      "updatedAt": "2026-12-18T06:30:12.816Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Breaking",
-        "High interest",
-        "Developing",
-        "Controversial"
+        "Recurring X claim",
+        "Figures disputed on X",
+        "Low-reach claim",
+        "Wording differs",
+        "Single-post claim",
+        "Unverified figures"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politics",
-          "headline": "PH senators vote guilty in Duterte trial",
+          "category": "Conflict",
+          "headline": "X posts claim tanker hits in Hormuz",
           "paragraphs": [
-            "ABS-CBN reports Sens. Cayetano and Aquino voted to convict VP Sara Duterte on unexplained wealth.",
-            "They cited oath and accountability. Outlet claims; trial continues."
+            "Several X briefings claim Iranian forces struck tankers in the Strait of Hormuz and Gulf of Oman. One cites mines; another says eight ships in a day.",
+            "Accounts link the claims to a reported US blockade. These are social-media claims, not verified reports."
           ],
-          "highlightParagraph": 0,
-          "trend": "Breaking",
+          "highlightParagraph": 1,
+          "trend": "Recurring X claim",
           "sources": [
             {
-              "label": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
+              "label": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
-              "label": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
+              "text": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
               "id": "101-1",
-              "text": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "101-2",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politics",
-          "headline": "Trump vetoes Epstein files transparency act",
+          "category": "War",
+          "headline": "Posts claim Ukraine POW swap, sanctions",
           "paragraphs": [
-            "AP reports Trump vetoed the Epstein Files Transparency Act II, blocking more records.",
-            "Spectator Index notes the veto. News claims; response pending."
+            "X posts claim Moscow and Kyiv began a large US- and UAE-mediated prisoner exchange. Cited totals range from hundreds to over 3,400.",
+            "The same briefings say strikes continue and the EU advanced further Russia sanctions. Treat the details as unverified claims."
           ],
-          "highlightParagraph": 0,
-          "trend": "High interest",
+          "highlightParagraph": 1,
+          "trend": "Figures disputed on X",
           "sources": [
             {
-              "label": "Associated Press",
-              "url": "https://x.com/AP/status/2133426219102163137"
+              "label": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2133423805070786945"
+              "label": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Associated Press",
-              "url": "https://x.com/AP/status/2133426219102163137"
+              "text": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
               "id": "102-1",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2133423805070786945"
+              "text": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            },
+            {
+              "id": "102-2",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 103,
           "category": "Politics",
-          "headline": "House plans vote to override Epstein veto",
+          "headline": "Briefings claim House overrode Epstein veto",
           "paragraphs": [
-            "Kyle Griffin says House plans Thursday vote to override Trump's Epstein files veto.",
-            "Reported plan only; outcome not confirmed. Attributed to the post."
+            "X world briefings claim the US House overrode a Trump veto of an Epstein files bill. One post cites a 415-5 vote.",
+            "These posts have very low reach. The vote is a claim on X, not confirmed in this search."
           ],
-          "highlightParagraph": 0,
-          "trend": "Developing",
+          "highlightParagraph": 1,
+          "trend": "Low-reach claim",
           "sources": [
             {
-              "label": "Kyle Griffin",
-              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Kyle Griffin",
-              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "103-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 104,
           "category": "Politics",
-          "headline": "McGovern accuses Trump over Epstein veto",
+          "headline": "X claims Philippine Senate ousted Duterte",
           "paragraphs": [
-            "Rep. McGovern claimed Trump vetoed the bill to protect pedophile friends or himself.",
-            "This is the lawmaker's accusation. Not verified as fact."
+            "Evening and daily briefings on X say the Philippine Senate convicted or removed Vice President Sara Duterte.",
+            "Wording differs between posts. Neither post provides corroboration."
           ],
           "highlightParagraph": 1,
-          "trend": "Controversial",
+          "trend": "Wording differs",
           "sources": [
             {
-              "label": "Rep. Jim McGovern",
-              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Rep. Jim McGovern",
-              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "104-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Economy",
+          "headline": "One roundup claims India-EU trade pact",
+          "paragraphs": [
+            "A geopolitics roundup on X claims India and the EU signed a free-trade deal covering about two billion people.",
+            "It appears in one low-engagement post and should be read as a claim, not established fact."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Single-post claim",
+          "sources": [
+            {
+              "label": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Markets",
+          "headline": "Posts claim stock surge and ECB rate hike",
+          "paragraphs": [
+            "One briefing claims the S&P 500 rose 3.2% and the Nasdaq 4.1%. Another says the ECB hiked rates again.",
+            "Both figures come only from X roundups and are not independently confirmed in this search."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Unverified figures",
+          "sources": [
+            {
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "106-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         }
@@ -130,127 +225,222 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-17T06:30:35.459Z",
+      "updatedAt": "2026-12-18T06:30:12.816Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Breaking",
-        "High interest",
-        "Developing",
-        "Controversial"
+        "Recurring X claim",
+        "Figures disputed on X",
+        "Low-reach claim",
+        "Wording differs",
+        "Single-post claim",
+        "Unverified figures"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politik",
-          "headline": "PH-senatorer röstar skyldig i Duterte",
+          "category": "Konflikt",
+          "headline": "X hävdar tankattacker i Hormuz",
           "paragraphs": [
-            "ABS-CBN rapporterar att sen. Cayetano och Aquino röstade för att fälla VP Sara Duterte för oförklarad förmögenhet.",
-            "De hänvisade till ed och ansvar. Mediepåståenden; rättegången fortsätter."
+            "Flera X-briefingar hävdar att iranska styrkor slagit mot tankers i Hormuzsundet och Omanbukten. Ett inlägg nämner minor, ett annat åtta fartyg.",
+            "Kontona kopplar påståendena till en rapporterad USA-blockad. Det är påståenden i sociala medier, inte verifierade rapporter."
           ],
-          "highlightParagraph": 0,
-          "trend": "Breaking",
+          "highlightParagraph": 1,
+          "trend": "Recurring X claim",
           "sources": [
             {
-              "label": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
+              "label": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
-              "label": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
+              "text": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
               "id": "101-1",
-              "text": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "101-2",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politik",
-          "headline": "Trump lägger veto mot Epstein-akter",
+          "category": "Krig",
+          "headline": "Inlägg: fångbyte och nya sanktioner",
           "paragraphs": [
-            "AP rapporterar att Trump lade veto mot Epstein Files Transparency Act II och blockerade fler dokument.",
-            "Spectator Index noterar vetot. Nyhetspåståenden; svar väntar."
+            "X-inlägg hävdar att Moskva och Kiev inlett ett stort fångutbyte med USA och Förenade Arabemiraten som medlare. Siffrorna går från hundratals till över 3 400.",
+            "Samma briefingar säger att angrepp fortsätter och att EU gått vidare med fler Rysslandssanktioner. Detaljerna är overifierade."
           ],
-          "highlightParagraph": 0,
-          "trend": "High interest",
+          "highlightParagraph": 1,
+          "trend": "Figures disputed on X",
           "sources": [
             {
-              "label": "Associated Press",
-              "url": "https://x.com/AP/status/2133426219102163137"
+              "label": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2133423805070786945"
+              "label": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Associated Press",
-              "url": "https://x.com/AP/status/2133426219102163137"
+              "text": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
               "id": "102-1",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2133423805070786945"
+              "text": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            },
+            {
+              "id": "102-2",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 103,
           "category": "Politik",
-          "headline": "Huset planerar omröstning mot veto",
+          "headline": "X: kongressen upphävde Epstein-veto",
           "paragraphs": [
-            "Kyle Griffin säger att huset planerar torsdagsomröstning för att upphäva Trumps Epstein-veto.",
-            "Endast rapporterad plan; utfall ej bekräftat. Tillskrivs inlägget."
+            "Världsbriefingar på X hävdar att USA:s representanthus upphävde Trumps veto mot en Epsteinakt. Ett inlägg anger 415-5.",
+            "Inläggen har mycket låg spridning. Omröstningen är ett påstående på X, inte bekräftat i denna sökning."
           ],
-          "highlightParagraph": 0,
-          "trend": "Developing",
+          "highlightParagraph": 1,
+          "trend": "Low-reach claim",
           "sources": [
             {
-              "label": "Kyle Griffin",
-              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Kyle Griffin",
-              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "103-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 104,
           "category": "Politik",
-          "headline": "McGovern anklagar Trump för Epstein-veto",
+          "headline": "X hävdar att senaten avsatte Duterte",
           "paragraphs": [
-            "Rep. McGovern hävdade att Trump lade veto för att skydda pedofilvänner eller sig själv.",
-            "Detta är lagstiftarens anklagelse. Inte verifierat som faktum."
+            "Briefingar på X säger att Filippinernas senat fällde eller avsatte vicepresident Sara Duterte.",
+            "Formuleringarna skiljer sig. Inget av inläggen ger bekräftelse."
           ],
           "highlightParagraph": 1,
-          "trend": "Controversial",
+          "trend": "Wording differs",
           "sources": [
             {
-              "label": "Rep. Jim McGovern",
-              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Rep. Jim McGovern",
-              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "104-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Ekonomi",
+          "headline": "En runda hävdar Indien-EU-avtal",
+          "paragraphs": [
+            "En geopolitisk sammanfattning på X hävdar att Indien och EU skrivit under ett frihandelsavtal för cirka två miljarder människor.",
+            "Det finns i ett enda lågengagerat inlägg och ska läsas som ett påstående, inte som fastställt faktum."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Single-post claim",
+          "sources": [
+            {
+              "label": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Marknader",
+          "headline": "Inlägg: börslyft och ECB-höjning",
+          "paragraphs": [
+            "En briefing hävdar att S&P 500 steg 3,2 procent och Nasdaq 4,1 procent. En annan säger att ECB höjde räntan igen.",
+            "Båda siffrorna kommer endast från X-sammanfattningar och är inte oberoende bekräftade i denna sökning."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Unverified figures",
+          "sources": [
+            {
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "106-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         }
@@ -258,127 +448,222 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-17T06:30:35.459Z",
+      "updatedAt": "2026-12-18T06:30:12.816Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Breaking",
-        "High interest",
-        "Developing",
-        "Controversial"
+        "Recurring X claim",
+        "Figures disputed on X",
+        "Low-reach claim",
+        "Wording differs",
+        "Single-post claim",
+        "Unverified figures"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politik",
-          "headline": "PH-Senatoren stimmen schuldig bei Duterte",
+          "category": "Konflikt",
+          "headline": "X-Posts: Tankertreffer in Hormus",
           "paragraphs": [
-            "ABS-CBN berichtet, Sens. Cayetano und Aquino stimmten für Verurteilung von VP Sara Duterte wegen unerklärten Vermögens.",
-            "Sie beriefen sich auf Eid und Verantwortung. Medienbehauptungen; Prozess geht weiter."
+            "Mehrere X-Briefings behaupten, iranische Kräfte hätten Tanker in der Straße von Hormus und im Golf von Oman getroffen. Eines nennt Minen, ein anderes acht Schiffe.",
+            "Die Konten verknüpfen das mit einer gemeldeten US-Blockade. Es sind Behauptungen in sozialen Medien, keine geprüften Meldungen."
           ],
-          "highlightParagraph": 0,
-          "trend": "Breaking",
+          "highlightParagraph": 1,
+          "trend": "Recurring X claim",
           "sources": [
             {
-              "label": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
+              "label": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
-              "label": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
+              "text": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
               "id": "101-1",
-              "text": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "101-2",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politik",
-          "headline": "Trump legt Veto gegen Epstein-Akten ein",
+          "category": "Krieg",
+          "headline": "Posts: Gefangenentausch und Sanktionen",
           "paragraphs": [
-            "AP berichtet, Trump legte Veto gegen den Epstein Files Transparency Act II ein und blockierte weitere Akten.",
-            "Spectator Index vermerkt das Veto. Nachrichtenbehauptungen; Reaktion ausstehend."
+            "X-Posts behaupten, Moskau und Kiew hätten einen großen, von den USA und den VAE vermittelten Austausch begonnen. Genannte Zahlen reichen von Hunderten bis über 3.400.",
+            "Dieselben Briefings sagen, Angriffe gingen weiter und die EU habe weitere Russland-Sanktionen vorangetrieben. Details ungeprüft."
           ],
-          "highlightParagraph": 0,
-          "trend": "High interest",
+          "highlightParagraph": 1,
+          "trend": "Figures disputed on X",
           "sources": [
             {
-              "label": "Associated Press",
-              "url": "https://x.com/AP/status/2133426219102163137"
+              "label": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2133423805070786945"
+              "label": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Associated Press",
-              "url": "https://x.com/AP/status/2133426219102163137"
+              "text": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
               "id": "102-1",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2133423805070786945"
+              "text": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            },
+            {
+              "id": "102-2",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 103,
           "category": "Politik",
-          "headline": "Haus plant Abstimmung gegen Epstein-Veto",
+          "headline": "X: Haus hob Epstein-Veto auf",
           "paragraphs": [
-            "Kyle Griffin sagt, das Haus plane Donnerstagsabstimmung zur Aufhebung von Trumps Epstein-Veto.",
-            "Nur gemeldeter Plan; Ergebnis unbestätigt. Dem Post zugeschrieben."
+            "Weltbriefings auf X behaupten, das US-Repräsentantenhaus habe ein Trump-Veto zu einer Epstein-Aktenvorlage aufgehoben. Ein Post nennt 415 zu 5.",
+            "Die Posts haben sehr wenig Reichweite. Die Abstimmung ist eine Behauptung auf X, hier nicht bestätigt."
           ],
-          "highlightParagraph": 0,
-          "trend": "Developing",
+          "highlightParagraph": 1,
+          "trend": "Low-reach claim",
           "sources": [
             {
-              "label": "Kyle Griffin",
-              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Kyle Griffin",
-              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "103-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 104,
           "category": "Politik",
-          "headline": "McGovern wirft Trump Epstein-Veto vor",
+          "headline": "X: Senat habe Duterte abgesetzt",
           "paragraphs": [
-            "Rep. McGovern behauptete, Trump habe das Veto eingelegt, um Pädophilen-Freunde oder sich selbst zu schützen.",
-            "Dies ist die Anschuldigung des Abgeordneten. Nicht als Fakt verifiziert."
+            "Briefings auf X sagen, der philippinische Senat habe Vizepräsidentin Sara Duterte verurteilt oder abgesetzt.",
+            "Die Formulierungen weichen ab. Keiner der Posts liefert eine Bestätigung."
           ],
           "highlightParagraph": 1,
-          "trend": "Controversial",
+          "trend": "Wording differs",
           "sources": [
             {
-              "label": "Rep. Jim McGovern",
-              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Rep. Jim McGovern",
-              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "104-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Wirtschaft",
+          "headline": "Ein Rundbrief: Indien-EU-Pakt",
+          "paragraphs": [
+            "Ein Geopolitik-Rundbrief auf X behauptet, Indien und die EU hätten ein Freihandelsabkommen für etwa zwei Milliarden Menschen unterzeichnet.",
+            "Es steht in einem einzigen Post mit wenig Resonanz und ist eine Behauptung, keine belegte Tatsache."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Single-post claim",
+          "sources": [
+            {
+              "label": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Märkte",
+          "headline": "Posts: Kurssprung und EZB-Zinserhöhung",
+          "paragraphs": [
+            "Ein Briefing behauptet, der S&P 500 sei um 3,2 Prozent und der Nasdaq um 4,1 Prozent gestiegen. Ein anderes sagt, die EZB habe erneut angehoben.",
+            "Beide Angaben stammen nur aus X-Rundbriefen und sind in dieser Suche nicht unabhängig bestätigt."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Unverified figures",
+          "sources": [
+            {
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "106-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         }
@@ -386,127 +671,222 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-17T06:30:35.459Z",
+      "updatedAt": "2026-12-18T06:30:12.816Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Breaking",
-        "High interest",
-        "Developing",
-        "Controversial"
+        "Recurring X claim",
+        "Figures disputed on X",
+        "Low-reach claim",
+        "Wording differs",
+        "Single-post claim",
+        "Unverified figures"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Política",
-          "headline": "Senadores PH votan culpable a Duterte",
+          "category": "Conflicto",
+          "headline": "Posts en X: ataques a buques en Ormuz",
           "paragraphs": [
-            "ABS-CBN informa que los sen. Cayetano y Aquino votaron condenar a la VP Sara Duterte por riqueza no explicada.",
-            "Citaron juramento y rendición de cuentas. Afirmaciones del medio; juicio sigue."
+            "Varios resúmenes en X afirman que fuerzas iraníes golpearon petroleros en Ormuz y el golfo de Omán. Uno cita minas; otro, ocho barcos en un día.",
+            "Las cuentas lo vinculan a un supuesto bloqueo de EE. UU. Son afirmaciones en redes, no informes verificados."
           ],
-          "highlightParagraph": 0,
-          "trend": "Breaking",
+          "highlightParagraph": 1,
+          "trend": "Recurring X claim",
           "sources": [
             {
-              "label": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
+              "label": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
-              "label": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
+              "text": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
               "id": "101-1",
-              "text": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "101-2",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Política",
-          "headline": "Trump veta ley de archivos Epstein",
+          "category": "Guerra",
+          "headline": "Posts: canje de presos y sanciones",
           "paragraphs": [
-            "AP informa que Trump vetó la Ley de Transparencia de Archivos Epstein II, bloqueando más registros.",
-            "Spectator Index señala el veto. Afirmaciones de noticias; respuesta pendiente."
+            "Publicaciones en X afirman que Moscú y Kiev iniciaron un gran canje mediado por EE. UU. y Emiratos. Las cifras citadas van de cientos a más de 3.400.",
+            "Los mismos resúmenes dicen que los ataques siguen y que la UE avanzó nuevas sanciones a Rusia. Los detalles no están verificados."
           ],
-          "highlightParagraph": 0,
-          "trend": "High interest",
+          "highlightParagraph": 1,
+          "trend": "Figures disputed on X",
           "sources": [
             {
-              "label": "Associated Press",
-              "url": "https://x.com/AP/status/2133426219102163137"
+              "label": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2133423805070786945"
+              "label": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Associated Press",
-              "url": "https://x.com/AP/status/2133426219102163137"
+              "text": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
               "id": "102-1",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2133423805070786945"
+              "text": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            },
+            {
+              "id": "102-2",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 103,
           "category": "Política",
-          "headline": "Cámara planea votar anular veto Epstein",
+          "headline": "X: la Cámara anuló el veto Epstein",
           "paragraphs": [
-            "Kyle Griffin dice que la Cámara planea votación el jueves para anular el veto de Trump a archivos Epstein.",
-            "Solo plan reportado; resultado no confirmado. Atribuido a la publicación."
+            "Resúmenes en X afirman que la Cámara de EE. UU. anuló un veto de Trump a un proyecto sobre archivos Epstein. Uno cita 415-5.",
+            "Esas publicaciones tienen muy poco alcance. La votación es una afirmación en X, no confirmada en esta búsqueda."
           ],
-          "highlightParagraph": 0,
-          "trend": "Developing",
+          "highlightParagraph": 1,
+          "trend": "Low-reach claim",
           "sources": [
             {
-              "label": "Kyle Griffin",
-              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Kyle Griffin",
-              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "103-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 104,
           "category": "Política",
-          "headline": "McGovern acusa a Trump por veto Epstein",
+          "headline": "X afirma que el Senado apartó a Duterte",
           "paragraphs": [
-            "El rep. McGovern afirmó que Trump vetó la ley para proteger a amigos pedófilos o a sí mismo.",
-            "Esta es la acusación del legislador. No verificada como hecho."
+            "Resúmenes en X dicen que el Senado filipino condenó o destituyó a la vicepresidenta Sara Duterte.",
+            "El lenguaje no coincide. Ninguna publicación aporta corroboración."
           ],
           "highlightParagraph": 1,
-          "trend": "Controversial",
+          "trend": "Wording differs",
           "sources": [
             {
-              "label": "Rep. Jim McGovern",
-              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Rep. Jim McGovern",
-              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "104-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Economía",
+          "headline": "Un resumen afirma pacto India-UE",
+          "paragraphs": [
+            "Un resumen geopolítico en X afirma que India y la UE firmaron un acuerdo de libre comercio para unos dos mil millones de personas.",
+            "Aparece en una sola publicación de bajo alcance y debe leerse como afirmación, no como hecho establecido."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Single-post claim",
+          "sources": [
+            {
+              "label": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Mercados",
+          "headline": "Posts: alza bursátil y subida del BCE",
+          "paragraphs": [
+            "Un resumen afirma que el S&P 500 subió un 3,2 % y el Nasdaq un 4,1 %. Otro dice que el BCE volvió a subir tipos.",
+            "Ambas cifras solo aparecen en resúmenes de X y no están confirmadas de forma independiente en esta búsqueda."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Unverified figures",
+          "sources": [
+            {
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "106-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         }
@@ -514,127 +894,222 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-17T06:30:35.459Z",
+      "updatedAt": "2026-12-18T06:30:12.816Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Breaking",
-        "High interest",
-        "Developing",
-        "Controversial"
+        "Recurring X claim",
+        "Figures disputed on X",
+        "Low-reach claim",
+        "Wording differs",
+        "Single-post claim",
+        "Unverified figures"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politique",
-          "headline": "Sénateurs PH votent coupable Duterte",
+          "category": "Conflit",
+          "headline": "Posts X: frappes de pétroliers à Ormuz",
           "paragraphs": [
-            "ABS-CBN rapporte que les sén. Cayetano et Aquino ont voté condamner la VP Sara Duterte pour richesse inexpliquée.",
-            "Ils ont cité serment et responsabilité. Allégations du média ; procès continue."
+            "Plusieurs briefs sur X affirment que des forces iraniennes ont frappé des pétroliers à Ormuz et dans le golfe d'Oman. L'un cite des mines, un autre huit navires.",
+            "Les comptes relient cela à un blocus américain rapporté. Ce sont des affirmations sur les réseaux, pas des informations vérifiées."
           ],
-          "highlightParagraph": 0,
-          "trend": "Breaking",
+          "highlightParagraph": 1,
+          "trend": "Recurring X claim",
           "sources": [
             {
-              "label": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
+              "label": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
-              "label": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133443456601342285"
+              "text": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
               "id": "101-1",
-              "text": "ABS-CBN News",
-              "url": "https://x.com/ABSCBNNews/status/2133435601798205466"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "101-2",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politique",
-          "headline": "Trump oppose veto aux dossiers Epstein",
+          "category": "Guerre",
+          "headline": "Posts: échange de prisonniers, sanctions",
           "paragraphs": [
-            "L'AP rapporte que Trump a opposé son veto à l'Epstein Files Transparency Act II, bloquant d'autres dossiers.",
-            "Spectator Index note le veto. Allégations d'info ; réponse en attente."
+            "Des posts X affirment que Moscou et Kiev ont lancé un vaste échange médié par les États-Unis et les EAU. Les totaux cités vont de centaines à plus de 3 400.",
+            "Les mêmes briefs disent que les frappes continuent et que l'UE a avancé de nouvelles sanctions contre la Russie. Détails non vérifiés."
           ],
-          "highlightParagraph": 0,
-          "trend": "High interest",
+          "highlightParagraph": 1,
+          "trend": "Figures disputed on X",
           "sources": [
             {
-              "label": "Associated Press",
-              "url": "https://x.com/AP/status/2133426219102163137"
+              "label": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2133423805070786945"
+              "label": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Associated Press",
-              "url": "https://x.com/AP/status/2133426219102163137"
+              "text": "@DrAnwarMayo3",
+              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
             },
             {
               "id": "102-1",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2133423805070786945"
+              "text": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            },
+            {
+              "id": "102-2",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 103,
           "category": "Politique",
-          "headline": "Chambre prévoit vote contre veto Epstein",
+          "headline": "X: la Chambre aurait levé un veto Epstein",
           "paragraphs": [
-            "Kyle Griffin dit que la Chambre prévoit un vote jeudi pour annuler le veto de Trump sur dossiers Epstein.",
-            "Plan rapporté seulement ; résultat non confirmé. Attribué au post."
+            "Des briefs sur X affirment que la Chambre américaine a annulé un veto de Trump sur un texte lié aux dossiers Epstein. L'un cite 415-5.",
+            "Ces posts ont très peu de portée. Le vote est une affirmation sur X, non confirmée dans cette recherche."
           ],
-          "highlightParagraph": 0,
-          "trend": "Developing",
+          "highlightParagraph": 1,
+          "trend": "Low-reach claim",
           "sources": [
             {
-              "label": "Kyle Griffin",
-              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Kyle Griffin",
-              "url": "https://x.com/kylegriffin1/status/2133425709506847047"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "103-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         },
         {
           "page": 104,
           "category": "Politique",
-          "headline": "McGovern accuse Trump sur veto Epstein",
+          "headline": "X affirme: le Sénat a écarté Duterte",
           "paragraphs": [
-            "Le rep. McGovern a affirmé que Trump a opposé son veto pour protéger des amis pédophiles ou lui-même.",
-            "C'est l'accusation du législateur. Non vérifiée comme fait."
+            "Des briefs sur X disent que le Sénat philippin a condamné ou destitué la vice-présidente Sara Duterte.",
+            "Les formulations diffèrent. Aucun post n'apporte de confirmation."
           ],
           "highlightParagraph": 1,
-          "trend": "Controversial",
+          "trend": "Wording differs",
           "sources": [
             {
-              "label": "Rep. Jim McGovern",
-              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Rep. Jim McGovern",
-              "url": "https://x.com/RepMcGovern/status/2133425076422799656"
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "104-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Économie",
+          "headline": "Un tour affirme un pacte Inde-UE",
+          "paragraphs": [
+            "Un tour d'horizon sur X affirme que l'Inde et l'UE ont signé un accord de libre-échange pour environ deux milliards de personnes.",
+            "Il figure dans un seul post à faible portée et doit être lu comme une affirmation, pas comme un fait établi."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Single-post claim",
+          "sources": [
+            {
+              "label": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@laxmilalmnr",
+              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Marchés",
+          "headline": "Posts: hausse boursière et relèvement BCE",
+          "paragraphs": [
+            "Un brief affirme que le S&P 500 a gagné 3,2 % et le Nasdaq 4,1 %. Un autre dit que la BCE a de nouveau relevé ses taux.",
+            "Les deux chiffres viennent seulement de résumés sur X et ne sont pas confirmés indépendamment dans cette recherche."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Unverified figures",
+          "sources": [
+            {
+              "label": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "label": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@kylas610",
+              "url": "https://x.com/kylas610/status/2133699491106562200"
+            },
+            {
+              "id": "106-1",
+              "text": "@dailygeobrief",
+              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
             }
           ]
         }
