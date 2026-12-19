@@ -1,223 +1,205 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-18T06:30:12.816Z",
+      "updatedAt": "2026-12-19T06:28:56.704Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Recurring X claim",
-        "Figures disputed on X",
-        "Low-reach claim",
-        "Wording differs",
-        "Single-post claim",
-        "Unverified figures"
+        "Dominant",
+        "Rising",
+        "Regional",
+        "Contested",
+        "Volatile",
+        "Circulating"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Conflict",
-          "headline": "X posts claim tanker hits in Hormuz",
+          "category": "US Politics",
+          "headline": "Congress said to override Epstein veto",
           "paragraphs": [
-            "Several X briefings claim Iranian forces struck tankers in the Strait of Hormuz and Gulf of Oman. One cites mines; another says eight ships in a day.",
-            "Accounts link the claims to a reported US blockade. These are social-media claims, not verified reports."
+            "X posts claim Congress overrode Trump's veto of a bill to release Epstein-related files, citing near-unanimous votes.",
+            "Those vote figures come from social posts, not records checked here."
           ],
-          "highlightParagraph": 1,
-          "trend": "Recurring X claim",
+          "highlightParagraph": 0,
+          "trend": "Dominant",
           "sources": [
             {
-              "label": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "101-1",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "id": "101-2",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ]
         },
         {
           "page": 102,
-          "category": "War",
-          "headline": "Posts claim Ukraine POW swap, sanctions",
+          "category": "Conflict",
+          "headline": "Iran tanker strikes claimed near Hormuz",
           "paragraphs": [
-            "X posts claim Moscow and Kyiv began a large US- and UAE-mediated prisoner exchange. Cited totals range from hundreds to over 3,400.",
-            "The same briefings say strikes continue and the EU advanced further Russia sanctions. Treat the details as unverified claims."
+            "Accounts on X say Iran hit at least eight oil tankers in or near the Strait of Hormuz in one day amid an ongoing war.",
+            "Shipping risk is described as rising. These posts do not show independent confirmation."
           ],
-          "highlightParagraph": 1,
-          "trend": "Figures disputed on X",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "102-1",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
-            },
-            {
-              "id": "102-2",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politics",
-          "headline": "Briefings claim House overrode Epstein veto",
+          "category": "Asia",
+          "headline": "Philippines: VP Duterte ouster reported",
           "paragraphs": [
-            "X world briefings claim the US House overrode a Trump veto of an Epstein files bill. One post cites a 415-5 vote.",
-            "These posts have very low reach. The vote is a claim on X, not confirmed in this search."
+            "X news posts say the Philippine Senate removed Vice President Sara Duterte over unexplained wealth.",
+            "One account says she accepted the decision. Treat the details as platform claims."
           ],
-          "highlightParagraph": 1,
-          "trend": "Low-reach claim",
+          "highlightParagraph": 0,
+          "trend": "Regional",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "103-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politics",
-          "headline": "X claims Philippine Senate ousted Duterte",
+          "category": "Middle East",
+          "headline": "West Bank settler homes approval claimed",
           "paragraphs": [
-            "Evening and daily briefings on X say the Philippine Senate convicted or removed Vice President Sara Duterte.",
-            "Wording differs between posts. Neither post provides corroboration."
+            "A live news post on X says Israel's new government approved 3,000 settler homes in the West Bank.",
+            "No primary government source is linked in the posts shown here."
           ],
-          "highlightParagraph": 1,
-          "trend": "Wording differs",
+          "highlightParagraph": 0,
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "id": "104-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Economy",
-          "headline": "One roundup claims India-EU trade pact",
+          "category": "Europe",
+          "headline": "Ukraine-US rift claims spread on X",
           "paragraphs": [
-            "A geopolitics roundup on X claims India and the EU signed a free-trade deal covering about two billion people.",
-            "It appears in one low-engagement post and should be read as a claim, not established fact."
+            "Posts say Kyiv-Washington ties are worsening and that Zelensky has accused Trump of siding with Russia.",
+            "A separate note claims Ukraine struck the Crimea bridge again. Both remain unverified claims."
           ],
           "highlightParagraph": 1,
-          "trend": "Single-post claim",
+          "trend": "Volatile",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+              "label": "@nowosti_news24",
+              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
+            },
+            {
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+              "text": "@nowosti_news24",
+              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
+            },
+            {
+              "id": "105-1",
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ]
         },
         {
           "page": 106,
-          "category": "Markets",
-          "headline": "Posts claim stock surge and ECB rate hike",
+          "category": "Tech",
+          "headline": "Record EU TikTok fine claimed online",
           "paragraphs": [
-            "One briefing claims the S&P 500 rose 3.2% and the Nasdaq 4.1%. Another says the ECB hiked rates again.",
-            "Both figures come only from X roundups and are not independently confirmed in this search."
+            "A summary on X says the EU fined TikTok a record 1.91 billion euros over addictive design.",
+            "The figure appears only in social posts and is not verified here."
           ],
           "highlightParagraph": 1,
-          "trend": "Unverified figures",
+          "trend": "Circulating",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             },
             {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@firstpost",
+              "url": "https://x.com/firstpost/status/2133737981756518567"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             },
             {
               "id": "106-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@firstpost",
+              "url": "https://x.com/firstpost/status/2133737981756518567"
             }
           ]
         }
@@ -225,222 +207,204 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-18T06:30:12.816Z",
+      "updatedAt": "2026-12-19T06:28:56.704Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Recurring X claim",
-        "Figures disputed on X",
-        "Low-reach claim",
-        "Wording differs",
-        "Single-post claim",
-        "Unverified figures"
+        "Dominant",
+        "Rising",
+        "Regional",
+        "Contested",
+        "Volatile",
+        "Circulating"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Konflikt",
-          "headline": "X hävdar tankattacker i Hormuz",
+          "category": "USA-politik",
+          "headline": "Kongressen sägs häva Epstein-veto",
           "paragraphs": [
-            "Flera X-briefingar hävdar att iranska styrkor slagit mot tankers i Hormuzsundet och Omanbukten. Ett inlägg nämner minor, ett annat åtta fartyg.",
-            "Kontona kopplar påståendena till en rapporterad USA-blockad. Det är påståenden i sociala medier, inte verifierade rapporter."
+            "Inlägg på X hävdar att kongressen upphävde Trumps veto mot en lag om Epstein-akter, med nästan enhälliga röster.",
+            "Röstsiffrorna kommer från sociala inlägg, inte handlingar kontrollerade här."
           ],
-          "highlightParagraph": 1,
-          "trend": "Recurring X claim",
+          "highlightParagraph": 0,
+          "trend": "Dominant",
           "sources": [
             {
-              "label": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "101-1",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "id": "101-2",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Krig",
-          "headline": "Inlägg: fångbyte och nya sanktioner",
+          "category": "Konflikt",
+          "headline": "Iran sägs ha träffat tankfartyg vid Hormuz",
           "paragraphs": [
-            "X-inlägg hävdar att Moskva och Kiev inlett ett stort fångutbyte med USA och Förenade Arabemiraten som medlare. Siffrorna går från hundratals till över 3 400.",
-            "Samma briefingar säger att angrepp fortsätter och att EU gått vidare med fler Rysslandssanktioner. Detaljerna är overifierade."
+            "Konton på X säger att Iran träffade minst åtta oljetankfartyg i eller nära Hormuzsundet på en dag under ett pågående krig.",
+            "Sjöfartsrisken beskrivs som stigande. Inläggen visar ingen oberoende bekräftelse."
           ],
-          "highlightParagraph": 1,
-          "trend": "Figures disputed on X",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "102-1",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
-            },
-            {
-              "id": "102-2",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politik",
-          "headline": "X: kongressen upphävde Epstein-veto",
+          "category": "Asien",
+          "headline": "Filippinerna: Duterte sägs avsatt",
           "paragraphs": [
-            "Världsbriefingar på X hävdar att USA:s representanthus upphävde Trumps veto mot en Epsteinakt. Ett inlägg anger 415-5.",
-            "Inläggen har mycket låg spridning. Omröstningen är ett påstående på X, inte bekräftat i denna sökning."
+            "Nyhetsinlägg på X säger att senaten avsatte vicepresident Sara Duterte för oförklarad förmögenhet.",
+            "Ett konto säger att hon godtog beslutet. Detaljerna är påståenden på plattformen."
           ],
-          "highlightParagraph": 1,
-          "trend": "Low-reach claim",
+          "highlightParagraph": 0,
+          "trend": "Regional",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "103-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politik",
-          "headline": "X hävdar att senaten avsatte Duterte",
+          "category": "Mellanöstern",
+          "headline": "Bosättarhus på Västbanken sägs godkända",
           "paragraphs": [
-            "Briefingar på X säger att Filippinernas senat fällde eller avsatte vicepresident Sara Duterte.",
-            "Formuleringarna skiljer sig. Inget av inläggen ger bekräftelse."
+            "Ett liveinlägg på X säger att Israels nya regering godkände 3 000 bosättarhus på Västbanken.",
+            "Ingen primär myndighetskälla är länkad i inläggen som visas här."
           ],
-          "highlightParagraph": 1,
-          "trend": "Wording differs",
+          "highlightParagraph": 0,
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "id": "104-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Ekonomi",
-          "headline": "En runda hävdar Indien-EU-avtal",
+          "category": "Europa",
+          "headline": "Påstådd Ukraina-USA-spricka sprids",
           "paragraphs": [
-            "En geopolitisk sammanfattning på X hävdar att Indien och EU skrivit under ett frihandelsavtal för cirka två miljarder människor.",
-            "Det finns i ett enda lågengagerat inlägg och ska läsas som ett påstående, inte som fastställt faktum."
+            "Inlägg säger att banden Kiev-Washington försämras och att Zelenskyj anklagat Trump för att stå på Rysslands sida.",
+            "En separat notis hävdar att Ukraina åter slog mot Krimbron. Båda är obekräftade påståenden."
           ],
           "highlightParagraph": 1,
-          "trend": "Single-post claim",
+          "trend": "Volatile",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+              "label": "@nowosti_news24",
+              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
+            },
+            {
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+              "text": "@nowosti_news24",
+              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
+            },
+            {
+              "id": "105-1",
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ]
         },
         {
           "page": 106,
-          "category": "Marknader",
-          "headline": "Inlägg: börslyft och ECB-höjning",
+          "category": "Teknik",
+          "headline": "Rekordböter mot TikTok hävdas på X",
           "paragraphs": [
-            "En briefing hävdar att S&P 500 steg 3,2 procent och Nasdaq 4,1 procent. En annan säger att ECB höjde räntan igen.",
-            "Båda siffrorna kommer endast från X-sammanfattningar och är inte oberoende bekräftade i denna sökning."
+            "En sammanfattning på X säger att EU bötfällde TikTok med rekordbeloppet 1,91 miljarder euro för beroendeframkallande design.",
+            "Siffran finns bara i sociala inlägg och är inte verifierad här."
           ],
           "highlightParagraph": 1,
-          "trend": "Unverified figures",
+          "trend": "Circulating",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             },
             {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@firstpost",
+              "url": "https://x.com/firstpost/status/2133737981756518567"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             },
             {
               "id": "106-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@firstpost",
+              "url": "https://x.com/firstpost/status/2133737981756518567"
             }
           ]
         }
@@ -448,222 +412,204 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-18T06:30:12.816Z",
+      "updatedAt": "2026-12-19T06:28:56.704Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Recurring X claim",
-        "Figures disputed on X",
-        "Low-reach claim",
-        "Wording differs",
-        "Single-post claim",
-        "Unverified figures"
+        "Dominant",
+        "Rising",
+        "Regional",
+        "Contested",
+        "Volatile",
+        "Circulating"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Konflikt",
-          "headline": "X-Posts: Tankertreffer in Hormus",
+          "category": "US-Politik",
+          "headline": "Kongress soll Epstein-Veto kippen",
           "paragraphs": [
-            "Mehrere X-Briefings behaupten, iranische Kräfte hätten Tanker in der Straße von Hormus und im Golf von Oman getroffen. Eines nennt Minen, ein anderes acht Schiffe.",
-            "Die Konten verknüpfen das mit einer gemeldeten US-Blockade. Es sind Behauptungen in sozialen Medien, keine geprüften Meldungen."
+            "Beiträge auf X behaupten, der Kongress habe Trumps Veto gegen ein Gesetz zu Epstein-Akten aufgehoben, mit fast einstimmigen Stimmen.",
+            "Die Stimmenzahlen stammen aus Social-Media-Posts, nicht aus hier geprüften Akten."
           ],
-          "highlightParagraph": 1,
-          "trend": "Recurring X claim",
+          "highlightParagraph": 0,
+          "trend": "Dominant",
           "sources": [
             {
-              "label": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "101-1",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "id": "101-2",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Krieg",
-          "headline": "Posts: Gefangenentausch und Sanktionen",
+          "category": "Konflikt",
+          "headline": "Iran soll Tanker bei Hormus getroffen haben",
           "paragraphs": [
-            "X-Posts behaupten, Moskau und Kiew hätten einen großen, von den USA und den VAE vermittelten Austausch begonnen. Genannte Zahlen reichen von Hunderten bis über 3.400.",
-            "Dieselben Briefings sagen, Angriffe gingen weiter und die EU habe weitere Russland-Sanktionen vorangetrieben. Details ungeprüft."
+            "Konten auf X sagen, Iran habe an einem Tag mindestens acht Öltanker in oder nahe der Straße von Hormus getroffen, mitten im Krieg.",
+            "Das Schifffahrtsrisiko gilt als steigend. Eine unabhängige Bestätigung fehlt in den Posts."
           ],
-          "highlightParagraph": 1,
-          "trend": "Figures disputed on X",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "102-1",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
-            },
-            {
-              "id": "102-2",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politik",
-          "headline": "X: Haus hob Epstein-Veto auf",
+          "category": "Asien",
+          "headline": "Philippinen: Duterte-Absetzung gemeldet",
           "paragraphs": [
-            "Weltbriefings auf X behaupten, das US-Repräsentantenhaus habe ein Trump-Veto zu einer Epstein-Aktenvorlage aufgehoben. Ein Post nennt 415 zu 5.",
-            "Die Posts haben sehr wenig Reichweite. Die Abstimmung ist eine Behauptung auf X, hier nicht bestätigt."
+            "Nachrichtenposts auf X sagen, der Senat habe Vizepräsidentin Sara Duterte wegen ungeklärten Vermögens abgesetzt.",
+            "Ein Konto sagt, sie habe die Entscheidung akzeptiert. Die Details bleiben Plattformbehauptungen."
           ],
-          "highlightParagraph": 1,
-          "trend": "Low-reach claim",
+          "highlightParagraph": 0,
+          "trend": "Regional",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "103-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politik",
-          "headline": "X: Senat habe Duterte abgesetzt",
+          "category": "Naher Osten",
+          "headline": "Siedlerhäuser im Westjordanland behauptet",
           "paragraphs": [
-            "Briefings auf X sagen, der philippinische Senat habe Vizepräsidentin Sara Duterte verurteilt oder abgesetzt.",
-            "Die Formulierungen weichen ab. Keiner der Posts liefert eine Bestätigung."
+            "Ein Live-Post auf X sagt, Israels neue Regierung habe 3.000 Siedlerwohnungen im Westjordanland genehmigt.",
+            "In den gezeigten Posts ist keine amtliche Primärquelle verlinkt."
           ],
-          "highlightParagraph": 1,
-          "trend": "Wording differs",
+          "highlightParagraph": 0,
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "id": "104-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Wirtschaft",
-          "headline": "Ein Rundbrief: Indien-EU-Pakt",
+          "category": "Europa",
+          "headline": "Ukraine-USA-Riss-Behauptungen auf X",
           "paragraphs": [
-            "Ein Geopolitik-Rundbrief auf X behauptet, Indien und die EU hätten ein Freihandelsabkommen für etwa zwei Milliarden Menschen unterzeichnet.",
-            "Es steht in einem einzigen Post mit wenig Resonanz und ist eine Behauptung, keine belegte Tatsache."
+            "Posts sagen, die Beziehungen Kiew-Washington verschlechterten sich und Selenskyj habe Trump Russland-Nähe vorgeworfen.",
+            "Eine separate Notiz behauptet einen neuen Schlag auf die Krimbrücke. Beides bleibt unbestätigt."
           ],
           "highlightParagraph": 1,
-          "trend": "Single-post claim",
+          "trend": "Volatile",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+              "label": "@nowosti_news24",
+              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
+            },
+            {
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+              "text": "@nowosti_news24",
+              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
+            },
+            {
+              "id": "105-1",
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ]
         },
         {
           "page": 106,
-          "category": "Märkte",
-          "headline": "Posts: Kurssprung und EZB-Zinserhöhung",
+          "category": "Technik",
+          "headline": "Rekordbuße der EU gegen TikTok behauptet",
           "paragraphs": [
-            "Ein Briefing behauptet, der S&P 500 sei um 3,2 Prozent und der Nasdaq um 4,1 Prozent gestiegen. Ein anderes sagt, die EZB habe erneut angehoben.",
-            "Beide Angaben stammen nur aus X-Rundbriefen und sind in dieser Suche nicht unabhängig bestätigt."
+            "Eine Zusammenfassung auf X sagt, die EU habe TikTok mit rekordhohen 1,91 Mrd. Euro wegen süchtig machendem Design belegt.",
+            "Die Zahl steht nur in Social-Media-Posts und ist hier nicht geprüft."
           ],
           "highlightParagraph": 1,
-          "trend": "Unverified figures",
+          "trend": "Circulating",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             },
             {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@firstpost",
+              "url": "https://x.com/firstpost/status/2133737981756518567"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             },
             {
               "id": "106-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@firstpost",
+              "url": "https://x.com/firstpost/status/2133737981756518567"
             }
           ]
         }
@@ -671,222 +617,204 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-18T06:30:12.816Z",
+      "updatedAt": "2026-12-19T06:28:56.704Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Recurring X claim",
-        "Figures disputed on X",
-        "Low-reach claim",
-        "Wording differs",
-        "Single-post claim",
-        "Unverified figures"
+        "Dominant",
+        "Rising",
+        "Regional",
+        "Contested",
+        "Volatile",
+        "Circulating"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Conflicto",
-          "headline": "Posts en X: ataques a buques en Ormuz",
+          "category": "Política EE.UU.",
+          "headline": "Congreso habría anulado veto Epstein",
           "paragraphs": [
-            "Varios resúmenes en X afirman que fuerzas iraníes golpearon petroleros en Ormuz y el golfo de Omán. Uno cita minas; otro, ocho barcos en un día.",
-            "Las cuentas lo vinculan a un supuesto bloqueo de EE. UU. Son afirmaciones en redes, no informes verificados."
+            "Publicaciones en X afirman que el Congreso anuló el veto de Trump a una ley para divulgar archivos de Epstein, con votos casi unánimes.",
+            "Esas cifras salen de posts, no de actas verificadas aquí."
           ],
-          "highlightParagraph": 1,
-          "trend": "Recurring X claim",
+          "highlightParagraph": 0,
+          "trend": "Dominant",
           "sources": [
             {
-              "label": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "101-1",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "id": "101-2",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Guerra",
-          "headline": "Posts: canje de presos y sanciones",
+          "category": "Conflicto",
+          "headline": "Irán habría atacado petroleros cerca de Ormuz",
           "paragraphs": [
-            "Publicaciones en X afirman que Moscú y Kiev iniciaron un gran canje mediado por EE. UU. y Emiratos. Las cifras citadas van de cientos a más de 3.400.",
-            "Los mismos resúmenes dicen que los ataques siguen y que la UE avanzó nuevas sanciones a Rusia. Los detalles no están verificados."
+            "Cuentas en X dicen que Irán golpeó al menos ocho petroleros en o cerca del estrecho de Ormuz en un día, en plena guerra.",
+            "El riesgo marítimo se describe al alza. Los posts no muestran confirmación independiente."
           ],
-          "highlightParagraph": 1,
-          "trend": "Figures disputed on X",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "102-1",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
-            },
-            {
-              "id": "102-2",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Política",
-          "headline": "X: la Cámara anuló el veto Epstein",
+          "category": "Asia",
+          "headline": "Filipinas: reportan destitución de Duterte",
           "paragraphs": [
-            "Resúmenes en X afirman que la Cámara de EE. UU. anuló un veto de Trump a un proyecto sobre archivos Epstein. Uno cita 415-5.",
-            "Esas publicaciones tienen muy poco alcance. La votación es una afirmación en X, no confirmada en esta búsqueda."
+            "Posts de noticias en X dicen que el Senado destituyó a la vicepresidenta Sara Duterte por riqueza no explicada.",
+            "Una cuenta dice que aceptó la decisión. Los detalles son afirmaciones de la plataforma."
           ],
-          "highlightParagraph": 1,
-          "trend": "Low-reach claim",
+          "highlightParagraph": 0,
+          "trend": "Regional",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "103-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Política",
-          "headline": "X afirma que el Senado apartó a Duterte",
+          "category": "Oriente Medio",
+          "headline": "Se afirma aval a casas de colonos",
           "paragraphs": [
-            "Resúmenes en X dicen que el Senado filipino condenó o destituyó a la vicepresidenta Sara Duterte.",
-            "El lenguaje no coincide. Ninguna publicación aporta corroboración."
+            "Un post en directo en X dice que el nuevo gobierno de Israel aprobó 3.000 viviendas de colonos en Cisjordania.",
+            "En los posts mostrados no hay fuente oficial primaria."
           ],
-          "highlightParagraph": 1,
-          "trend": "Wording differs",
+          "highlightParagraph": 0,
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "id": "104-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Economía",
-          "headline": "Un resumen afirma pacto India-UE",
+          "category": "Europa",
+          "headline": "Se difunde un supuesto roce Ucrania-EE.UU.",
           "paragraphs": [
-            "Un resumen geopolítico en X afirma que India y la UE firmaron un acuerdo de libre comercio para unos dos mil millones de personas.",
-            "Aparece en una sola publicación de bajo alcance y debe leerse como afirmación, no como hecho establecido."
+            "Posts dicen que los lazos Kiev-Washington empeoran y que Zelenski acusó a Trump de alinearse con Rusia.",
+            "Otra nota afirma un nuevo ataque al puente de Crimea. Ambas siguen sin verificar."
           ],
           "highlightParagraph": 1,
-          "trend": "Single-post claim",
+          "trend": "Volatile",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+              "label": "@nowosti_news24",
+              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
+            },
+            {
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+              "text": "@nowosti_news24",
+              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
+            },
+            {
+              "id": "105-1",
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ]
         },
         {
           "page": 106,
-          "category": "Mercados",
-          "headline": "Posts: alza bursátil y subida del BCE",
+          "category": "Tecnología",
+          "headline": "Se afirma multa récord de la UE a TikTok",
           "paragraphs": [
-            "Un resumen afirma que el S&P 500 subió un 3,2 % y el Nasdaq un 4,1 %. Otro dice que el BCE volvió a subir tipos.",
-            "Ambas cifras solo aparecen en resúmenes de X y no están confirmadas de forma independiente en esta búsqueda."
+            "Un resumen en X dice que la UE multó a TikTok con un récord de 1.910 millones de euros por diseño adictivo.",
+            "La cifra solo aparece en posts y no está verificada aquí."
           ],
           "highlightParagraph": 1,
-          "trend": "Unverified figures",
+          "trend": "Circulating",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             },
             {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@firstpost",
+              "url": "https://x.com/firstpost/status/2133737981756518567"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             },
             {
               "id": "106-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@firstpost",
+              "url": "https://x.com/firstpost/status/2133737981756518567"
             }
           ]
         }
@@ -894,222 +822,204 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-18T06:30:12.816Z",
+      "updatedAt": "2026-12-19T06:28:56.704Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Recurring X claim",
-        "Figures disputed on X",
-        "Low-reach claim",
-        "Wording differs",
-        "Single-post claim",
-        "Unverified figures"
+        "Dominant",
+        "Rising",
+        "Regional",
+        "Contested",
+        "Volatile",
+        "Circulating"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Conflit",
-          "headline": "Posts X: frappes de pétroliers à Ormuz",
+          "category": "Politique US",
+          "headline": "Congrès dit avoir cassé le veto Epstein",
           "paragraphs": [
-            "Plusieurs briefs sur X affirment que des forces iraniennes ont frappé des pétroliers à Ormuz et dans le golfe d'Oman. L'un cite des mines, un autre huit navires.",
-            "Les comptes relient cela à un blocus américain rapporté. Ce sont des affirmations sur les réseaux, pas des informations vérifiées."
+            "Des posts sur X affirment que le Congrès a annulé le veto de Trump sur une loi de publication des dossiers Epstein, avec des votes quasi unanimes.",
+            "Ces chiffres viennent de posts, pas de registres vérifiés ici."
           ],
-          "highlightParagraph": 1,
-          "trend": "Recurring X claim",
+          "highlightParagraph": 0,
+          "trend": "Dominant",
           "sources": [
             {
-              "label": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "101-1",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "id": "101-2",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Guerre",
-          "headline": "Posts: échange de prisonniers, sanctions",
+          "category": "Conflit",
+          "headline": "Iran dit avoir frappé des pétroliers à Ormuz",
           "paragraphs": [
-            "Des posts X affirment que Moscou et Kiev ont lancé un vaste échange médié par les États-Unis et les EAU. Les totaux cités vont de centaines à plus de 3 400.",
-            "Les mêmes briefs disent que les frappes continuent et que l'UE a avancé de nouvelles sanctions contre la Russie. Détails non vérifiés."
+            "Des comptes sur X disent que l'Iran a frappé au moins huit pétroliers dans ou près du détroit d'Ormuz en un jour, pendant la guerre.",
+            "Le risque maritime est décrit comme en hausse. Ces posts n'apportent pas de confirmation indépendante."
           ],
-          "highlightParagraph": 1,
-          "trend": "Figures disputed on X",
+          "highlightParagraph": 0,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@DrAnwarMayo3",
-              "url": "https://x.com/DrAnwarMayo3/status/2133474360245784973"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "102-1",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
-            },
-            {
-              "id": "102-2",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politique",
-          "headline": "X: la Chambre aurait levé un veto Epstein",
+          "category": "Asie",
+          "headline": "Philippines: destitution de Duterte rapportée",
           "paragraphs": [
-            "Des briefs sur X affirment que la Chambre américaine a annulé un veto de Trump sur un texte lié aux dossiers Epstein. L'un cite 415-5.",
-            "Ces posts ont très peu de portée. Le vote est une affirmation sur X, non confirmée dans cette recherche."
+            "Des posts d'actu sur X disent que le Sénat a destitué la vice-présidente Sara Duterte pour fortune inexpliquée.",
+            "Un compte dit qu'elle a accepté la décision. Les détails restent des affirmations sur la plateforme."
           ],
-          "highlightParagraph": 1,
-          "trend": "Low-reach claim",
+          "highlightParagraph": 0,
+          "trend": "Regional",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             },
             {
               "id": "103-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politique",
-          "headline": "X affirme: le Sénat a écarté Duterte",
+          "category": "Moyen-Orient",
+          "headline": "Logements de colons en Cisjordanie allégués",
           "paragraphs": [
-            "Des briefs sur X disent que le Sénat philippin a condamné ou destitué la vice-présidente Sara Duterte.",
-            "Les formulations diffèrent. Aucun post n'apporte de confirmation."
+            "Un post en direct sur X dit que le nouveau gouvernement israélien a approuvé 3 000 logements de colons en Cisjordanie.",
+            "Aucune source gouvernementale primaire n'est liée dans les posts montrés ici."
           ],
-          "highlightParagraph": 1,
-          "trend": "Wording differs",
+          "highlightParagraph": 0,
+          "trend": "Contested",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
-            },
-            {
-              "id": "104-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@vizoanews",
+              "url": "https://x.com/vizoanews/status/2133913436547387650"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Économie",
-          "headline": "Un tour affirme un pacte Inde-UE",
+          "category": "Europe",
+          "headline": "Rupture Ukraine-USA alléguée sur X",
           "paragraphs": [
-            "Un tour d'horizon sur X affirme que l'Inde et l'UE ont signé un accord de libre-échange pour environ deux milliards de personnes.",
-            "Il figure dans un seul post à faible portée et doit être lu comme une affirmation, pas comme un fait établi."
+            "Des posts disent que les liens Kiev-Washington se dégradent et que Zelensky a accusé Trump de pencher pour la Russie.",
+            "Une note séparée affirme une nouvelle frappe sur le pont de Crimée. Les deux restent non vérifiées."
           ],
           "highlightParagraph": 1,
-          "trend": "Single-post claim",
+          "trend": "Volatile",
           "sources": [
             {
-              "label": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+              "label": "@nowosti_news24",
+              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
+            },
+            {
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@laxmilalmnr",
-              "url": "https://x.com/laxmilalmnr/status/2133469155479240826"
+              "text": "@nowosti_news24",
+              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
+            },
+            {
+              "id": "105-1",
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133864739008655726"
             }
           ]
         },
         {
           "page": 106,
-          "category": "Marchés",
-          "headline": "Posts: hausse boursière et relèvement BCE",
+          "category": "Tech",
+          "headline": "Amende record de l'UE contre TikTok alléguée",
           "paragraphs": [
-            "Un brief affirme que le S&P 500 a gagné 3,2 % et le Nasdaq 4,1 %. Un autre dit que la BCE a de nouveau relevé ses taux.",
-            "Les deux chiffres viennent seulement de résumés sur X et ne sont pas confirmés indépendamment dans cette recherche."
+            "Un résumé sur X dit que l'UE a infligé à TikTok une amende record de 1,91 milliard d'euros pour un design addictif.",
+            "Le chiffre n'apparaît que dans des posts et n'est pas vérifié ici."
           ],
           "highlightParagraph": 1,
-          "trend": "Unverified figures",
+          "trend": "Circulating",
           "sources": [
             {
-              "label": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "label": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             },
             {
-              "label": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "label": "@firstpost",
+              "url": "https://x.com/firstpost/status/2133737981756518567"
             }
           ],
           "sourcePosts": [
             {
               "id": "106-0",
-              "text": "@kylas610",
-              "url": "https://x.com/kylas610/status/2133699491106562200"
+              "text": "@grok",
+              "url": "https://x.com/grok/status/2133879703370887539"
             },
             {
               "id": "106-1",
-              "text": "@dailygeobrief",
-              "url": "https://x.com/dailygeobrief/status/2133630180115554383"
+              "text": "@firstpost",
+              "url": "https://x.com/firstpost/status/2133737981756518567"
             }
           ]
         }
