@@ -1,205 +1,110 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-19T06:28:56.704Z",
+      "updatedAt": "2026-12-20T06:30:34.501Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Dominant",
-        "Rising",
-        "Regional",
-        "Contested",
-        "Volatile",
-        "Circulating"
+        "Opposition queries",
+        "Endorsement claim",
+        "Court report",
+        "Sideline speculation"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "US Politics",
-          "headline": "Congress said to override Epstein veto",
+          "category": "Politics",
+          "headline": "Gachagua questions Ruto on Odinga",
           "paragraphs": [
-            "X posts claim Congress overrode Trump's veto of a bill to release Epstein-related files, citing near-unanimous votes.",
-            "Those vote figures come from social posts, not records checked here."
+            "Gachagua listed questions for Ruto ahead of a Luo Nyanza visit.",
+            "Topics cover an Odinga death inquest, party moves and projects. These are questions and claims, not established facts."
           ],
-          "highlightParagraph": 0,
-          "trend": "Dominant",
+          "highlightParagraph": 1,
+          "trend": "Opposition queries",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "label": "X post by @rigathi",
+              "url": "https://x.com/rigathi/status/2134529475572383851"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "101-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "text": "X post by @rigathi",
+              "url": "https://x.com/rigathi/status/2134529475572383851"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Conflict",
-          "headline": "Iran tanker strikes claimed near Hormuz",
+          "category": "Politics",
+          "headline": "Fuentes said to endorse McEntee",
           "paragraphs": [
-            "Accounts on X say Iran hit at least eight oil tankers in or near the Strait of Hormuz in one day amid an ongoing war.",
-            "Shipping risk is described as rising. These posts do not show independent confirmation."
+            "A post claims Nick Fuentes endorsed John McEntee as a 2028 dark-horse candidate on stage.",
+            "This is an unverified claim from the account and is not confirmed."
           ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
+          "highlightParagraph": 1,
+          "trend": "Endorsement claim",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
+              "label": "X post by @xclipsonly",
+              "url": "https://x.com/xclipsonly/status/2134527624856895600"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "102-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
+              "text": "X post by @xclipsonly",
+              "url": "https://x.com/xclipsonly/status/2134527624856895600"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Asia",
-          "headline": "Philippines: VP Duterte ouster reported",
+          "category": "Law",
+          "headline": "Madras HC orders in TN case",
           "paragraphs": [
-            "X news posts say the Philippine Senate removed Vice President Sara Duterte over unexplained wealth.",
-            "One account says she accepted the decision. Treat the details as platform claims."
+            "Sun News reports the Madras High Court issued successive orders to the Tamil Nadu government.",
+            "The orders concern the Saattai Duraimurugan case. Details are not given in the post."
           ],
-          "highlightParagraph": 0,
-          "trend": "Regional",
+          "highlightParagraph": 1,
+          "trend": "Court report",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "label": "X post by @sunnewstamil",
+              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "103-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "text": "X post by @sunnewstamil",
+              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Middle East",
-          "headline": "West Bank settler homes approval claimed",
+          "category": "Sports",
+          "headline": "Speculation on Bills sideline move",
           "paragraphs": [
-            "A live news post on X says Israel's new government approved 3,000 settler homes in the West Bank.",
-            "No primary government source is linked in the posts shown here."
+            "Commentators speculated the Buffalo Bills avoided getting James Cook the ball.",
+            "They linked the move to possible contract incentives. This remains speculation only."
           ],
-          "highlightParagraph": 0,
-          "trend": "Contested",
+          "highlightParagraph": 1,
+          "trend": "Sideline speculation",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
+              "label": "X post by @Thechat101",
+              "url": "https://x.com/Thechat101/status/2134526370336194689"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Europe",
-          "headline": "Ukraine-US rift claims spread on X",
-          "paragraphs": [
-            "Posts say Kyiv-Washington ties are worsening and that Zelensky has accused Trump of siding with Russia.",
-            "A separate note claims Ukraine struck the Crimea bridge again. Both remain unverified claims."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Volatile",
-          "sources": [
-            {
-              "label": "@nowosti_news24",
-              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@nowosti_news24",
-              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
-            },
-            {
-              "id": "105-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Tech",
-          "headline": "Record EU TikTok fine claimed online",
-          "paragraphs": [
-            "A summary on X says the EU fined TikTok a record 1.91 billion euros over addictive design.",
-            "The figure appears only in social posts and is not verified here."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Circulating",
-          "sources": [
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
-            },
-            {
-              "label": "@firstpost",
-              "url": "https://x.com/firstpost/status/2133737981756518567"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
-            },
-            {
-              "id": "106-1",
-              "text": "@firstpost",
-              "url": "https://x.com/firstpost/status/2133737981756518567"
+              "text": "X post by @Thechat101",
+              "url": "https://x.com/Thechat101/status/2134526370336194689"
             }
           ]
         }
@@ -207,204 +112,109 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-19T06:28:56.704Z",
+      "updatedAt": "2026-12-20T06:30:34.501Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Dominant",
-        "Rising",
-        "Regional",
-        "Contested",
-        "Volatile",
-        "Circulating"
+        "Opposition queries",
+        "Endorsement claim",
+        "Court report",
+        "Sideline speculation"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "USA-politik",
-          "headline": "Kongressen sägs häva Epstein-veto",
+          "category": "Politik",
+          "headline": "Gachagua frågar Ruto om Odinga",
           "paragraphs": [
-            "Inlägg på X hävdar att kongressen upphävde Trumps veto mot en lag om Epstein-akter, med nästan enhälliga röster.",
-            "Röstsiffrorna kommer från sociala inlägg, inte handlingar kontrollerade här."
+            "Gachagua listade frågor till Ruto inför ett Luo Nyanza-besök.",
+            "Ämnen täcker utredning av Odingas död, partiflytt och projekt. Detta är frågor och påståenden, inte fastställda fakta."
           ],
-          "highlightParagraph": 0,
-          "trend": "Dominant",
+          "highlightParagraph": 1,
+          "trend": "Opposition queries",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "label": "X post by @rigathi",
+              "url": "https://x.com/rigathi/status/2134529475572383851"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "101-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "text": "X post by @rigathi",
+              "url": "https://x.com/rigathi/status/2134529475572383851"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Konflikt",
-          "headline": "Iran sägs ha träffat tankfartyg vid Hormuz",
+          "category": "Politik",
+          "headline": "Fuentes sägs stödja McEntee",
           "paragraphs": [
-            "Konton på X säger att Iran träffade minst åtta oljetankfartyg i eller nära Hormuzsundet på en dag under ett pågående krig.",
-            "Sjöfartsrisken beskrivs som stigande. Inläggen visar ingen oberoende bekräftelse."
+            "Ett inlägg hävdar att Nick Fuentes stödde John McEntee som 2028-kandidat på scen.",
+            "Detta är ett overifierat påstående från kontot och är inte bekräftat."
           ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
+          "highlightParagraph": 1,
+          "trend": "Endorsement claim",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
+              "label": "X post by @xclipsonly",
+              "url": "https://x.com/xclipsonly/status/2134527624856895600"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "102-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
+              "text": "X post by @xclipsonly",
+              "url": "https://x.com/xclipsonly/status/2134527624856895600"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Asien",
-          "headline": "Filippinerna: Duterte sägs avsatt",
+          "category": "Lag",
+          "headline": "Madras HC ger order i TN-fall",
           "paragraphs": [
-            "Nyhetsinlägg på X säger att senaten avsatte vicepresident Sara Duterte för oförklarad förmögenhet.",
-            "Ett konto säger att hon godtog beslutet. Detaljerna är påståenden på plattformen."
+            "Sun News rapporterar att Madras High Court utfärdade successiva order till Tamil Nadus regering.",
+            "Orderna gäller Saattai Duraimurugan-fallet. Detaljer ges inte i inlägget."
           ],
-          "highlightParagraph": 0,
-          "trend": "Regional",
+          "highlightParagraph": 1,
+          "trend": "Court report",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "label": "X post by @sunnewstamil",
+              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "103-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "text": "X post by @sunnewstamil",
+              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Mellanöstern",
-          "headline": "Bosättarhus på Västbanken sägs godkända",
+          "category": "Sport",
+          "headline": "Spekulation om Bills sidlinje",
           "paragraphs": [
-            "Ett liveinlägg på X säger att Israels nya regering godkände 3 000 bosättarhus på Västbanken.",
-            "Ingen primär myndighetskälla är länkad i inläggen som visas här."
+            "Kommentatorer spekulerade att Buffalo Bills undvek att ge James Cook bollen.",
+            "De kopplade draget till möjliga kontraktsincitament. Detta förblir endast spekulation."
           ],
-          "highlightParagraph": 0,
-          "trend": "Contested",
+          "highlightParagraph": 1,
+          "trend": "Sideline speculation",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
+              "label": "X post by @Thechat101",
+              "url": "https://x.com/Thechat101/status/2134526370336194689"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Europa",
-          "headline": "Påstådd Ukraina-USA-spricka sprids",
-          "paragraphs": [
-            "Inlägg säger att banden Kiev-Washington försämras och att Zelenskyj anklagat Trump för att stå på Rysslands sida.",
-            "En separat notis hävdar att Ukraina åter slog mot Krimbron. Båda är obekräftade påståenden."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Volatile",
-          "sources": [
-            {
-              "label": "@nowosti_news24",
-              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@nowosti_news24",
-              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
-            },
-            {
-              "id": "105-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Teknik",
-          "headline": "Rekordböter mot TikTok hävdas på X",
-          "paragraphs": [
-            "En sammanfattning på X säger att EU bötfällde TikTok med rekordbeloppet 1,91 miljarder euro för beroendeframkallande design.",
-            "Siffran finns bara i sociala inlägg och är inte verifierad här."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Circulating",
-          "sources": [
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
-            },
-            {
-              "label": "@firstpost",
-              "url": "https://x.com/firstpost/status/2133737981756518567"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
-            },
-            {
-              "id": "106-1",
-              "text": "@firstpost",
-              "url": "https://x.com/firstpost/status/2133737981756518567"
+              "text": "X post by @Thechat101",
+              "url": "https://x.com/Thechat101/status/2134526370336194689"
             }
           ]
         }
@@ -412,204 +222,109 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-19T06:28:56.704Z",
+      "updatedAt": "2026-12-20T06:30:34.501Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Dominant",
-        "Rising",
-        "Regional",
-        "Contested",
-        "Volatile",
-        "Circulating"
+        "Opposition queries",
+        "Endorsement claim",
+        "Court report",
+        "Sideline speculation"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "US-Politik",
-          "headline": "Kongress soll Epstein-Veto kippen",
+          "category": "Politik",
+          "headline": "Gachagua fragt Ruto zu Odinga",
           "paragraphs": [
-            "Beiträge auf X behaupten, der Kongress habe Trumps Veto gegen ein Gesetz zu Epstein-Akten aufgehoben, mit fast einstimmigen Stimmen.",
-            "Die Stimmenzahlen stammen aus Social-Media-Posts, nicht aus hier geprüften Akten."
+            "Gachagua listete Fragen an Ruto vor einem Luo-Nyanza-Besuch.",
+            "Themen umfassen Untersuchung von Odingas Tod, Parteizüge und Projekte. Das sind Fragen und Behauptungen, keine feststehenden Fakten."
           ],
-          "highlightParagraph": 0,
-          "trend": "Dominant",
+          "highlightParagraph": 1,
+          "trend": "Opposition queries",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "label": "X post by @rigathi",
+              "url": "https://x.com/rigathi/status/2134529475572383851"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "101-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "text": "X post by @rigathi",
+              "url": "https://x.com/rigathi/status/2134529475572383851"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Konflikt",
-          "headline": "Iran soll Tanker bei Hormus getroffen haben",
+          "category": "Politik",
+          "headline": "Fuentes soll McEntee unterstützen",
           "paragraphs": [
-            "Konten auf X sagen, Iran habe an einem Tag mindestens acht Öltanker in oder nahe der Straße von Hormus getroffen, mitten im Krieg.",
-            "Das Schifffahrtsrisiko gilt als steigend. Eine unabhängige Bestätigung fehlt in den Posts."
+            "Ein Beitrag behauptet, Nick Fuentes habe John McEntee als 2028-Kandidaten auf der Bühne unterstützt.",
+            "Das ist eine unbestätigte Behauptung des Kontos und nicht bestätigt."
           ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
+          "highlightParagraph": 1,
+          "trend": "Endorsement claim",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
+              "label": "X post by @xclipsonly",
+              "url": "https://x.com/xclipsonly/status/2134527624856895600"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "102-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
+              "text": "X post by @xclipsonly",
+              "url": "https://x.com/xclipsonly/status/2134527624856895600"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Asien",
-          "headline": "Philippinen: Duterte-Absetzung gemeldet",
+          "category": "Recht",
+          "headline": "Madras HC erlässt Anordnungen",
           "paragraphs": [
-            "Nachrichtenposts auf X sagen, der Senat habe Vizepräsidentin Sara Duterte wegen ungeklärten Vermögens abgesetzt.",
-            "Ein Konto sagt, sie habe die Entscheidung akzeptiert. Die Details bleiben Plattformbehauptungen."
+            "Sun News berichtet, das Madras High Court habe der Regierung von Tamil Nadu aufeinanderfolgende Anordnungen erteilt.",
+            "Die Anordnungen betreffen den Fall Saattai Duraimurugan. Details stehen nicht im Beitrag."
           ],
-          "highlightParagraph": 0,
-          "trend": "Regional",
+          "highlightParagraph": 1,
+          "trend": "Court report",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "label": "X post by @sunnewstamil",
+              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "103-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "text": "X post by @sunnewstamil",
+              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Naher Osten",
-          "headline": "Siedlerhäuser im Westjordanland behauptet",
+          "category": "Sport",
+          "headline": "Spekulation über Bills-Zug",
           "paragraphs": [
-            "Ein Live-Post auf X sagt, Israels neue Regierung habe 3.000 Siedlerwohnungen im Westjordanland genehmigt.",
-            "In den gezeigten Posts ist keine amtliche Primärquelle verlinkt."
+            "Kommentatoren spekulierten, die Buffalo Bills hätten James Cook den Ball vorenthalten.",
+            "Sie verknüpften den Zug mit möglichen Vertragsanreizen. Das bleibt nur Spekulation."
           ],
-          "highlightParagraph": 0,
-          "trend": "Contested",
+          "highlightParagraph": 1,
+          "trend": "Sideline speculation",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
+              "label": "X post by @Thechat101",
+              "url": "https://x.com/Thechat101/status/2134526370336194689"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Europa",
-          "headline": "Ukraine-USA-Riss-Behauptungen auf X",
-          "paragraphs": [
-            "Posts sagen, die Beziehungen Kiew-Washington verschlechterten sich und Selenskyj habe Trump Russland-Nähe vorgeworfen.",
-            "Eine separate Notiz behauptet einen neuen Schlag auf die Krimbrücke. Beides bleibt unbestätigt."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Volatile",
-          "sources": [
-            {
-              "label": "@nowosti_news24",
-              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@nowosti_news24",
-              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
-            },
-            {
-              "id": "105-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Technik",
-          "headline": "Rekordbuße der EU gegen TikTok behauptet",
-          "paragraphs": [
-            "Eine Zusammenfassung auf X sagt, die EU habe TikTok mit rekordhohen 1,91 Mrd. Euro wegen süchtig machendem Design belegt.",
-            "Die Zahl steht nur in Social-Media-Posts und ist hier nicht geprüft."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Circulating",
-          "sources": [
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
-            },
-            {
-              "label": "@firstpost",
-              "url": "https://x.com/firstpost/status/2133737981756518567"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
-            },
-            {
-              "id": "106-1",
-              "text": "@firstpost",
-              "url": "https://x.com/firstpost/status/2133737981756518567"
+              "text": "X post by @Thechat101",
+              "url": "https://x.com/Thechat101/status/2134526370336194689"
             }
           ]
         }
@@ -617,204 +332,109 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-19T06:28:56.704Z",
+      "updatedAt": "2026-12-20T06:30:34.501Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Dominant",
-        "Rising",
-        "Regional",
-        "Contested",
-        "Volatile",
-        "Circulating"
+        "Opposition queries",
+        "Endorsement claim",
+        "Court report",
+        "Sideline speculation"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Política EE.UU.",
-          "headline": "Congreso habría anulado veto Epstein",
+          "category": "Política",
+          "headline": "Gachagua cuestiona a Ruto sobre Odinga",
           "paragraphs": [
-            "Publicaciones en X afirman que el Congreso anuló el veto de Trump a una ley para divulgar archivos de Epstein, con votos casi unánimes.",
-            "Esas cifras salen de posts, no de actas verificadas aquí."
+            "Gachagua listó preguntas a Ruto antes de una visita a Luo Nyanza.",
+            "Los temas cubren una investigación de la muerte de Odinga, movimientos del partido y proyectos. Son preguntas y afirmaciones, no hechos establecidos."
           ],
-          "highlightParagraph": 0,
-          "trend": "Dominant",
+          "highlightParagraph": 1,
+          "trend": "Opposition queries",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "label": "X post by @rigathi",
+              "url": "https://x.com/rigathi/status/2134529475572383851"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "101-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "text": "X post by @rigathi",
+              "url": "https://x.com/rigathi/status/2134529475572383851"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Conflicto",
-          "headline": "Irán habría atacado petroleros cerca de Ormuz",
+          "category": "Política",
+          "headline": "Fuentes dice respaldar a McEntee",
           "paragraphs": [
-            "Cuentas en X dicen que Irán golpeó al menos ocho petroleros en o cerca del estrecho de Ormuz en un día, en plena guerra.",
-            "El riesgo marítimo se describe al alza. Los posts no muestran confirmación independiente."
+            "Una publicación afirma que Nick Fuentes respaldó a John McEntee como candidato de 2028 en el escenario.",
+            "Es una afirmación no verificada de la cuenta y no está confirmada."
           ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
+          "highlightParagraph": 1,
+          "trend": "Endorsement claim",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
+              "label": "X post by @xclipsonly",
+              "url": "https://x.com/xclipsonly/status/2134527624856895600"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "102-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
+              "text": "X post by @xclipsonly",
+              "url": "https://x.com/xclipsonly/status/2134527624856895600"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Asia",
-          "headline": "Filipinas: reportan destitución de Duterte",
+          "category": "Ley",
+          "headline": "HC de Madrás ordena en caso TN",
           "paragraphs": [
-            "Posts de noticias en X dicen que el Senado destituyó a la vicepresidenta Sara Duterte por riqueza no explicada.",
-            "Una cuenta dice que aceptó la decisión. Los detalles son afirmaciones de la plataforma."
+            "Sun News informa que el Tribunal Superior de Madrás emitió órdenes sucesivas al gobierno de Tamil Nadu.",
+            "Las órdenes conciernen el caso Saattai Duraimurugan. Los detalles no figuran en el post."
           ],
-          "highlightParagraph": 0,
-          "trend": "Regional",
+          "highlightParagraph": 1,
+          "trend": "Court report",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "label": "X post by @sunnewstamil",
+              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "103-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "text": "X post by @sunnewstamil",
+              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Oriente Medio",
-          "headline": "Se afirma aval a casas de colonos",
+          "category": "Deportes",
+          "headline": "Especulación sobre acción de Bills",
           "paragraphs": [
-            "Un post en directo en X dice que el nuevo gobierno de Israel aprobó 3.000 viviendas de colonos en Cisjordania.",
-            "En los posts mostrados no hay fuente oficial primaria."
+            "Comentaristas especularon que los Buffalo Bills evitaron dar el balón a James Cook.",
+            "Vincularon el movimiento a posibles incentivos de contrato. Sigue siendo solo especulación."
           ],
-          "highlightParagraph": 0,
-          "trend": "Contested",
+          "highlightParagraph": 1,
+          "trend": "Sideline speculation",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
+              "label": "X post by @Thechat101",
+              "url": "https://x.com/Thechat101/status/2134526370336194689"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Europa",
-          "headline": "Se difunde un supuesto roce Ucrania-EE.UU.",
-          "paragraphs": [
-            "Posts dicen que los lazos Kiev-Washington empeoran y que Zelenski acusó a Trump de alinearse con Rusia.",
-            "Otra nota afirma un nuevo ataque al puente de Crimea. Ambas siguen sin verificar."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Volatile",
-          "sources": [
-            {
-              "label": "@nowosti_news24",
-              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@nowosti_news24",
-              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
-            },
-            {
-              "id": "105-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Tecnología",
-          "headline": "Se afirma multa récord de la UE a TikTok",
-          "paragraphs": [
-            "Un resumen en X dice que la UE multó a TikTok con un récord de 1.910 millones de euros por diseño adictivo.",
-            "La cifra solo aparece en posts y no está verificada aquí."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Circulating",
-          "sources": [
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
-            },
-            {
-              "label": "@firstpost",
-              "url": "https://x.com/firstpost/status/2133737981756518567"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
-            },
-            {
-              "id": "106-1",
-              "text": "@firstpost",
-              "url": "https://x.com/firstpost/status/2133737981756518567"
+              "text": "X post by @Thechat101",
+              "url": "https://x.com/Thechat101/status/2134526370336194689"
             }
           ]
         }
@@ -822,204 +442,109 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-19T06:28:56.704Z",
+      "updatedAt": "2026-12-20T06:30:34.501Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Dominant",
-        "Rising",
-        "Regional",
-        "Contested",
-        "Volatile",
-        "Circulating"
+        "Opposition queries",
+        "Endorsement claim",
+        "Court report",
+        "Sideline speculation"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politique US",
-          "headline": "Congrès dit avoir cassé le veto Epstein",
+          "category": "Politique",
+          "headline": "Gachagua interroge Ruto sur Odinga",
           "paragraphs": [
-            "Des posts sur X affirment que le Congrès a annulé le veto de Trump sur une loi de publication des dossiers Epstein, avec des votes quasi unanimes.",
-            "Ces chiffres viennent de posts, pas de registres vérifiés ici."
+            "Gachagua a listé des questions à Ruto avant une visite au Luo Nyanza.",
+            "Les sujets couvrent une enquête sur la mort d'Odinga, des mouvements de parti et des projets. Ce sont des questions et des affirmations, pas des faits établis."
           ],
-          "highlightParagraph": 0,
-          "trend": "Dominant",
+          "highlightParagraph": 1,
+          "trend": "Opposition queries",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "label": "X post by @rigathi",
+              "url": "https://x.com/rigathi/status/2134529475572383851"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "101-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "text": "X post by @rigathi",
+              "url": "https://x.com/rigathi/status/2134529475572383851"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Conflit",
-          "headline": "Iran dit avoir frappé des pétroliers à Ormuz",
+          "category": "Politique",
+          "headline": "Fuentes aurait soutenu McEntee",
           "paragraphs": [
-            "Des comptes sur X disent que l'Iran a frappé au moins huit pétroliers dans ou près du détroit d'Ormuz en un jour, pendant la guerre.",
-            "Le risque maritime est décrit comme en hausse. Ces posts n'apportent pas de confirmation indépendante."
+            "Un post affirme que Nick Fuentes a soutenu John McEntee comme candidat 2028 sur scène.",
+            "C'est une affirmation non vérifiée du compte et elle n'est pas confirmée."
           ],
-          "highlightParagraph": 0,
-          "trend": "Rising",
+          "highlightParagraph": 1,
+          "trend": "Endorsement claim",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
+              "label": "X post by @xclipsonly",
+              "url": "https://x.com/xclipsonly/status/2134527624856895600"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "102-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
+              "text": "X post by @xclipsonly",
+              "url": "https://x.com/xclipsonly/status/2134527624856895600"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Asie",
-          "headline": "Philippines: destitution de Duterte rapportée",
+          "category": "Droit",
+          "headline": "HC de Madras ordonne dans affaire",
           "paragraphs": [
-            "Des posts d'actu sur X disent que le Sénat a destitué la vice-présidente Sara Duterte pour fortune inexpliquée.",
-            "Un compte dit qu'elle a accepté la décision. Les détails restent des affirmations sur la plateforme."
+            "Sun News rapporte que la Haute Cour de Madras a émis des ordres successifs au gouvernement du Tamil Nadu.",
+            "Les ordres concernent l'affaire Saattai Duraimurugan. Les détails ne figurent pas dans le post."
           ],
-          "highlightParagraph": 0,
-          "trend": "Regional",
+          "highlightParagraph": 1,
+          "trend": "Court report",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "label": "X post by @sunnewstamil",
+              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            },
-            {
-              "id": "103-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
+              "text": "X post by @sunnewstamil",
+              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Moyen-Orient",
-          "headline": "Logements de colons en Cisjordanie allégués",
+          "category": "Sport",
+          "headline": "Spéculation sur geste des Bills",
           "paragraphs": [
-            "Un post en direct sur X dit que le nouveau gouvernement israélien a approuvé 3 000 logements de colons en Cisjordanie.",
-            "Aucune source gouvernementale primaire n'est liée dans les posts montrés ici."
+            "Des commentateurs ont spéculé que les Buffalo Bills ont évité de donner le ballon à James Cook.",
+            "Ils ont lié le geste à de possibles incitations contractuelles. Cela reste de la spéculation."
           ],
-          "highlightParagraph": 0,
-          "trend": "Contested",
+          "highlightParagraph": 1,
+          "trend": "Sideline speculation",
           "sources": [
             {
-              "label": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
+              "label": "X post by @Thechat101",
+              "url": "https://x.com/Thechat101/status/2134526370336194689"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@vizoanews",
-              "url": "https://x.com/vizoanews/status/2133913436547387650"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Europe",
-          "headline": "Rupture Ukraine-USA alléguée sur X",
-          "paragraphs": [
-            "Des posts disent que les liens Kiev-Washington se dégradent et que Zelensky a accusé Trump de pencher pour la Russie.",
-            "Une note séparée affirme une nouvelle frappe sur le pont de Crimée. Les deux restent non vérifiées."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Volatile",
-          "sources": [
-            {
-              "label": "@nowosti_news24",
-              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
-            },
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "@nowosti_news24",
-              "url": "https://x.com/nowosti_news24/status/2133829018633793747"
-            },
-            {
-              "id": "105-1",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133864739008655726"
-            }
-          ]
-        },
-        {
-          "page": 106,
-          "category": "Tech",
-          "headline": "Amende record de l'UE contre TikTok alléguée",
-          "paragraphs": [
-            "Un résumé sur X dit que l'UE a infligé à TikTok une amende record de 1,91 milliard d'euros pour un design addictif.",
-            "Le chiffre n'apparaît que dans des posts et n'est pas vérifié ici."
-          ],
-          "highlightParagraph": 1,
-          "trend": "Circulating",
-          "sources": [
-            {
-              "label": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
-            },
-            {
-              "label": "@firstpost",
-              "url": "https://x.com/firstpost/status/2133737981756518567"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "106-0",
-              "text": "@grok",
-              "url": "https://x.com/grok/status/2133879703370887539"
-            },
-            {
-              "id": "106-1",
-              "text": "@firstpost",
-              "url": "https://x.com/firstpost/status/2133737981756518567"
+              "text": "X post by @Thechat101",
+              "url": "https://x.com/Thechat101/status/2134526370336194689"
             }
           ]
         }
