@@ -1,110 +1,241 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-20T06:30:34.501Z",
+      "updatedAt": "2026-12-21T17:52:24.966Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Opposition queries",
-        "Endorsement claim",
-        "Court report",
-        "Sideline speculation"
+        "Contested",
+        "Disputed",
+        "Unverified",
+        "Contested",
+        "Watch",
+        "Commentary"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politics",
-          "headline": "Gachagua questions Ruto on Odinga",
+          "category": "World",
+          "headline": "Hormuz tankers reported on fire",
           "paragraphs": [
-            "Gachagua listed questions for Ruto ahead of a Luo Nyanza visit.",
-            "Topics cover an Odinga death inquest, party moves and projects. These are questions and claims, not established facts."
+            "X posts claim four oil tankers caught fire in the Strait of Hormuz as Iran-US tension rose.",
+            "Scale and blame are disputed. These are claims on X, not confirmed facts."
           ],
           "highlightParagraph": 1,
-          "trend": "Opposition queries",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "X post by @rigathi",
-              "url": "https://x.com/rigathi/status/2134529475572383851"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "label": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "X post by @rigathi",
-              "url": "https://x.com/rigathi/status/2134529475572383851"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "101-1",
+              "text": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "id": "101-2",
+              "text": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politics",
-          "headline": "Fuentes said to endorse McEntee",
+          "category": "Security",
+          "headline": "Ships struck off Romania: claims",
           "paragraphs": [
-            "A post claims Nick Fuentes endorsed John McEntee as a 2028 dark-horse candidate on stage.",
-            "This is an unverified claim from the account and is not confirmed."
+            "Posts report drone strikes on ships off Romania. One captain is said to be missing.",
+            "Some accounts accuse Russia. Responsibility is not established here."
           ],
           "highlightParagraph": 1,
-          "trend": "Endorsement claim",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "X post by @xclipsonly",
-              "url": "https://x.com/xclipsonly/status/2134527624856895600"
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "label": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "label": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "X post by @xclipsonly",
-              "url": "https://x.com/xclipsonly/status/2134527624856895600"
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "id": "102-1",
+              "text": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "id": "102-2",
+              "text": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Law",
-          "headline": "Madras HC orders in TN case",
+          "category": "World",
+          "headline": "Bangladesh: deadly unrest claimed",
           "paragraphs": [
-            "Sun News reports the Madras High Court issued successive orders to the Tamil Nadu government.",
-            "The orders concern the Saattai Duraimurugan case. Details are not given in the post."
+            "Users say seven people died in clashes between Hasina backers and security forces.",
+            "Named areas include Gopalganj. Figures are unverified reports."
           ],
           "highlightParagraph": 1,
-          "trend": "Court report",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "X post by @sunnewstamil",
-              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "X post by @sunnewstamil",
-              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "103-1",
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Sports",
-          "headline": "Speculation on Bills sideline move",
+          "category": "Politics",
+          "headline": "Israel protests, leadership fight",
           "paragraphs": [
-            "Commentators speculated the Buffalo Bills avoided getting James Cook the ball.",
-            "They linked the move to possible contract incentives. This remains speculation only."
+            "Posts describe Tel Aviv clashes after political change, with arrests claimed.",
+            "Other posts say Netanyahu seeks to topple the government. Both remain claims."
           ],
           "highlightParagraph": 1,
-          "trend": "Sideline speculation",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "X post by @Thechat101",
-              "url": "https://x.com/Thechat101/status/2134526370336194689"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "X post by @Thechat101",
-              "url": "https://x.com/Thechat101/status/2134526370336194689"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "104-1",
+              "text": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Politics",
+          "headline": "Arms sale and Korea troop row",
+          "paragraphs": [
+            "X claims a $7bn US arms sale to Israel is advancing under Trump.",
+            "He is also said to tie Korea troop levels to the trade gap. Unconfirmed."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Watch",
+          "sources": [
+            {
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "label": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "105-1",
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "id": "105-2",
+              "text": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Analysis",
+          "headline": "Post-war order under strain",
+          "paragraphs": [
+            "A correspondent argues a UN leadership gap and a split G20 weaken bodies built to prevent conflict.",
+            "The posts point to opinion columns. This is commentary, not a confirmed news fact."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Commentary",
+          "sources": [
+            {
+              "label": "@foreigncorr1",
+              "url": "https://x.com/foreigncorr1/status/2134633192858513599"
+            },
+            {
+              "label": "@foreigncorr1 Herald",
+              "url": "https://x.com/foreigncorr1/status/2134618678767333408"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@foreigncorr1",
+              "url": "https://x.com/foreigncorr1/status/2134633192858513599"
+            },
+            {
+              "id": "106-1",
+              "text": "@foreigncorr1 Herald",
+              "url": "https://x.com/foreigncorr1/status/2134618678767333408"
             }
           ]
         }
@@ -112,109 +243,240 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-20T06:30:34.501Z",
+      "updatedAt": "2026-12-21T17:52:24.966Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Opposition queries",
-        "Endorsement claim",
-        "Court report",
-        "Sideline speculation"
+        "Contested",
+        "Disputed",
+        "Unverified",
+        "Contested",
+        "Watch",
+        "Commentary"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politik",
-          "headline": "Gachagua frågar Ruto om Odinga",
+          "category": "Världen",
+          "headline": "Tankers i Hormuz uppges brinna",
           "paragraphs": [
-            "Gachagua listade frågor till Ruto inför ett Luo Nyanza-besök.",
-            "Ämnen täcker utredning av Odingas död, partiflytt och projekt. Detta är frågor och påståenden, inte fastställda fakta."
+            "Inlägg på X hävdar att fyra oljetankers fattade eld i Hormuzsundet när spänningen Iran–USA steg.",
+            "Omfattning och skuld är omtvistade. Det är påståenden, inte bekräftade fakta."
           ],
           "highlightParagraph": 1,
-          "trend": "Opposition queries",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "X post by @rigathi",
-              "url": "https://x.com/rigathi/status/2134529475572383851"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "label": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "X post by @rigathi",
-              "url": "https://x.com/rigathi/status/2134529475572383851"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "101-1",
+              "text": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "id": "101-2",
+              "text": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politik",
-          "headline": "Fuentes sägs stödja McEntee",
+          "category": "Säkerhet",
+          "headline": "Fartyg träffade utanför Rumänien",
           "paragraphs": [
-            "Ett inlägg hävdar att Nick Fuentes stödde John McEntee som 2028-kandidat på scen.",
-            "Detta är ett overifierat påstående från kontot och är inte bekräftat."
+            "Inlägg rapporterar drönarangrepp mot fartyg utanför Rumänien. En kapten uppges saknas.",
+            "Vissa konton anklagar Ryssland. Ansvar är inte fastställt här."
           ],
           "highlightParagraph": 1,
-          "trend": "Endorsement claim",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "X post by @xclipsonly",
-              "url": "https://x.com/xclipsonly/status/2134527624856895600"
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "label": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "label": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "X post by @xclipsonly",
-              "url": "https://x.com/xclipsonly/status/2134527624856895600"
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "id": "102-1",
+              "text": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "id": "102-2",
+              "text": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Lag",
-          "headline": "Madras HC ger order i TN-fall",
+          "category": "Världen",
+          "headline": "Bangladesh: dödliga kravaller",
           "paragraphs": [
-            "Sun News rapporterar att Madras High Court utfärdade successiva order till Tamil Nadus regering.",
-            "Orderna gäller Saattai Duraimurugan-fallet. Detaljer ges inte i inlägget."
+            "Användare säger att sju dog i sammandrabbningar mellan Hasina-anhängare och säkerhetsstyrkor.",
+            "Områden som nämns är bland annat Gopalganj. Siffrorna är obekräftade."
           ],
           "highlightParagraph": 1,
-          "trend": "Court report",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "X post by @sunnewstamil",
-              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "X post by @sunnewstamil",
-              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "103-1",
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Sport",
-          "headline": "Spekulation om Bills sidlinje",
+          "category": "Politik",
+          "headline": "Israel: protester och maktkamp",
           "paragraphs": [
-            "Kommentatorer spekulerade att Buffalo Bills undvek att ge James Cook bollen.",
-            "De kopplade draget till möjliga kontraktsincitament. Detta förblir endast spekulation."
+            "Inlägg beskriver sammandrabbningar i Tel Aviv efter politisk förändring, med gripanden.",
+            "Andra inlägg säger att Netanyahu vill fälla regeringen. Båda är påståenden."
           ],
           "highlightParagraph": 1,
-          "trend": "Sideline speculation",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "X post by @Thechat101",
-              "url": "https://x.com/Thechat101/status/2134526370336194689"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "X post by @Thechat101",
-              "url": "https://x.com/Thechat101/status/2134526370336194689"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "104-1",
+              "text": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Politik",
+          "headline": "Vapenaffär och Koreatrupp-tvist",
+          "paragraphs": [
+            "X hävdar att en amerikansk vapenaffär till Israel på 7 mdr dollar går vidare under Trump.",
+            "Han uppges också koppla trupper i Korea till handelsunderskottet. Obekräftat."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Watch",
+          "sources": [
+            {
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "label": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "105-1",
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "id": "105-2",
+              "text": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Analys",
+          "headline": "Efterkrigsordningen under press",
+          "paragraphs": [
+            "En korrespondent menar att ett FN-vakuum och ett splittrat G20 försvagar organ byggda för att förebygga konflikt.",
+            "Inläggen pekar på opinionsartiklar. Detta är kommentar, inte ett bekräftat nyhetsfaktum."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Commentary",
+          "sources": [
+            {
+              "label": "@foreigncorr1",
+              "url": "https://x.com/foreigncorr1/status/2134633192858513599"
+            },
+            {
+              "label": "@foreigncorr1 Herald",
+              "url": "https://x.com/foreigncorr1/status/2134618678767333408"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@foreigncorr1",
+              "url": "https://x.com/foreigncorr1/status/2134633192858513599"
+            },
+            {
+              "id": "106-1",
+              "text": "@foreigncorr1 Herald",
+              "url": "https://x.com/foreigncorr1/status/2134618678767333408"
             }
           ]
         }
@@ -222,109 +484,240 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-20T06:30:34.501Z",
+      "updatedAt": "2026-12-21T17:52:24.966Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Opposition queries",
-        "Endorsement claim",
-        "Court report",
-        "Sideline speculation"
+        "Contested",
+        "Disputed",
+        "Unverified",
+        "Contested",
+        "Watch",
+        "Commentary"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politik",
-          "headline": "Gachagua fragt Ruto zu Odinga",
+          "category": "Welt",
+          "headline": "Tanker in Hormus sollen brennen",
           "paragraphs": [
-            "Gachagua listete Fragen an Ruto vor einem Luo-Nyanza-Besuch.",
-            "Themen umfassen Untersuchung von Odingas Tod, Parteizüge und Projekte. Das sind Fragen und Behauptungen, keine feststehenden Fakten."
+            "Beiträge auf X behaupten, vier Öltanker seien in der Straße von Hormus in Brand geraten, als die Spannung Iran–USA stieg.",
+            "Ausmaß und Schuld sind umstritten. Es sind Behauptungen, keine bestätigten Fakten."
           ],
           "highlightParagraph": 1,
-          "trend": "Opposition queries",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "X post by @rigathi",
-              "url": "https://x.com/rigathi/status/2134529475572383851"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "label": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "X post by @rigathi",
-              "url": "https://x.com/rigathi/status/2134529475572383851"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "101-1",
+              "text": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "id": "101-2",
+              "text": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politik",
-          "headline": "Fuentes soll McEntee unterstützen",
+          "category": "Sicherheit",
+          "headline": "Schiffe vor Rumänien getroffen",
           "paragraphs": [
-            "Ein Beitrag behauptet, Nick Fuentes habe John McEntee als 2028-Kandidaten auf der Bühne unterstützt.",
-            "Das ist eine unbestätigte Behauptung des Kontos und nicht bestätigt."
+            "Beiträge melden Drohnenangriffe auf Schiffe vor Rumänien. Ein Kapitän soll vermisst sein.",
+            "Einige Konten beschuldigen Russland. Die Verantwortung ist hier nicht geklärt."
           ],
           "highlightParagraph": 1,
-          "trend": "Endorsement claim",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "X post by @xclipsonly",
-              "url": "https://x.com/xclipsonly/status/2134527624856895600"
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "label": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "label": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "X post by @xclipsonly",
-              "url": "https://x.com/xclipsonly/status/2134527624856895600"
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "id": "102-1",
+              "text": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "id": "102-2",
+              "text": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Recht",
-          "headline": "Madras HC erlässt Anordnungen",
+          "category": "Welt",
+          "headline": "Bangladesch: tödliche Unruhen",
           "paragraphs": [
-            "Sun News berichtet, das Madras High Court habe der Regierung von Tamil Nadu aufeinanderfolgende Anordnungen erteilt.",
-            "Die Anordnungen betreffen den Fall Saattai Duraimurugan. Details stehen nicht im Beitrag."
+            "Nutzer sagen, sieben Menschen seien bei Zusammenstößen zwischen Hasina-Anhängern und Sicherheitskräften gestorben.",
+            "Genannt wird unter anderem Gopalganj. Die Zahlen sind unbestätigt."
           ],
           "highlightParagraph": 1,
-          "trend": "Court report",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "X post by @sunnewstamil",
-              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "X post by @sunnewstamil",
-              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "103-1",
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Sport",
-          "headline": "Spekulation über Bills-Zug",
+          "category": "Politik",
+          "headline": "Israel: Proteste und Machtkampf",
           "paragraphs": [
-            "Kommentatoren spekulierten, die Buffalo Bills hätten James Cook den Ball vorenthalten.",
-            "Sie verknüpften den Zug mit möglichen Vertragsanreizen. Das bleibt nur Spekulation."
+            "Beiträge beschreiben Zusammenstöße in Tel Aviv nach politischem Wandel, mit Festnahmen.",
+            "Andere Beiträge sagen, Netanjahu wolle die Regierung stürzen. Beides sind Behauptungen."
           ],
           "highlightParagraph": 1,
-          "trend": "Sideline speculation",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "X post by @Thechat101",
-              "url": "https://x.com/Thechat101/status/2134526370336194689"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "X post by @Thechat101",
-              "url": "https://x.com/Thechat101/status/2134526370336194689"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "104-1",
+              "text": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Politik",
+          "headline": "Waffenverkauf und Korea-Streit",
+          "paragraphs": [
+            "X behauptet, ein US-Waffenverkauf an Israel über 7 Mrd. Dollar gehe unter Trump voran.",
+            "Er soll Truppen in Korea auch an das Handelsdefizit knüpfen. Unbestätigt."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Watch",
+          "sources": [
+            {
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "label": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "105-1",
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "id": "105-2",
+              "text": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Analyse",
+          "headline": "Nachkriegsordnung unter Druck",
+          "paragraphs": [
+            "Ein Korrespondent argumentiert, eine UN-Führungslücke und eine gespaltene G20 schwächten Organe zur Konfliktprävention.",
+            "Die Beiträge verweisen auf Meinungsartikel. Das ist Kommentar, kein bestätigtes Nachrichtenfaktum."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Commentary",
+          "sources": [
+            {
+              "label": "@foreigncorr1",
+              "url": "https://x.com/foreigncorr1/status/2134633192858513599"
+            },
+            {
+              "label": "@foreigncorr1 Herald",
+              "url": "https://x.com/foreigncorr1/status/2134618678767333408"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@foreigncorr1",
+              "url": "https://x.com/foreigncorr1/status/2134633192858513599"
+            },
+            {
+              "id": "106-1",
+              "text": "@foreigncorr1 Herald",
+              "url": "https://x.com/foreigncorr1/status/2134618678767333408"
             }
           ]
         }
@@ -332,109 +725,240 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-20T06:30:34.501Z",
+      "updatedAt": "2026-12-21T17:52:24.966Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Opposition queries",
-        "Endorsement claim",
-        "Court report",
-        "Sideline speculation"
+        "Contested",
+        "Disputed",
+        "Unverified",
+        "Contested",
+        "Watch",
+        "Commentary"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Política",
-          "headline": "Gachagua cuestiona a Ruto sobre Odinga",
+          "category": "Mundo",
+          "headline": "Petroleros en Ormuz, según X",
           "paragraphs": [
-            "Gachagua listó preguntas a Ruto antes de una visita a Luo Nyanza.",
-            "Los temas cubren una investigación de la muerte de Odinga, movimientos del partido y proyectos. Son preguntas y afirmaciones, no hechos establecidos."
+            "Publicaciones en X afirman que cuatro petroleros ardieron en Ormuz al subir la tensión Irán-EE.UU.",
+            "La escala y la culpa se discuten. Son afirmaciones, no hechos confirmados."
           ],
           "highlightParagraph": 1,
-          "trend": "Opposition queries",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "X post by @rigathi",
-              "url": "https://x.com/rigathi/status/2134529475572383851"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "label": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "X post by @rigathi",
-              "url": "https://x.com/rigathi/status/2134529475572383851"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "101-1",
+              "text": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "id": "101-2",
+              "text": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Política",
-          "headline": "Fuentes dice respaldar a McEntee",
+          "category": "Seguridad",
+          "headline": "Buques atacados frente a Rumanía",
           "paragraphs": [
-            "Una publicación afirma que Nick Fuentes respaldó a John McEntee como candidato de 2028 en el escenario.",
-            "Es una afirmación no verificada de la cuenta y no está confirmada."
+            "Hay informes de ataques con drones a buques frente a Rumanía. Un capitán estaría desaparecido.",
+            "Algunas cuentas acusan a Rusia. La responsabilidad no está establecida aquí."
           ],
           "highlightParagraph": 1,
-          "trend": "Endorsement claim",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "X post by @xclipsonly",
-              "url": "https://x.com/xclipsonly/status/2134527624856895600"
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "label": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "label": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "X post by @xclipsonly",
-              "url": "https://x.com/xclipsonly/status/2134527624856895600"
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "id": "102-1",
+              "text": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "id": "102-2",
+              "text": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Ley",
-          "headline": "HC de Madrás ordena en caso TN",
+          "category": "Mundo",
+          "headline": "Bangladés: choques con muertos",
           "paragraphs": [
-            "Sun News informa que el Tribunal Superior de Madrás emitió órdenes sucesivas al gobierno de Tamil Nadu.",
-            "Las órdenes conciernen el caso Saattai Duraimurugan. Los detalles no figuran en el post."
+            "Usuarios dicen que siete murieron en choques entre partidarios de Hasina y fuerzas de seguridad.",
+            "Se cita Gopalganj, entre otras zonas. Las cifras no están verificadas."
           ],
           "highlightParagraph": 1,
-          "trend": "Court report",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "X post by @sunnewstamil",
-              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "X post by @sunnewstamil",
-              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "103-1",
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Deportes",
-          "headline": "Especulación sobre acción de Bills",
+          "category": "Política",
+          "headline": "Israel: protestas y pugna",
           "paragraphs": [
-            "Comentaristas especularon que los Buffalo Bills evitaron dar el balón a James Cook.",
-            "Vincularon el movimiento a posibles incentivos de contrato. Sigue siendo solo especulación."
+            "Publicaciones describen choques en Tel Aviv tras un cambio político, con detenciones.",
+            "Otras dicen que Netanyahu busca derribar el gobierno. Ambas son afirmaciones."
           ],
           "highlightParagraph": 1,
-          "trend": "Sideline speculation",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "X post by @Thechat101",
-              "url": "https://x.com/Thechat101/status/2134526370336194689"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "X post by @Thechat101",
-              "url": "https://x.com/Thechat101/status/2134526370336194689"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "104-1",
+              "text": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Política",
+          "headline": "Venta de armas y tropas en Corea",
+          "paragraphs": [
+            "X afirma que avanza una venta de armas de EE.UU. a Israel por 7.000 millones bajo Trump.",
+            "También se le atribuye ligar las tropas en Corea al déficit comercial. Sin confirmar."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Watch",
+          "sources": [
+            {
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "label": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "105-1",
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "id": "105-2",
+              "text": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Análisis",
+          "headline": "Orden de posguerra bajo presión",
+          "paragraphs": [
+            "Un corresponsal sostiene que un vacío en la ONU y un G20 fragmentado debilitan órganos creados para prevenir conflictos.",
+            "Los posts remiten a columnas de opinión. Es comentario, no un hecho confirmado."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Commentary",
+          "sources": [
+            {
+              "label": "@foreigncorr1",
+              "url": "https://x.com/foreigncorr1/status/2134633192858513599"
+            },
+            {
+              "label": "@foreigncorr1 Herald",
+              "url": "https://x.com/foreigncorr1/status/2134618678767333408"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@foreigncorr1",
+              "url": "https://x.com/foreigncorr1/status/2134633192858513599"
+            },
+            {
+              "id": "106-1",
+              "text": "@foreigncorr1 Herald",
+              "url": "https://x.com/foreigncorr1/status/2134618678767333408"
             }
           ]
         }
@@ -442,109 +966,240 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-20T06:30:34.501Z",
+      "updatedAt": "2026-12-21T17:52:24.966Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Opposition queries",
-        "Endorsement claim",
-        "Court report",
-        "Sideline speculation"
+        "Contested",
+        "Disputed",
+        "Unverified",
+        "Contested",
+        "Watch",
+        "Commentary"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politique",
-          "headline": "Gachagua interroge Ruto sur Odinga",
+          "category": "Monde",
+          "headline": "Pétroliers en feu à Ormuz, dit X",
           "paragraphs": [
-            "Gachagua a listé des questions à Ruto avant une visite au Luo Nyanza.",
-            "Les sujets couvrent une enquête sur la mort d'Odinga, des mouvements de parti et des projets. Ce sont des questions et des affirmations, pas des faits établis."
+            "Des posts sur X affirment que quatre pétroliers ont brûlé dans le détroit d'Ormuz alors que la tension Iran-États-Unis montait.",
+            "L'ampleur et la responsabilité sont contestées. Ce sont des allégations, pas des faits confirmés."
           ],
           "highlightParagraph": 1,
-          "trend": "Opposition queries",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "X post by @rigathi",
-              "url": "https://x.com/rigathi/status/2134529475572383851"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "label": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "X post by @rigathi",
-              "url": "https://x.com/rigathi/status/2134529475572383851"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "101-1",
+              "text": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "id": "101-2",
+              "text": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politique",
-          "headline": "Fuentes aurait soutenu McEntee",
+          "category": "Sécurité",
+          "headline": "Navires frappés au large de la Roumanie",
           "paragraphs": [
-            "Un post affirme que Nick Fuentes a soutenu John McEntee comme candidat 2028 sur scène.",
-            "C'est une affirmation non vérifiée du compte et elle n'est pas confirmée."
+            "Des posts signalent des frappes de drones sur des navires au large de la Roumanie. Un capitaine serait disparu.",
+            "Certains comptes accusent la Russie. La responsabilité n'est pas établie ici."
           ],
           "highlightParagraph": 1,
-          "trend": "Endorsement claim",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "X post by @xclipsonly",
-              "url": "https://x.com/xclipsonly/status/2134527624856895600"
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "label": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "label": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "X post by @xclipsonly",
-              "url": "https://x.com/xclipsonly/status/2134527624856895600"
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "id": "102-1",
+              "text": "@junx8205",
+              "url": "https://x.com/junx8205/status/2134657008322084880"
+            },
+            {
+              "id": "102-2",
+              "text": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Droit",
-          "headline": "HC de Madras ordonne dans affaire",
+          "category": "Monde",
+          "headline": "Bangladesh: heurts mortels allégués",
           "paragraphs": [
-            "Sun News rapporte que la Haute Cour de Madras a émis des ordres successifs au gouvernement du Tamil Nadu.",
-            "Les ordres concernent l'affaire Saattai Duraimurugan. Les détails ne figurent pas dans le post."
+            "Des utilisateurs disent que sept personnes sont mortes dans des heurts entre partisans de Hasina et les forces de sécurité.",
+            "Gopalganj est cité. Les chiffres ne sont pas vérifiés."
           ],
           "highlightParagraph": 1,
-          "trend": "Court report",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "X post by @sunnewstamil",
-              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "X post by @sunnewstamil",
-              "url": "https://x.com/sunnewstamil/status/2134524307065987486"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "103-1",
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Sport",
-          "headline": "Spéculation sur geste des Bills",
+          "category": "Politique",
+          "headline": "Israël: protestations et lutte",
           "paragraphs": [
-            "Des commentateurs ont spéculé que les Buffalo Bills ont évité de donner le ballon à James Cook.",
-            "Ils ont lié le geste à de possibles incitations contractuelles. Cela reste de la spéculation."
+            "Des posts décrivent des heurts à Tel-Aviv après un changement politique, avec des arrestations.",
+            "D'autres disent que Netanyahou veut renverser le gouvernement. Ce sont des allégations."
           ],
           "highlightParagraph": 1,
-          "trend": "Sideline speculation",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "X post by @Thechat101",
-              "url": "https://x.com/Thechat101/status/2134526370336194689"
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "X post by @Thechat101",
-              "url": "https://x.com/Thechat101/status/2134526370336194689"
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "104-1",
+              "text": "@mariaaureacava1",
+              "url": "https://x.com/mariaaureacava1/status/2134560094213812725"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Politique",
+          "headline": "Vente d'armes et troupes en Corée",
+          "paragraphs": [
+            "X affirme qu'une vente d'armes américaine à Israël de 7 mds $ avance sous Trump.",
+            "Il lierait aussi les troupes en Corée au déficit commercial. Non confirmé."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Watch",
+          "sources": [
+            {
+              "label": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "label": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "label": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "@Startrekke32276",
+              "url": "https://x.com/Startrekke32276/status/2134510394723242209"
+            },
+            {
+              "id": "105-1",
+              "text": "@pawel7",
+              "url": "https://x.com/pawel7/status/2134509391306981687"
+            },
+            {
+              "id": "105-2",
+              "text": "@XNEWSUS",
+              "url": "https://x.com/XNEWSUS/status/2134738029852147994"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Analyse",
+          "headline": "Ordre d'après-guerre sous tension",
+          "paragraphs": [
+            "Un correspondant estime qu'un vide à l'ONU et un G20 fragmenté affaiblissent des organes créés pour prévenir les conflits.",
+            "Les posts renvoient à des tribunes. C'est un commentaire, pas un fait confirmé."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Commentary",
+          "sources": [
+            {
+              "label": "@foreigncorr1",
+              "url": "https://x.com/foreigncorr1/status/2134633192858513599"
+            },
+            {
+              "label": "@foreigncorr1 Herald",
+              "url": "https://x.com/foreigncorr1/status/2134618678767333408"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@foreigncorr1",
+              "url": "https://x.com/foreigncorr1/status/2134633192858513599"
+            },
+            {
+              "id": "106-1",
+              "text": "@foreigncorr1 Herald",
+              "url": "https://x.com/foreigncorr1/status/2134618678767333408"
             }
           ]
         }
