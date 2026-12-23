@@ -1,128 +1,128 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-22T18:06:23.823Z",
+      "updatedAt": "2026-12-23T06:32:40.749Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Heavy discussion in Turkey",
-        "Space watchers sharing the claim",
-        "Opposition message circulating in India",
-        "Allegation spreading in Spain"
+        "Rising",
+        "Rising",
+        "Steady",
+        "Rising"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Economy",
-          "headline": "Turkey sets minimum wage at 36,521 lira",
+          "category": "Politics",
+          "headline": "Japan panel chair forces seat-cut vote",
           "paragraphs": [
-            "Labour posts on X say the monthly minimum wage is now 36,521 lira.",
-            "MP Cemal Enginyurt said it fails basic costs and mocked the minister's blessing. Figures are as posted on X, not independently checked here."
+            "Upper House special committee chair used his power to end debate and vote on a bill cutting proportional seats, opposition posts say.",
+            "Non-proposing parties opposed the vote. The panel was set to resume at 15:15 local time. Outcome is not confirmed here."
           ],
           "highlightParagraph": 0,
-          "trend": "Heavy discussion in Turkey",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@cenginyurt52",
-              "url": "https://x.com/cenginyurt52/status/2135431654080397760"
+              "label": "Taku Yamazoe",
+              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
             },
             {
-              "label": "@pusholder",
-              "url": "https://x.com/pusholder/status/2135430744893763787"
-            },
-            {
-              "label": "@bosunatiklama",
-              "url": "https://x.com/bosunatiklama/status/2135430679555084552"
+              "label": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@cenginyurt52",
-              "url": "https://x.com/cenginyurt52/status/2135431654080397760"
+              "text": "Taku Yamazoe",
+              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
             },
             {
               "id": "101-1",
-              "text": "@pusholder",
-              "url": "https://x.com/pusholder/status/2135430744893763787"
-            },
-            {
-              "id": "101-2",
-              "text": "@bosunatiklama",
-              "url": "https://x.com/bosunatiklama/status/2135430679555084552"
+              "text": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Space",
-          "headline": "SpaceX said go for a tower catch",
+          "category": "Politics",
+          "headline": "Shii urges opposition to block vote",
           "paragraphs": [
-            "Scott Manley posted that SpaceX confirmed a tower catch attempt is a go.",
-            "This bulletin has not independently verified that claim. A video was attached to the post."
+            "Japanese Communist Party chair Kazuo Shii posted that opposition parties must not accept a forced vote on the seat-cut bill.",
+            "He called for every means to stop it. This is his appeal on X, not a confirmed parliamentary result."
           ],
           "highlightParagraph": 0,
-          "trend": "Space watchers sharing the claim",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@DJSnM",
-              "url": "https://x.com/DJSnM/status/2135431175242166521"
+              "label": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@DJSnM",
-              "url": "https://x.com/DJSnM/status/2135431175242166521"
+              "text": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ]
         },
         {
           "page": 103,
           "category": "Politics",
-          "headline": "Yadav: only change ends the darkness",
+          "headline": "Activists protest Diet vote in the cold",
           "paragraphs": [
-            "Akhilesh Yadav wrote that expecting light from those who deepened the darkness of night-time protesting candidates is futile.",
-            "He said the only solution is change. That is his political claim, not an independent report."
+            "Civic activist Nahoko Hishiyama posted that protesters stood outside eating cold rice balls while watching the Diet live feed.",
+            "They said they would not give up opposing cuts to lawmaker numbers. The scale of the protest is not verified here."
           ],
-          "highlightParagraph": 1,
-          "trend": "Opposition message circulating in India",
+          "highlightParagraph": 0,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "@yadavakhilesh",
-              "url": "https://x.com/yadavakhilesh/status/2135431129775907294"
+              "label": "Nahoko Hishiyama",
+              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@yadavakhilesh",
-              "url": "https://x.com/yadavakhilesh/status/2135431129775907294"
+              "text": "Nahoko Hishiyama",
+              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
             }
           ]
         },
         {
           "page": 104,
           "category": "Politics",
-          "headline": "Reporter claims clash with José Bono",
+          "headline": "Renho: no deal, vote still called",
           "paragraphs": [
-            "Vito Quiles claimed he confronted José Bono in a Madrid club and that guards tried to hit him.",
-            "He also cited threats he attributes to Pablo Iglesias. These are his allegations, not established facts."
+            "Senator Renho posted that strategy chairs did not agree to end questions or vote on the seat-cut bill.",
+            "She later said the chair resumed the panel without consensus, with a forced vote set for 15:15. These are her claims."
           ],
-          "highlightParagraph": 0,
-          "trend": "Allegation spreading in Spain",
+          "highlightParagraph": 1,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@vitoquiles",
-              "url": "https://x.com/vitoquiles/status/2135429544404471894"
+              "label": "Renho",
+              "url": "https://x.com/renho_sha/status/2135619302963490824"
+            },
+            {
+              "label": "Renho earlier",
+              "url": "https://x.com/renho_sha/status/2135610153210937553"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@vitoquiles",
-              "url": "https://x.com/vitoquiles/status/2135429544404471894"
+              "text": "Renho",
+              "url": "https://x.com/renho_sha/status/2135619302963490824"
+            },
+            {
+              "id": "104-1",
+              "text": "Renho earlier",
+              "url": "https://x.com/renho_sha/status/2135610153210937553"
             }
           ]
         }
@@ -130,127 +130,127 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-22T18:06:23.823Z",
+      "updatedAt": "2026-12-23T06:32:40.749Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Heavy discussion in Turkey",
-        "Space watchers sharing the claim",
-        "Opposition message circulating in India",
-        "Allegation spreading in Spain"
+        "Rising",
+        "Rising",
+        "Steady",
+        "Rising"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Ekonomi",
-          "headline": "Turkiet sätter minimilön till 36 521 lira",
+          "category": "Politik",
+          "headline": "Japan: ordförande tvingar fram omröstning",
           "paragraphs": [
-            "Inlägg på X säger att den månatliga minimilönen nu är 36 521 lira.",
-            "Ledamoten Cemal Enginyurt sade att den inte räcker till grundkostnader och hånade ministerns välsignelse. Siffrorna är som på X, inte kontrollerade här."
+            "Ordföranden i överhusets specialutskott använde sin makt för att avsluta debatten och rösta om färre proportionella mandat, enligt oppositionen.",
+            "Partier utanför förslagsblocket motsatte sig. Utskottet skulle återupptas 15:15 lokal tid. Utfallet är inte bekräftat här."
           ],
           "highlightParagraph": 0,
-          "trend": "Heavy discussion in Turkey",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@cenginyurt52",
-              "url": "https://x.com/cenginyurt52/status/2135431654080397760"
+              "label": "Taku Yamazoe",
+              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
             },
             {
-              "label": "@pusholder",
-              "url": "https://x.com/pusholder/status/2135430744893763787"
-            },
-            {
-              "label": "@bosunatiklama",
-              "url": "https://x.com/bosunatiklama/status/2135430679555084552"
+              "label": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@cenginyurt52",
-              "url": "https://x.com/cenginyurt52/status/2135431654080397760"
+              "text": "Taku Yamazoe",
+              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
             },
             {
               "id": "101-1",
-              "text": "@pusholder",
-              "url": "https://x.com/pusholder/status/2135430744893763787"
-            },
-            {
-              "id": "101-2",
-              "text": "@bosunatiklama",
-              "url": "https://x.com/bosunatiklama/status/2135430679555084552"
+              "text": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Rymden",
-          "headline": "SpaceX sägs klar för tornfångst",
+          "category": "Politik",
+          "headline": "Shii manar oppositionen att stoppa votum",
           "paragraphs": [
-            "Scott Manley skrev att SpaceX bekräftat att ett tornfångstförsök är igång.",
-            "Denna bulletin har inte verifierat påståendet oberoende. En video bifogades inlägget."
+            "Kazuo Shii, ordförande för Japans kommunistparti, skrev att oppositionen inte får godta en forcerad omröstning om mandatminskningen.",
+            "Han uppmanade till alla medel för att stoppa den. Det är hans uppmaning på X, inte ett bekräftat resultat."
           ],
           "highlightParagraph": 0,
-          "trend": "Space watchers sharing the claim",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@DJSnM",
-              "url": "https://x.com/DJSnM/status/2135431175242166521"
+              "label": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@DJSnM",
-              "url": "https://x.com/DJSnM/status/2135431175242166521"
+              "text": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ]
         },
         {
           "page": 103,
           "category": "Politik",
-          "headline": "Yadav: bara förändring ger ljus",
+          "headline": "Aktivister protesterar kallt vid riksdagen",
           "paragraphs": [
-            "Akhilesh Yadav skrev att det är meningslöst att vänta ljus från dem som fördjupade mörkret för nattliga protesterande kandidater.",
-            "Han sade att den enda lösningen är förändring. Det är hans politiska påstående, inte en oberoende rapport."
+            "Aktivisten Nahoko Hishiyama skrev att demonstranter stod ute och åt kalla risbollar medan de såg riksdagssändningen.",
+            "De sade att de inte ger upp motståndet mot färre mandat. Protestens omfattning är inte verifierad här."
           ],
-          "highlightParagraph": 1,
-          "trend": "Opposition message circulating in India",
+          "highlightParagraph": 0,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "@yadavakhilesh",
-              "url": "https://x.com/yadavakhilesh/status/2135431129775907294"
+              "label": "Nahoko Hishiyama",
+              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@yadavakhilesh",
-              "url": "https://x.com/yadavakhilesh/status/2135431129775907294"
+              "text": "Nahoko Hishiyama",
+              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
             }
           ]
         },
         {
           "page": 104,
           "category": "Politik",
-          "headline": "Reporter påstår bråk med José Bono",
+          "headline": "Renho: ingen uppgörelse, votum ändå",
           "paragraphs": [
-            "Vito Quiles påstod att han konfronterade José Bono på en klubb i Madrid och att vakter försökte slå honom.",
-            "Han nämnde också hot som han tillskriver Pablo Iglesias. Det är hans anklagelser, inte fastställda fakta."
+            "Senator Renho skrev att gruppledarna inte enades om att avsluta frågor eller rösta om mandatminskningen.",
+            "Hon skrev senare att ordföranden återupptog utskottet utan konsensus, med forcerat votum 15:15. Påståendena är hennes."
           ],
-          "highlightParagraph": 0,
-          "trend": "Allegation spreading in Spain",
+          "highlightParagraph": 1,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@vitoquiles",
-              "url": "https://x.com/vitoquiles/status/2135429544404471894"
+              "label": "Renho",
+              "url": "https://x.com/renho_sha/status/2135619302963490824"
+            },
+            {
+              "label": "Renho earlier",
+              "url": "https://x.com/renho_sha/status/2135610153210937553"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@vitoquiles",
-              "url": "https://x.com/vitoquiles/status/2135429544404471894"
+              "text": "Renho",
+              "url": "https://x.com/renho_sha/status/2135619302963490824"
+            },
+            {
+              "id": "104-1",
+              "text": "Renho earlier",
+              "url": "https://x.com/renho_sha/status/2135610153210937553"
             }
           ]
         }
@@ -258,127 +258,127 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-22T18:06:23.823Z",
+      "updatedAt": "2026-12-23T06:32:40.749Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Heavy discussion in Turkey",
-        "Space watchers sharing the claim",
-        "Opposition message circulating in India",
-        "Allegation spreading in Spain"
+        "Rising",
+        "Rising",
+        "Steady",
+        "Rising"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Wirtschaft",
-          "headline": "Türkei setzt Mindestlohn auf 36.521 Lira",
+          "category": "Politik",
+          "headline": "Japan: Vorsitz erzwingt Sitz-Abstimmung",
           "paragraphs": [
-            "Beiträge auf X nennen den neuen Monatsmindestlohn 36.521 Lira.",
-            "Abgeordneter Cemal Enginyurt sagte, er decke Grundkosten nicht, und spottete über den Segen des Ministers. Zahlen wie auf X, hier nicht geprüft."
+            "Der Vorsitzende des Oberhaus-Sonderausschusses nutzte laut Opposition seine Befugnis, die Debatte zu beenden und über weniger Verhältniswahlmandate abzustimmen.",
+            "Parteien außerhalb des Vorschlagsblocks waren dagegen. Wiederbeginn um 15:15 Ortszeit. Ergebnis hier nicht bestätigt."
           ],
           "highlightParagraph": 0,
-          "trend": "Heavy discussion in Turkey",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@cenginyurt52",
-              "url": "https://x.com/cenginyurt52/status/2135431654080397760"
+              "label": "Taku Yamazoe",
+              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
             },
             {
-              "label": "@pusholder",
-              "url": "https://x.com/pusholder/status/2135430744893763787"
-            },
-            {
-              "label": "@bosunatiklama",
-              "url": "https://x.com/bosunatiklama/status/2135430679555084552"
+              "label": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@cenginyurt52",
-              "url": "https://x.com/cenginyurt52/status/2135431654080397760"
+              "text": "Taku Yamazoe",
+              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
             },
             {
               "id": "101-1",
-              "text": "@pusholder",
-              "url": "https://x.com/pusholder/status/2135430744893763787"
-            },
-            {
-              "id": "101-2",
-              "text": "@bosunatiklama",
-              "url": "https://x.com/bosunatiklama/status/2135430679555084552"
+              "text": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Raumfahrt",
-          "headline": "SpaceX soll Fangturm freigeben",
+          "category": "Politik",
+          "headline": "Shii fordert Opposition zum Blockieren auf",
           "paragraphs": [
-            "Scott Manley schrieb, SpaceX habe einen Tower-Catch-Versuch freigegeben.",
-            "Dieses Bulletin hat die Angabe nicht unabhängig geprüft. Dem Post war ein Video beigefügt."
+            "Kazuo Shii, Vorsitzender der Kommunistischen Partei Japans, schrieb, die Opposition dürfe die erzwungene Abstimmung nicht hinnehmen.",
+            "Er verlangte alle Mittel, sie zu stoppen. Das ist sein Appell auf X, kein bestätigtes Parlamentsergebnis."
           ],
           "highlightParagraph": 0,
-          "trend": "Space watchers sharing the claim",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@DJSnM",
-              "url": "https://x.com/DJSnM/status/2135431175242166521"
+              "label": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@DJSnM",
-              "url": "https://x.com/DJSnM/status/2135431175242166521"
+              "text": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ]
         },
         {
           "page": 103,
           "category": "Politik",
-          "headline": "Yadav: nur Wandel bringt Licht",
+          "headline": "Aktivisten protestieren kalt vor Parlament",
           "paragraphs": [
-            "Akhilesh Yadav schrieb, Licht von denen zu erwarten, die das Dunkel nächtlicher protestierender Kandidaten vertieft hätten, sei vergeblich.",
-            "Er sagte, die einzige Lösung sei Wandel. Das ist seine politische Behauptung, kein unabhängiger Bericht."
+            "Aktivistin Nahoko Hishiyama schrieb, Demonstranten standen draußen, aßen kalte Reisbällchen und sahen die Parlamentsübertragung.",
+            "Sie wollten den Widerstand gegen weniger Mandate nicht aufgeben. Die Größe ist hier nicht belegt."
           ],
-          "highlightParagraph": 1,
-          "trend": "Opposition message circulating in India",
+          "highlightParagraph": 0,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "@yadavakhilesh",
-              "url": "https://x.com/yadavakhilesh/status/2135431129775907294"
+              "label": "Nahoko Hishiyama",
+              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@yadavakhilesh",
-              "url": "https://x.com/yadavakhilesh/status/2135431129775907294"
+              "text": "Nahoko Hishiyama",
+              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
             }
           ]
         },
         {
           "page": 104,
           "category": "Politik",
-          "headline": "Reporter behauptet Streit mit Bono",
+          "headline": "Renho: keine Einigung, Abstimmung doch",
           "paragraphs": [
-            "Vito Quiles behauptete, er habe José Bono in einem Madrider Club konfrontiert und Wächter hätten versucht, ihn zu schlagen.",
-            "Er nannte auch Drohungen, die er Pablo Iglesias zuschreibt. Das sind seine Vorwürfe, keine belegten Fakten."
+            "Senatorin Renho schrieb, die Fraktionsgeschäftsführer hätten kein Ende der Fragen oder eine Abstimmung vereinbart.",
+            "Später sagte sie, der Vorsitz habe ohne Konsens wieder aufgenommen, Zwangsabstimmung um 15:15. Es sind ihre Angaben."
           ],
-          "highlightParagraph": 0,
-          "trend": "Allegation spreading in Spain",
+          "highlightParagraph": 1,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@vitoquiles",
-              "url": "https://x.com/vitoquiles/status/2135429544404471894"
+              "label": "Renho",
+              "url": "https://x.com/renho_sha/status/2135619302963490824"
+            },
+            {
+              "label": "Renho earlier",
+              "url": "https://x.com/renho_sha/status/2135610153210937553"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@vitoquiles",
-              "url": "https://x.com/vitoquiles/status/2135429544404471894"
+              "text": "Renho",
+              "url": "https://x.com/renho_sha/status/2135619302963490824"
+            },
+            {
+              "id": "104-1",
+              "text": "Renho earlier",
+              "url": "https://x.com/renho_sha/status/2135610153210937553"
             }
           ]
         }
@@ -386,127 +386,127 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-22T18:06:23.823Z",
+      "updatedAt": "2026-12-23T06:32:40.749Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Heavy discussion in Turkey",
-        "Space watchers sharing the claim",
-        "Opposition message circulating in India",
-        "Allegation spreading in Spain"
+        "Rising",
+        "Rising",
+        "Steady",
+        "Rising"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Economía",
-          "headline": "Turquía fija el mínimo en 36.521 liras",
+          "category": "Política",
+          "headline": "Japón: presidente fuerza voto de escaños",
           "paragraphs": [
-            "Publicaciones en X dicen que el salario mínimo mensual es ya 36.521 liras.",
-            "El diputado Cemal Enginyurt dijo que no cubre costes básicos y se burló de la bendición del ministro. Cifras según X, no verificadas aquí."
+            "El presidente de la comisión especial del Senado usó su poder para cerrar el debate y votar un recorte de escaños proporcionales, según la oposición.",
+            "Los partidos ajenos al bloque proponente se opusieron. La sesión volvería a las 15:15 hora local. El resultado no está confirmado aquí."
           ],
           "highlightParagraph": 0,
-          "trend": "Heavy discussion in Turkey",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@cenginyurt52",
-              "url": "https://x.com/cenginyurt52/status/2135431654080397760"
+              "label": "Taku Yamazoe",
+              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
             },
             {
-              "label": "@pusholder",
-              "url": "https://x.com/pusholder/status/2135430744893763787"
-            },
-            {
-              "label": "@bosunatiklama",
-              "url": "https://x.com/bosunatiklama/status/2135430679555084552"
+              "label": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@cenginyurt52",
-              "url": "https://x.com/cenginyurt52/status/2135431654080397760"
+              "text": "Taku Yamazoe",
+              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
             },
             {
               "id": "101-1",
-              "text": "@pusholder",
-              "url": "https://x.com/pusholder/status/2135430744893763787"
-            },
-            {
-              "id": "101-2",
-              "text": "@bosunatiklama",
-              "url": "https://x.com/bosunatiklama/status/2135430679555084552"
+              "text": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Espacio",
-          "headline": "SpaceX daría luz verde al catch",
+          "category": "Política",
+          "headline": "Shii pide a la oposición bloquear el voto",
           "paragraphs": [
-            "Scott Manley publicó que SpaceX confirmó que el intento de captura con la torre sigue.",
-            "Este boletín no ha verificado la afirmación de forma independiente. El post incluía un vídeo."
+            "Kazuo Shii, presidente del Partido Comunista de Japón, escribió que la oposición no debe aceptar el voto forzado sobre el recorte de escaños.",
+            "Pidió usar todos los medios para frenarlo. Es su llamamiento en X, no un resultado parlamentario confirmado."
           ],
           "highlightParagraph": 0,
-          "trend": "Space watchers sharing the claim",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@DJSnM",
-              "url": "https://x.com/DJSnM/status/2135431175242166521"
+              "label": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@DJSnM",
-              "url": "https://x.com/DJSnM/status/2135431175242166521"
+              "text": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ]
         },
         {
           "page": 103,
           "category": "Política",
-          "headline": "Yadav: solo el cambio trae luz",
+          "headline": "Activistas protestan al frío ante la Dieta",
           "paragraphs": [
-            "Akhilesh Yadav escribió que es inútil esperar luz de quienes aumentaron la oscuridad de candidatos que protestaban de noche.",
-            "Dijo que la única solución es el cambio. Es su afirmación política, no un informe independiente."
+            "La activista Nahoko Hishiyama escribió que manifestantes comían de pie bolas de arroz frías mientras veían la señal de la Dieta.",
+            "Dijeron que no cederían ante el recorte de escaños. La magnitud no está verificada aquí."
           ],
-          "highlightParagraph": 1,
-          "trend": "Opposition message circulating in India",
+          "highlightParagraph": 0,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "@yadavakhilesh",
-              "url": "https://x.com/yadavakhilesh/status/2135431129775907294"
+              "label": "Nahoko Hishiyama",
+              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@yadavakhilesh",
-              "url": "https://x.com/yadavakhilesh/status/2135431129775907294"
+              "text": "Nahoko Hishiyama",
+              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
             }
           ]
         },
         {
           "page": 104,
           "category": "Política",
-          "headline": "Periodista alega choque con Bono",
+          "headline": "Renho: sin acuerdo, el voto sigue",
           "paragraphs": [
-            "Vito Quiles afirmó que confrontó a José Bono en un club de Madrid y que unos guardias intentaron pegarle.",
-            "También citó amenazas que atribuye a Pablo Iglesias. Son sus alegaciones, no hechos establecidos."
+            "La senadora Renho escribió que los jefes de estrategia no acordaron cerrar preguntas ni votar el recorte de escaños.",
+            "Luego dijo que el presidente reanudó la comisión sin consenso, con voto forzado a las 15:15. Son sus afirmaciones."
           ],
-          "highlightParagraph": 0,
-          "trend": "Allegation spreading in Spain",
+          "highlightParagraph": 1,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@vitoquiles",
-              "url": "https://x.com/vitoquiles/status/2135429544404471894"
+              "label": "Renho",
+              "url": "https://x.com/renho_sha/status/2135619302963490824"
+            },
+            {
+              "label": "Renho earlier",
+              "url": "https://x.com/renho_sha/status/2135610153210937553"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@vitoquiles",
-              "url": "https://x.com/vitoquiles/status/2135429544404471894"
+              "text": "Renho",
+              "url": "https://x.com/renho_sha/status/2135619302963490824"
+            },
+            {
+              "id": "104-1",
+              "text": "Renho earlier",
+              "url": "https://x.com/renho_sha/status/2135610153210937553"
             }
           ]
         }
@@ -514,127 +514,127 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-22T18:06:23.823Z",
+      "updatedAt": "2026-12-23T06:32:40.749Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Heavy discussion in Turkey",
-        "Space watchers sharing the claim",
-        "Opposition message circulating in India",
-        "Allegation spreading in Spain"
+        "Rising",
+        "Rising",
+        "Steady",
+        "Rising"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Économie",
-          "headline": "La Turquie fixe le SMIC à 36 521 lires",
+          "category": "Politique",
+          "headline": "Japon: le président force le vote sièges",
           "paragraphs": [
-            "Des posts sur X disent que le salaire minimum mensuel est désormais de 36 521 lires.",
-            "Le député Cemal Enginyurt a dit qu'il ne couvre pas les besoins de base et a moqué la bénédiction du ministre. Chiffres selon X, non vérifiés ici."
+            "Le président de la commission spéciale de la Chambre haute a, selon l'opposition, clos le débat et mis aux voix une coupe des sièges proportionnels.",
+            "Les partis hors du bloc porteur s'y sont opposés. Reprise prévue à 15h15 heure locale. L'issue n'est pas confirmée ici."
           ],
           "highlightParagraph": 0,
-          "trend": "Heavy discussion in Turkey",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@cenginyurt52",
-              "url": "https://x.com/cenginyurt52/status/2135431654080397760"
+              "label": "Taku Yamazoe",
+              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
             },
             {
-              "label": "@pusholder",
-              "url": "https://x.com/pusholder/status/2135430744893763787"
-            },
-            {
-              "label": "@bosunatiklama",
-              "url": "https://x.com/bosunatiklama/status/2135430679555084552"
+              "label": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@cenginyurt52",
-              "url": "https://x.com/cenginyurt52/status/2135431654080397760"
+              "text": "Taku Yamazoe",
+              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
             },
             {
               "id": "101-1",
-              "text": "@pusholder",
-              "url": "https://x.com/pusholder/status/2135430744893763787"
-            },
-            {
-              "id": "101-2",
-              "text": "@bosunatiklama",
-              "url": "https://x.com/bosunatiklama/status/2135430679555084552"
+              "text": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Espace",
-          "headline": "SpaceX dirait oui à la capture",
+          "category": "Politique",
+          "headline": "Shii exhorte l'opposition à bloquer le vote",
           "paragraphs": [
-            "Scott Manley a écrit que SpaceX a confirmé un essai de capture par la tour.",
-            "Ce bulletin n'a pas vérifié l'affirmation de façon indépendante. Une vidéo était jointe au post."
+            "Kazuo Shii, président du Parti communiste japonais, a écrit que l'opposition ne doit pas accepter le vote forcé sur la coupe des sièges.",
+            "Il a appelé à tous les moyens pour l'arrêter. C'est son appel sur X, pas un résultat confirmé."
           ],
           "highlightParagraph": 0,
-          "trend": "Space watchers sharing the claim",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@DJSnM",
-              "url": "https://x.com/DJSnM/status/2135431175242166521"
+              "label": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@DJSnM",
-              "url": "https://x.com/DJSnM/status/2135431175242166521"
+              "text": "Kazuo Shii",
+              "url": "https://x.com/shiikazuo/status/2135620217611145451"
             }
           ]
         },
         {
           "page": 103,
           "category": "Politique",
-          "headline": "Yadav : seul le changement éclaire",
+          "headline": "Militants protestent au froid devant la Diète",
           "paragraphs": [
-            "Akhilesh Yadav a écrit qu'il est vain d'attendre la lumière de ceux qui ont accru l'obscurité de candidats protestant la nuit.",
-            "Il a dit que la seule solution est le changement. C'est son affirmation politique, pas un rapport indépendant."
+            "L'activiste Nahoko Hishiyama a écrit que des manifestants mangeaient debout des boulettes de riz froides en regardant la Diète.",
+            "Ils ont dit ne pas abandonner face à la coupe des sièges. L'ampleur n'est pas vérifiée ici."
           ],
-          "highlightParagraph": 1,
-          "trend": "Opposition message circulating in India",
+          "highlightParagraph": 0,
+          "trend": "Steady",
           "sources": [
             {
-              "label": "@yadavakhilesh",
-              "url": "https://x.com/yadavakhilesh/status/2135431129775907294"
+              "label": "Nahoko Hishiyama",
+              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@yadavakhilesh",
-              "url": "https://x.com/yadavakhilesh/status/2135431129775907294"
+              "text": "Nahoko Hishiyama",
+              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
             }
           ]
         },
         {
           "page": 104,
           "category": "Politique",
-          "headline": "Un reporter dit un clash avec Bono",
+          "headline": "Renho: pas d'accord, le vote est maintenu",
           "paragraphs": [
-            "Vito Quiles affirme avoir confronté José Bono dans un club de Madrid et que des gardes ont tenté de le frapper.",
-            "Il cite aussi des menaces qu'il attribue à Pablo Iglesias. Ce sont ses allégations, pas des faits établis."
+            "La sénatrice Renho a écrit que les chefs de stratégie n'avaient pas convenu de clore les questions ni de voter la coupe des sièges.",
+            "Elle a ensuite dit que le président a repris sans consensus, vote forcé à 15h15. Ce sont ses affirmations."
           ],
-          "highlightParagraph": 0,
-          "trend": "Allegation spreading in Spain",
+          "highlightParagraph": 1,
+          "trend": "Rising",
           "sources": [
             {
-              "label": "@vitoquiles",
-              "url": "https://x.com/vitoquiles/status/2135429544404471894"
+              "label": "Renho",
+              "url": "https://x.com/renho_sha/status/2135619302963490824"
+            },
+            {
+              "label": "Renho earlier",
+              "url": "https://x.com/renho_sha/status/2135610153210937553"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@vitoquiles",
-              "url": "https://x.com/vitoquiles/status/2135429544404471894"
+              "text": "Renho",
+              "url": "https://x.com/renho_sha/status/2135619302963490824"
+            },
+            {
+              "id": "104-1",
+              "text": "Renho earlier",
+              "url": "https://x.com/renho_sha/status/2135610153210937553"
             }
           ]
         }
