@@ -1,128 +1,119 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-23T06:32:40.749Z",
+      "updatedAt": "2026-12-24T06:31:20.356Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Rising",
-        "Steady",
-        "Rising"
+        "Indian election integrity debate",
+        "Ayodhya road accident",
+        "Rahul Gandhi Asansol row",
+        "US gender-policy commentary"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Politics",
-          "headline": "Japan panel chair forces seat-cut vote",
+          "headline": "Andhra vote-rigging claim draws fire",
           "paragraphs": [
-            "Upper House special committee chair used his power to end debate and vote on a bill cutting proportional seats, opposition posts say.",
-            "Non-proposing parties opposed the vote. The panel was set to resume at 15:15 local time. Outcome is not confirmed here."
+            "Lawyer Prashant Bhushan shared a report claiming ECI internal papers say votes were rigged in at least two Andhra Pradesh seats in the 2024 election, and that no re-poll followed.",
+            "The claim is attributed to The Reporters' Collective. Officials have not confirmed it here; treat it as a disputed allegation, not established fact."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Indian election integrity debate",
           "sources": [
             {
-              "label": "Taku Yamazoe",
-              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
+              "label": "Prashant Bhushan on X",
+              "url": "https://x.com/pbhushan1/status/2135982696631542214"
             },
             {
-              "label": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "label": "The Reporters' Collective thread",
+              "url": "https://x.com/reporters_co/status/2135938995507056855"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Taku Yamazoe",
-              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
+              "text": "Prashant Bhushan on X",
+              "url": "https://x.com/pbhushan1/status/2135982696631542214"
             },
             {
               "id": "101-1",
-              "text": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "text": "The Reporters' Collective thread",
+              "url": "https://x.com/reporters_co/status/2135938995507056855"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politics",
-          "headline": "Shii urges opposition to block vote",
+          "category": "India",
+          "headline": "Ayodhya crash: CM offers condolences",
           "paragraphs": [
-            "Japanese Communist Party chair Kazuo Shii posted that opposition parties must not accept a forced vote on the seat-cut bill.",
-            "He called for every means to stop it. This is his appeal on X, not a confirmed parliamentary result."
+            "Uttar Pradesh Chief Minister Yogi Adityanath said a road crash in Ayodhya caused deaths and injuries. He expressed condolences and said officers were told to ensure proper care for the injured.",
+            "Details of the crash, the toll and any official inquiry were not set out in the post. Treat casualty figures as unconfirmed until authorities publish them."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Ayodhya road accident",
           "sources": [
             {
-              "label": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "label": "Yogi Adityanath on X",
+              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "text": "Yogi Adityanath on X",
+              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
             }
           ]
         },
         {
           "page": 103,
           "category": "Politics",
-          "headline": "Activists protest Diet vote in the cold",
+          "headline": "Congress hits BJP over Gandhi visit",
           "paragraphs": [
-            "Civic activist Nahoko Hishiyama posted that protesters stood outside eating cold rice balls while watching the Diet live feed.",
-            "They said they would not give up opposing cuts to lawmaker numbers. The scale of the protest is not verified here."
+            "India's Congress party said BJP workers held a 'purification' ritual after opposition leader Rahul Gandhi visited families of people killed in an accident in Asansol.",
+            "Congress called the reaction intolerant. The post is a party statement; the BJP's own account of the visit is not in this item."
           ],
           "highlightParagraph": 0,
-          "trend": "Steady",
+          "trend": "Rahul Gandhi Asansol row",
           "sources": [
             {
-              "label": "Nahoko Hishiyama",
-              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
+              "label": "Indian National Congress on X",
+              "url": "https://x.com/INCIndia/status/2135981962284413117"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Nahoko Hishiyama",
-              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
+              "text": "Indian National Congress on X",
+              "url": "https://x.com/INCIndia/status/2135981962284413117"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politics",
-          "headline": "Renho: no deal, vote still called",
+          "category": "US politics",
+          "headline": "Account restates 'two genders' line",
           "paragraphs": [
-            "Senator Renho posted that strategy chairs did not agree to end questions or vote on the seat-cut bill.",
-            "She later said the chair resumed the panel without consensus, with a forced vote set for 15:15. These are her claims."
+            "A commentary account reposting Trump material said there are only two genders and claimed Democrats pushed gender ideology into schools and law. It framed the line as protecting children.",
+            "This is partisan commentary, not a new official order or verified policy change. No independent confirmation of a fresh government action appears in the post."
           ],
           "highlightParagraph": 1,
-          "trend": "Rising",
+          "trend": "US gender-policy commentary",
           "sources": [
             {
-              "label": "Renho",
-              "url": "https://x.com/renho_sha/status/2135619302963490824"
-            },
-            {
-              "label": "Renho earlier",
-              "url": "https://x.com/renho_sha/status/2135610153210937553"
+              "label": "Trump Daily Posts on X",
+              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Renho",
-              "url": "https://x.com/renho_sha/status/2135619302963490824"
-            },
-            {
-              "id": "104-1",
-              "text": "Renho earlier",
-              "url": "https://x.com/renho_sha/status/2135610153210937553"
+              "text": "Trump Daily Posts on X",
+              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
             }
           ]
         }
@@ -130,127 +121,118 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-23T06:32:40.749Z",
+      "updatedAt": "2026-12-24T06:31:20.356Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Rising",
-        "Steady",
-        "Rising"
+        "Indian election integrity debate",
+        "Ayodhya road accident",
+        "Rahul Gandhi Asansol row",
+        "US gender-policy commentary"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Politik",
-          "headline": "Japan: ordförande tvingar fram omröstning",
+          "headline": "Påstått valfusk i Andhra väcker kritik",
           "paragraphs": [
-            "Ordföranden i överhusets specialutskott använde sin makt för att avsluta debatten och rösta om färre proportionella mandat, enligt oppositionen.",
-            "Partier utanför förslagsblocket motsatte sig. Utskottet skulle återupptas 15:15 lokal tid. Utfallet är inte bekräftat här."
+            "Advokaten Prashant Bhushan delade en rapport som hävdar att ECI:s interna handlingar säger att röster riggades i minst två valkretsar i Andhra Pradesh 2024, utan omval.",
+            "Påståendet tillskrivs The Reporters' Collective. Myndigheter har inte bekräftat det här; se det som en omstridd anklagelse, inte fastställt faktum."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Indian election integrity debate",
           "sources": [
             {
-              "label": "Taku Yamazoe",
-              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
+              "label": "Prashant Bhushan on X",
+              "url": "https://x.com/pbhushan1/status/2135982696631542214"
             },
             {
-              "label": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "label": "The Reporters' Collective thread",
+              "url": "https://x.com/reporters_co/status/2135938995507056855"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Taku Yamazoe",
-              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
+              "text": "Prashant Bhushan on X",
+              "url": "https://x.com/pbhushan1/status/2135982696631542214"
             },
             {
               "id": "101-1",
-              "text": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "text": "The Reporters' Collective thread",
+              "url": "https://x.com/reporters_co/status/2135938995507056855"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politik",
-          "headline": "Shii manar oppositionen att stoppa votum",
+          "category": "Indien",
+          "headline": "Ayodhya-krasch: CM framför kondoleanser",
           "paragraphs": [
-            "Kazuo Shii, ordförande för Japans kommunistparti, skrev att oppositionen inte får godta en forcerad omröstning om mandatminskningen.",
-            "Han uppmanade till alla medel för att stoppa den. Det är hans uppmaning på X, inte ett bekräftat resultat."
+            "Uttar Pradeshs chefsminister Yogi Adityanath sade att en trafikolycka i Ayodhya orsakade dödsfall och skador. Han framförde kondoleanser och sa att tjänstemän fått i uppdrag att ge skadade vård.",
+            "Olyckans detaljer, dödstal och eventuell utredning framgick inte i inlägget. Se siffror som obekräftade tills myndigheter publicerar dem."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Ayodhya road accident",
           "sources": [
             {
-              "label": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "label": "Yogi Adityanath on X",
+              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "text": "Yogi Adityanath on X",
+              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
             }
           ]
         },
         {
           "page": 103,
           "category": "Politik",
-          "headline": "Aktivister protesterar kallt vid riksdagen",
+          "headline": "Kongressen kritiserar BJP efter Gandhi-besök",
           "paragraphs": [
-            "Aktivisten Nahoko Hishiyama skrev att demonstranter stod ute och åt kalla risbollar medan de såg riksdagssändningen.",
-            "De sade att de inte ger upp motståndet mot färre mandat. Protestens omfattning är inte verifierad här."
+            "Indiens Kongressparti sade att BJP-anhängare höll en 'reningsritual' efter att oppositionsledaren Rahul Gandhi besökt familjer till omkomna i en olycka i Asansol.",
+            "Kongressen kallade reaktionen intolerant. Inlägget är ett partiuttalande; BJP:s egen version finns inte här."
           ],
           "highlightParagraph": 0,
-          "trend": "Steady",
+          "trend": "Rahul Gandhi Asansol row",
           "sources": [
             {
-              "label": "Nahoko Hishiyama",
-              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
+              "label": "Indian National Congress on X",
+              "url": "https://x.com/INCIndia/status/2135981962284413117"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Nahoko Hishiyama",
-              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
+              "text": "Indian National Congress on X",
+              "url": "https://x.com/INCIndia/status/2135981962284413117"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politik",
-          "headline": "Renho: ingen uppgörelse, votum ändå",
+          "category": "USA-politik",
+          "headline": "Konto upprepar linjen om två kön",
           "paragraphs": [
-            "Senator Renho skrev att gruppledarna inte enades om att avsluta frågor eller rösta om mandatminskningen.",
-            "Hon skrev senare att ordföranden återupptog utskottet utan konsensus, med forcerat votum 15:15. Påståendena är hennes."
+            "Ett kommentarkonto som återger Trump-material sade att det bara finns två kön och hävdade att demokrater drivit könsideologi in i skolor och lag. Det ramades som att skydda barn.",
+            "Detta är partipolitisk kommentar, inte en ny officiell order eller verifierad policyändring. Inlägget ger ingen oberoende bekräftelse av en ny myndighetsåtgärd."
           ],
           "highlightParagraph": 1,
-          "trend": "Rising",
+          "trend": "US gender-policy commentary",
           "sources": [
             {
-              "label": "Renho",
-              "url": "https://x.com/renho_sha/status/2135619302963490824"
-            },
-            {
-              "label": "Renho earlier",
-              "url": "https://x.com/renho_sha/status/2135610153210937553"
+              "label": "Trump Daily Posts on X",
+              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Renho",
-              "url": "https://x.com/renho_sha/status/2135619302963490824"
-            },
-            {
-              "id": "104-1",
-              "text": "Renho earlier",
-              "url": "https://x.com/renho_sha/status/2135610153210937553"
+              "text": "Trump Daily Posts on X",
+              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
             }
           ]
         }
@@ -258,127 +240,118 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-23T06:32:40.749Z",
+      "updatedAt": "2026-12-24T06:31:20.356Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Rising",
-        "Steady",
-        "Rising"
+        "Indian election integrity debate",
+        "Ayodhya road accident",
+        "Rahul Gandhi Asansol row",
+        "US gender-policy commentary"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Politik",
-          "headline": "Japan: Vorsitz erzwingt Sitz-Abstimmung",
+          "headline": "Wahlbetrugsvorwurf in Andhra",
           "paragraphs": [
-            "Der Vorsitzende des Oberhaus-Sonderausschusses nutzte laut Opposition seine Befugnis, die Debatte zu beenden und über weniger Verhältniswahlmandate abzustimmen.",
-            "Parteien außerhalb des Vorschlagsblocks waren dagegen. Wiederbeginn um 15:15 Ortszeit. Ergebnis hier nicht bestätigt."
+            "Anwalt Prashant Bhushan teilte einen Bericht, wonach interne ECI-Unterlagen Stimmenbetrug in mindestens zwei Wahlkreisen in Andhra Pradesh 2024 anerkennen und kein Neuwahl folgte.",
+            "Die Behauptung stammt von The Reporters' Collective. Behörden haben sie hier nicht bestätigt; es bleibt eine umstrittene Anschuldigung, kein erwiesener Fakt."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Indian election integrity debate",
           "sources": [
             {
-              "label": "Taku Yamazoe",
-              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
+              "label": "Prashant Bhushan on X",
+              "url": "https://x.com/pbhushan1/status/2135982696631542214"
             },
             {
-              "label": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "label": "The Reporters' Collective thread",
+              "url": "https://x.com/reporters_co/status/2135938995507056855"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Taku Yamazoe",
-              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
+              "text": "Prashant Bhushan on X",
+              "url": "https://x.com/pbhushan1/status/2135982696631542214"
             },
             {
               "id": "101-1",
-              "text": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "text": "The Reporters' Collective thread",
+              "url": "https://x.com/reporters_co/status/2135938995507056855"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politik",
-          "headline": "Shii fordert Opposition zum Blockieren auf",
+          "category": "Indien",
+          "headline": "Ayodhya-Unfall: CM spricht Beileid aus",
           "paragraphs": [
-            "Kazuo Shii, Vorsitzender der Kommunistischen Partei Japans, schrieb, die Opposition dürfe die erzwungene Abstimmung nicht hinnehmen.",
-            "Er verlangte alle Mittel, sie zu stoppen. Das ist sein Appell auf X, kein bestätigtes Parlamentsergebnis."
+            "Der Chefminister von Uttar Pradesh, Yogi Adityanath, sagte, ein Verkehrsunfall in Ayodhya habe Tote und Verletzte gefordert. Er sprach Beileid aus und wies Beamte an, die Verletzten zu versorgen.",
+            "Details, Opferzahlen und eine mögliche Untersuchung standen nicht im Beitrag. Zahlen gelten als unbestätigt, bis Behörden sie veröffentlichen."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Ayodhya road accident",
           "sources": [
             {
-              "label": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "label": "Yogi Adityanath on X",
+              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "text": "Yogi Adityanath on X",
+              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
             }
           ]
         },
         {
           "page": 103,
           "category": "Politik",
-          "headline": "Aktivisten protestieren kalt vor Parlament",
+          "headline": "Kongress kritisiert BJP nach Gandhi-Besuch",
           "paragraphs": [
-            "Aktivistin Nahoko Hishiyama schrieb, Demonstranten standen draußen, aßen kalte Reisbällchen und sahen die Parlamentsübertragung.",
-            "Sie wollten den Widerstand gegen weniger Mandate nicht aufgeben. Die Größe ist hier nicht belegt."
+            "Die indische Kongresspartei sagte, BJP-Anhänger hätten ein 'Reinigungsritual' abgehalten, nachdem Oppositionsführer Rahul Gandhi Familien von Unfallopfern in Asansol besucht hatte.",
+            "Die Kongress nannte die Reaktion intolerant. Der Beitrag ist eine Parteierklärung; die Sicht der BJP fehlt hier."
           ],
           "highlightParagraph": 0,
-          "trend": "Steady",
+          "trend": "Rahul Gandhi Asansol row",
           "sources": [
             {
-              "label": "Nahoko Hishiyama",
-              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
+              "label": "Indian National Congress on X",
+              "url": "https://x.com/INCIndia/status/2135981962284413117"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Nahoko Hishiyama",
-              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
+              "text": "Indian National Congress on X",
+              "url": "https://x.com/INCIndia/status/2135981962284413117"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politik",
-          "headline": "Renho: keine Einigung, Abstimmung doch",
+          "category": "US-Politik",
+          "headline": "Konto wiederholt 'zwei Geschlechter'",
           "paragraphs": [
-            "Senatorin Renho schrieb, die Fraktionsgeschäftsführer hätten kein Ende der Fragen oder eine Abstimmung vereinbart.",
-            "Später sagte sie, der Vorsitz habe ohne Konsens wieder aufgenommen, Zwangsabstimmung um 15:15. Es sind ihre Angaben."
+            "Ein Kommentar-Konto mit Trump-Material sagte, es gebe nur zwei Geschlechter, und behauptete, Demokraten hätten Geschlechterideologie in Schulen und Recht gedrängt. Es stellte das als Kinderschutz dar.",
+            "Das ist parteiischer Kommentar, keine neue amtliche Anordnung oder bestätigte Politikänderung. Eine unabhängige Bestätigung einer neuen Regierungsmaßnahme fehlt."
           ],
           "highlightParagraph": 1,
-          "trend": "Rising",
+          "trend": "US gender-policy commentary",
           "sources": [
             {
-              "label": "Renho",
-              "url": "https://x.com/renho_sha/status/2135619302963490824"
-            },
-            {
-              "label": "Renho earlier",
-              "url": "https://x.com/renho_sha/status/2135610153210937553"
+              "label": "Trump Daily Posts on X",
+              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Renho",
-              "url": "https://x.com/renho_sha/status/2135619302963490824"
-            },
-            {
-              "id": "104-1",
-              "text": "Renho earlier",
-              "url": "https://x.com/renho_sha/status/2135610153210937553"
+              "text": "Trump Daily Posts on X",
+              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
             }
           ]
         }
@@ -386,127 +359,118 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-23T06:32:40.749Z",
+      "updatedAt": "2026-12-24T06:31:20.356Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Rising",
-        "Steady",
-        "Rising"
+        "Indian election integrity debate",
+        "Ayodhya road accident",
+        "Rahul Gandhi Asansol row",
+        "US gender-policy commentary"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Política",
-          "headline": "Japón: presidente fuerza voto de escaños",
+          "headline": "Denuncia de fraude electoral en Andhra",
           "paragraphs": [
-            "El presidente de la comisión especial del Senado usó su poder para cerrar el debate y votar un recorte de escaños proporcionales, según la oposición.",
-            "Los partidos ajenos al bloque proponente se opusieron. La sesión volvería a las 15:15 hora local. El resultado no está confirmado aquí."
+            "El abogado Prashant Bhushan compartió un informe que afirma que documentos internos de la ECI reconocen votos amañados en al menos dos escaños de Andhra Pradesh en 2024, sin nueva votación.",
+            "La afirmación se atribuye a The Reporters' Collective. Las autoridades no lo han confirmado aquí; es una alegación en disputa, no un hecho probado."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Indian election integrity debate",
           "sources": [
             {
-              "label": "Taku Yamazoe",
-              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
+              "label": "Prashant Bhushan on X",
+              "url": "https://x.com/pbhushan1/status/2135982696631542214"
             },
             {
-              "label": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "label": "The Reporters' Collective thread",
+              "url": "https://x.com/reporters_co/status/2135938995507056855"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Taku Yamazoe",
-              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
+              "text": "Prashant Bhushan on X",
+              "url": "https://x.com/pbhushan1/status/2135982696631542214"
             },
             {
               "id": "101-1",
-              "text": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "text": "The Reporters' Collective thread",
+              "url": "https://x.com/reporters_co/status/2135938995507056855"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Política",
-          "headline": "Shii pide a la oposición bloquear el voto",
+          "category": "India",
+          "headline": "Accidente en Ayodhya: el CM da el pésame",
           "paragraphs": [
-            "Kazuo Shii, presidente del Partido Comunista de Japón, escribió que la oposición no debe aceptar el voto forzado sobre el recorte de escaños.",
-            "Pidió usar todos los medios para frenarlo. Es su llamamiento en X, no un resultado parlamentario confirmado."
+            "El ministro principal de Uttar Pradesh, Yogi Adityanath, dijo que un accidente de tráfico en Ayodhya causó muertes y heridos. Expresó condolencias y ordenó atención adecuada a los heridos.",
+            "El post no detalla el siniestro, el balance ni una investigación. Las cifras siguen sin confirmar hasta que las publiquen las autoridades."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Ayodhya road accident",
           "sources": [
             {
-              "label": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "label": "Yogi Adityanath on X",
+              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "text": "Yogi Adityanath on X",
+              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
             }
           ]
         },
         {
           "page": 103,
           "category": "Política",
-          "headline": "Activistas protestan al frío ante la Dieta",
+          "headline": "El Congreso critica al BJP por visita de Gandhi",
           "paragraphs": [
-            "La activista Nahoko Hishiyama escribió que manifestantes comían de pie bolas de arroz frías mientras veían la señal de la Dieta.",
-            "Dijeron que no cederían ante el recorte de escaños. La magnitud no está verificada aquí."
+            "El Congreso de India dijo que simpatizantes del BJP hicieron un ritual de 'purificación' tras la visita del líder opositor Rahul Gandhi a familias de fallecidos en un accidente en Asansol.",
+            "El Congreso calificó la reacción de intolerante. Es un comunicado de partido; no incluye la versión del BJP."
           ],
           "highlightParagraph": 0,
-          "trend": "Steady",
+          "trend": "Rahul Gandhi Asansol row",
           "sources": [
             {
-              "label": "Nahoko Hishiyama",
-              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
+              "label": "Indian National Congress on X",
+              "url": "https://x.com/INCIndia/status/2135981962284413117"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Nahoko Hishiyama",
-              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
+              "text": "Indian National Congress on X",
+              "url": "https://x.com/INCIndia/status/2135981962284413117"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Política",
-          "headline": "Renho: sin acuerdo, el voto sigue",
+          "category": "Política de EE. UU.",
+          "headline": "Cuenta reitera la línea de dos géneros",
           "paragraphs": [
-            "La senadora Renho escribió que los jefes de estrategia no acordaron cerrar preguntas ni votar el recorte de escaños.",
-            "Luego dijo que el presidente reanudó la comisión sin consenso, con voto forzado a las 15:15. Son sus afirmaciones."
+            "Una cuenta de comentario que reproduce material de Trump dijo que solo hay dos géneros y afirmó que los demócratas impulsaron ideología de género en escuelas y leyes. Lo presentó como protección de menores.",
+            "Es comentario partidista, no una orden oficial nueva ni un cambio de política verificado. El post no aporta confirmación independiente de una acción gubernamental reciente."
           ],
           "highlightParagraph": 1,
-          "trend": "Rising",
+          "trend": "US gender-policy commentary",
           "sources": [
             {
-              "label": "Renho",
-              "url": "https://x.com/renho_sha/status/2135619302963490824"
-            },
-            {
-              "label": "Renho earlier",
-              "url": "https://x.com/renho_sha/status/2135610153210937553"
+              "label": "Trump Daily Posts on X",
+              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Renho",
-              "url": "https://x.com/renho_sha/status/2135619302963490824"
-            },
-            {
-              "id": "104-1",
-              "text": "Renho earlier",
-              "url": "https://x.com/renho_sha/status/2135610153210937553"
+              "text": "Trump Daily Posts on X",
+              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
             }
           ]
         }
@@ -514,127 +478,118 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-23T06:32:40.749Z",
+      "updatedAt": "2026-12-24T06:31:20.356Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Rising",
-        "Rising",
-        "Steady",
-        "Rising"
+        "Indian election integrity debate",
+        "Ayodhya road accident",
+        "Rahul Gandhi Asansol row",
+        "US gender-policy commentary"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Politique",
-          "headline": "Japon: le président force le vote sièges",
+          "headline": "Allégation de fraude électorale en Andhra",
           "paragraphs": [
-            "Le président de la commission spéciale de la Chambre haute a, selon l'opposition, clos le débat et mis aux voix une coupe des sièges proportionnels.",
-            "Les partis hors du bloc porteur s'y sont opposés. Reprise prévue à 15h15 heure locale. L'issue n'est pas confirmée ici."
+            "L'avocat Prashant Bhushan a partagé un rapport selon lequel des documents internes de l'ECI reconnaissent des votes truqués dans au moins deux sièges de l'Andhra Pradesh en 2024, sans nouveau scrutin.",
+            "L'affirmation est attribuée à The Reporters' Collective. Les autorités ne l'ont pas confirmée ici; c'est une allégation contestée, pas un fait établi."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Indian election integrity debate",
           "sources": [
             {
-              "label": "Taku Yamazoe",
-              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
+              "label": "Prashant Bhushan on X",
+              "url": "https://x.com/pbhushan1/status/2135982696631542214"
             },
             {
-              "label": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "label": "The Reporters' Collective thread",
+              "url": "https://x.com/reporters_co/status/2135938995507056855"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Taku Yamazoe",
-              "url": "https://x.com/pioneertaku84/status/2135618076649611625"
+              "text": "Prashant Bhushan on X",
+              "url": "https://x.com/pbhushan1/status/2135982696631542214"
             },
             {
               "id": "101-1",
-              "text": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "text": "The Reporters' Collective thread",
+              "url": "https://x.com/reporters_co/status/2135938995507056855"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Politique",
-          "headline": "Shii exhorte l'opposition à bloquer le vote",
+          "category": "Inde",
+          "headline": "Accident à Ayodhya: condoléances du CM",
           "paragraphs": [
-            "Kazuo Shii, président du Parti communiste japonais, a écrit que l'opposition ne doit pas accepter le vote forcé sur la coupe des sièges.",
-            "Il a appelé à tous les moyens pour l'arrêter. C'est son appel sur X, pas un résultat confirmé."
+            "Le ministre en chef de l'Uttar Pradesh, Yogi Adityanath, a dit qu'un accident de la route à Ayodhya avait fait des morts et des blessés. Il a présenté ses condoléances et demandé des soins aux blessés.",
+            "Le message ne précise ni le bilan ni une enquête. Les chiffres restent non confirmés tant que les autorités ne les publient pas."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Ayodhya road accident",
           "sources": [
             {
-              "label": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "label": "Yogi Adityanath on X",
+              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Kazuo Shii",
-              "url": "https://x.com/shiikazuo/status/2135620217611145451"
+              "text": "Yogi Adityanath on X",
+              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
             }
           ]
         },
         {
           "page": 103,
           "category": "Politique",
-          "headline": "Militants protestent au froid devant la Diète",
+          "headline": "Le Congrès critique le BJP après la visite de Gandhi",
           "paragraphs": [
-            "L'activiste Nahoko Hishiyama a écrit que des manifestants mangeaient debout des boulettes de riz froides en regardant la Diète.",
-            "Ils ont dit ne pas abandonner face à la coupe des sièges. L'ampleur n'est pas vérifiée ici."
+            "Le Congrès indien a dit que des militants du BJP avaient tenu un rituel de 'purification' après la visite du chef de l'opposition Rahul Gandhi auprès de familles de victimes d'un accident à Asansol.",
+            "Le Congrès a jugé la réaction intolérante. C'est une déclaration de parti; la version du BJP n'y figure pas."
           ],
           "highlightParagraph": 0,
-          "trend": "Steady",
+          "trend": "Rahul Gandhi Asansol row",
           "sources": [
             {
-              "label": "Nahoko Hishiyama",
-              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
+              "label": "Indian National Congress on X",
+              "url": "https://x.com/INCIndia/status/2135981962284413117"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Nahoko Hishiyama",
-              "url": "https://x.com/nahokohishiyama/status/2135621128265842711"
+              "text": "Indian National Congress on X",
+              "url": "https://x.com/INCIndia/status/2135981962284413117"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politique",
-          "headline": "Renho: pas d'accord, le vote est maintenu",
+          "category": "Politique US",
+          "headline": "Un compte répète la ligne des deux genres",
           "paragraphs": [
-            "La sénatrice Renho a écrit que les chefs de stratégie n'avaient pas convenu de clore les questions ni de voter la coupe des sièges.",
-            "Elle a ensuite dit que le président a repris sans consensus, vote forcé à 15h15. Ce sont ses affirmations."
+            "Un compte de commentaire reprenant des propos de Trump a dit qu'il n'y a que deux genres et a affirmé que les démocrates ont poussé l'idéologie de genre dans les écoles et la loi. Il l'a présenté comme une protection des enfants.",
+            "C'est un commentaire partisan, pas un nouvel ordre officiel ni un changement de politique vérifié. Le message n'apporte pas de confirmation indépendante d'une action gouvernementale nouvelle."
           ],
           "highlightParagraph": 1,
-          "trend": "Rising",
+          "trend": "US gender-policy commentary",
           "sources": [
             {
-              "label": "Renho",
-              "url": "https://x.com/renho_sha/status/2135619302963490824"
-            },
-            {
-              "label": "Renho earlier",
-              "url": "https://x.com/renho_sha/status/2135610153210937553"
+              "label": "Trump Daily Posts on X",
+              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Renho",
-              "url": "https://x.com/renho_sha/status/2135619302963490824"
-            },
-            {
-              "id": "104-1",
-              "text": "Renho earlier",
-              "url": "https://x.com/renho_sha/status/2135610153210937553"
+              "text": "Trump Daily Posts on X",
+              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
             }
           ]
         }
