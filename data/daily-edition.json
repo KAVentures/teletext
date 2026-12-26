@@ -1,119 +1,135 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-26",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-24T06:31:20.356Z",
+      "updatedAt": "2026-12-26T06:30:13.050Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Indian election integrity debate",
-        "Ayodhya road accident",
-        "Rahul Gandhi Asansol row",
-        "US gender-policy commentary"
+        "policy",
+        "reported",
+        "disputed",
+        "reported",
+        "alleged"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politics",
-          "headline": "Andhra vote-rigging claim draws fire",
+          "category": "Trade",
+          "headline": "US to tighten AI chip exports to China",
           "paragraphs": [
-            "Lawyer Prashant Bhushan shared a report claiming ECI internal papers say votes were rigged in at least two Andhra Pradesh seats in the 2024 election, and that no re-poll followed.",
-            "The claim is attributed to The Reporters' Collective. Officials have not confirmed it here; treat it as a disputed allegation, not established fact."
+            "Firstpost reports a Washington move to tighten AI chip exports to China.",
+            "It appears in a roundup alongside other global items."
           ],
           "highlightParagraph": 0,
-          "trend": "Indian election integrity debate",
+          "trend": "policy",
           "sources": [
             {
-              "label": "Prashant Bhushan on X",
-              "url": "https://x.com/pbhushan1/status/2135982696631542214"
-            },
-            {
-              "label": "The Reporters' Collective thread",
-              "url": "https://x.com/reporters_co/status/2135938995507056855"
+              "label": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Prashant Bhushan on X",
-              "url": "https://x.com/pbhushan1/status/2135982696631542214"
-            },
-            {
-              "id": "101-1",
-              "text": "The Reporters' Collective thread",
-              "url": "https://x.com/reporters_co/status/2135938995507056855"
+              "text": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ]
         },
         {
           "page": 102,
-          "category": "India",
-          "headline": "Ayodhya crash: CM offers condolences",
+          "category": "Disaster",
+          "headline": "Deadly floods reported in the Congo",
           "paragraphs": [
-            "Uttar Pradesh Chief Minister Yogi Adityanath said a road crash in Ayodhya caused deaths and injuries. He expressed condolences and said officers were told to ensure proper care for the injured.",
-            "Details of the crash, the toll and any official inquiry were not set out in the post. Treat casualty figures as unconfirmed until authorities publish them."
+            "A Firstpost roundup includes deadly floods in Congo among the day's events.",
+            "The post gives no further casualty details."
           ],
           "highlightParagraph": 0,
-          "trend": "Ayodhya road accident",
+          "trend": "reported",
           "sources": [
             {
-              "label": "Yogi Adityanath on X",
-              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
+              "label": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Yogi Adityanath on X",
-              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
+              "text": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politics",
-          "headline": "Congress hits BJP over Gandhi visit",
+          "category": "Conflict",
+          "headline": "Russia claims 3210 Ukraine truce breaks",
           "paragraphs": [
-            "India's Congress party said BJP workers held a 'purification' ritual after opposition leader Rahul Gandhi visited families of people killed in an accident in Asansol.",
-            "Congress called the reaction intolerant. The post is a party statement; the BJP's own account of the visit is not in this item."
+            "Coverage tallies note Russia's claim of 3,210 ceasefire violations by Ukraine.",
+            "Kyiv and allies typically dispute Russian violation counts."
           ],
           "highlightParagraph": 0,
-          "trend": "Rahul Gandhi Asansol row",
+          "trend": "disputed",
           "sources": [
             {
-              "label": "Indian National Congress on X",
-              "url": "https://x.com/INCIndia/status/2135981962284413117"
+              "label": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Indian National Congress on X",
-              "url": "https://x.com/INCIndia/status/2135981962284413117"
+              "text": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ]
         },
         {
           "page": 104,
-          "category": "US politics",
-          "headline": "Account restates 'two genders' line",
+          "category": "Security",
+          "headline": "Funeral bombing in Pakistan kills 27",
           "paragraphs": [
-            "A commentary account reposting Trump material said there are only two genders and claimed Democrats pushed gender ideology into schools and law. It framed the line as protecting children.",
-            "This is partisan commentary, not a new official order or verified policy change. No independent confirmation of a fresh government action appears in the post."
+            "News aggregates cite a Pakistan funeral bombing that left 27 dead.",
+            "The summaries do not name a responsible group."
           ],
-          "highlightParagraph": 1,
-          "trend": "US gender-policy commentary",
+          "highlightParagraph": 0,
+          "trend": "reported",
           "sources": [
             {
-              "label": "Trump Daily Posts on X",
-              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
+              "label": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Trump Daily Posts on X",
-              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
+              "text": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Security",
+          "headline": "Intel said to link Russia to Serbia blast",
+          "paragraphs": [
+            "Analyst Carol J Williams cites Western intel tying Russia to a deadly Serbian arms-plant blast.",
+            "The allegation is a reported finding and is not confirmed here."
+          ],
+          "highlightParagraph": 0,
+          "trend": "alleged",
+          "sources": [
+            {
+              "label": "Carol J Williams",
+              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Carol J Williams",
+              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
             }
           ]
         }
@@ -121,118 +137,134 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-24T06:31:20.356Z",
+      "updatedAt": "2026-12-26T06:30:13.050Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Indian election integrity debate",
-        "Ayodhya road accident",
-        "Rahul Gandhi Asansol row",
-        "US gender-policy commentary"
+        "policy",
+        "reported",
+        "disputed",
+        "reported",
+        "alleged"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politik",
-          "headline": "Påstått valfusk i Andhra väcker kritik",
+          "category": "Handel",
+          "headline": "USA ska skärpa AI-chipexport till Kina",
           "paragraphs": [
-            "Advokaten Prashant Bhushan delade en rapport som hävdar att ECI:s interna handlingar säger att röster riggades i minst två valkretsar i Andhra Pradesh 2024, utan omval.",
-            "Påståendet tillskrivs The Reporters' Collective. Myndigheter har inte bekräftat det här; se det som en omstridd anklagelse, inte fastställt faktum."
+            "Firstpost rapporterar att Washington går vidare med att skärpa AI-chipexporten till Kina.",
+            "Det nämns i en översikt tillsammans med andra globala punkter."
           ],
           "highlightParagraph": 0,
-          "trend": "Indian election integrity debate",
+          "trend": "policy",
           "sources": [
             {
-              "label": "Prashant Bhushan on X",
-              "url": "https://x.com/pbhushan1/status/2135982696631542214"
-            },
-            {
-              "label": "The Reporters' Collective thread",
-              "url": "https://x.com/reporters_co/status/2135938995507056855"
+              "label": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Prashant Bhushan on X",
-              "url": "https://x.com/pbhushan1/status/2135982696631542214"
-            },
-            {
-              "id": "101-1",
-              "text": "The Reporters' Collective thread",
-              "url": "https://x.com/reporters_co/status/2135938995507056855"
+              "text": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Indien",
-          "headline": "Ayodhya-krasch: CM framför kondoleanser",
+          "category": "Katastrof",
+          "headline": "Dödliga översvämningar rapporteras i Kongo",
           "paragraphs": [
-            "Uttar Pradeshs chefsminister Yogi Adityanath sade att en trafikolycka i Ayodhya orsakade dödsfall och skador. Han framförde kondoleanser och sa att tjänstemän fått i uppdrag att ge skadade vård.",
-            "Olyckans detaljer, dödstal och eventuell utredning framgick inte i inlägget. Se siffror som obekräftade tills myndigheter publicerar dem."
+            "En Firstpost-översikt tar upp dödliga översvämningar i Kongo bland dagens händelser.",
+            "Inlägget ger inga ytterligare uppgifter om offer."
           ],
           "highlightParagraph": 0,
-          "trend": "Ayodhya road accident",
+          "trend": "reported",
           "sources": [
             {
-              "label": "Yogi Adityanath on X",
-              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
+              "label": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Yogi Adityanath on X",
-              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
+              "text": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politik",
-          "headline": "Kongressen kritiserar BJP efter Gandhi-besök",
+          "category": "Konflikt",
+          "headline": "Ryssland hävdar 3210 vapenvilobrott av Ukraina",
           "paragraphs": [
-            "Indiens Kongressparti sade att BJP-anhängare höll en 'reningsritual' efter att oppositionsledaren Rahul Gandhi besökt familjer till omkomna i en olycka i Asansol.",
-            "Kongressen kallade reaktionen intolerant. Inlägget är ett partiuttalande; BJP:s egen version finns inte här."
+            "Sammanställningar noterar Rysslands påstående om 3 210 vapenvilobrott från Ukraina.",
+            "Kiev och allierade bestrider vanligen ryska brottsräkningar."
           ],
           "highlightParagraph": 0,
-          "trend": "Rahul Gandhi Asansol row",
+          "trend": "disputed",
           "sources": [
             {
-              "label": "Indian National Congress on X",
-              "url": "https://x.com/INCIndia/status/2135981962284413117"
+              "label": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Indian National Congress on X",
-              "url": "https://x.com/INCIndia/status/2135981962284413117"
+              "text": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ]
         },
         {
           "page": 104,
-          "category": "USA-politik",
-          "headline": "Konto upprepar linjen om två kön",
+          "category": "Säkerhet",
+          "headline": "Begravningsbombning i Pakistan dödar 27",
           "paragraphs": [
-            "Ett kommentarkonto som återger Trump-material sade att det bara finns två kön och hävdade att demokrater drivit könsideologi in i skolor och lag. Det ramades som att skydda barn.",
-            "Detta är partipolitisk kommentar, inte en ny officiell order eller verifierad policyändring. Inlägget ger ingen oberoende bekräftelse av en ny myndighetsåtgärd."
+            "Nyhetssammanställningar nämner en begravningsbombning i Pakistan som dödade 27.",
+            "Sammanfattningarna namnger ingen ansvarig grupp."
           ],
-          "highlightParagraph": 1,
-          "trend": "US gender-policy commentary",
+          "highlightParagraph": 0,
+          "trend": "reported",
           "sources": [
             {
-              "label": "Trump Daily Posts on X",
-              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
+              "label": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Trump Daily Posts on X",
-              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
+              "text": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Säkerhet",
+          "headline": "Underrättelse sägs koppla Ryssland till Serbien-blast",
+          "paragraphs": [
+            "Analytikern Carol J Williams citerar västlig underrättelse som kopplar Ryssland till en dödlig explosion vid en serbisk vapenfabrik.",
+            "Påståendet är en rapporterad slutsats och bekräftas inte här."
+          ],
+          "highlightParagraph": 0,
+          "trend": "alleged",
+          "sources": [
+            {
+              "label": "Carol J Williams",
+              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Carol J Williams",
+              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
             }
           ]
         }
@@ -240,118 +272,134 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-24T06:31:20.356Z",
+      "updatedAt": "2026-12-26T06:30:13.050Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Indian election integrity debate",
-        "Ayodhya road accident",
-        "Rahul Gandhi Asansol row",
-        "US gender-policy commentary"
+        "policy",
+        "reported",
+        "disputed",
+        "reported",
+        "alleged"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politik",
-          "headline": "Wahlbetrugsvorwurf in Andhra",
+          "category": "Handel",
+          "headline": "USA will KI-Chip-Exporte nach China verschärfen",
           "paragraphs": [
-            "Anwalt Prashant Bhushan teilte einen Bericht, wonach interne ECI-Unterlagen Stimmenbetrug in mindestens zwei Wahlkreisen in Andhra Pradesh 2024 anerkennen und kein Neuwahl folgte.",
-            "Die Behauptung stammt von The Reporters' Collective. Behörden haben sie hier nicht bestätigt; es bleibt eine umstrittene Anschuldigung, kein erwiesener Fakt."
+            "Firstpost berichtet von einem Schritt Washingtons, die Exporte von KI-Chips nach China zu verschärfen.",
+            "Er steht in einem Überblick neben anderen globalen Themen."
           ],
           "highlightParagraph": 0,
-          "trend": "Indian election integrity debate",
+          "trend": "policy",
           "sources": [
             {
-              "label": "Prashant Bhushan on X",
-              "url": "https://x.com/pbhushan1/status/2135982696631542214"
-            },
-            {
-              "label": "The Reporters' Collective thread",
-              "url": "https://x.com/reporters_co/status/2135938995507056855"
+              "label": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Prashant Bhushan on X",
-              "url": "https://x.com/pbhushan1/status/2135982696631542214"
-            },
-            {
-              "id": "101-1",
-              "text": "The Reporters' Collective thread",
-              "url": "https://x.com/reporters_co/status/2135938995507056855"
+              "text": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Indien",
-          "headline": "Ayodhya-Unfall: CM spricht Beileid aus",
+          "category": "Katastrophe",
+          "headline": "Tödliche Überschwemmungen im Kongo gemeldet",
           "paragraphs": [
-            "Der Chefminister von Uttar Pradesh, Yogi Adityanath, sagte, ein Verkehrsunfall in Ayodhya habe Tote und Verletzte gefordert. Er sprach Beileid aus und wies Beamte an, die Verletzten zu versorgen.",
-            "Details, Opferzahlen und eine mögliche Untersuchung standen nicht im Beitrag. Zahlen gelten als unbestätigt, bis Behörden sie veröffentlichen."
+            "Ein Firstpost-Überblick nennt tödliche Überschwemmungen im Kongo unter den Tagesereignissen.",
+            "Der Beitrag nennt keine weiteren Opferzahlen."
           ],
           "highlightParagraph": 0,
-          "trend": "Ayodhya road accident",
+          "trend": "reported",
           "sources": [
             {
-              "label": "Yogi Adityanath on X",
-              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
+              "label": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Yogi Adityanath on X",
-              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
+              "text": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politik",
-          "headline": "Kongress kritisiert BJP nach Gandhi-Besuch",
+          "category": "Konflikt",
+          "headline": "Russland behauptet 3210 Waffenstillstandsbrüche",
           "paragraphs": [
-            "Die indische Kongresspartei sagte, BJP-Anhänger hätten ein 'Reinigungsritual' abgehalten, nachdem Oppositionsführer Rahul Gandhi Familien von Unfallopfern in Asansol besucht hatte.",
-            "Die Kongress nannte die Reaktion intolerant. Der Beitrag ist eine Parteierklärung; die Sicht der BJP fehlt hier."
+            "Berichtsübersichten nennen Russlands Behauptung von 3.210 Waffenstillstandsverletzungen durch die Ukraine.",
+            "Kiew und Verbündete bestreiten russische Verstoßzahlen üblicherweise."
           ],
           "highlightParagraph": 0,
-          "trend": "Rahul Gandhi Asansol row",
+          "trend": "disputed",
           "sources": [
             {
-              "label": "Indian National Congress on X",
-              "url": "https://x.com/INCIndia/status/2135981962284413117"
+              "label": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Indian National Congress on X",
-              "url": "https://x.com/INCIndia/status/2135981962284413117"
+              "text": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ]
         },
         {
           "page": 104,
-          "category": "US-Politik",
-          "headline": "Konto wiederholt 'zwei Geschlechter'",
+          "category": "Sicherheit",
+          "headline": "Bombenanschlag auf Beerdigung in Pakistan: 27 Tote",
           "paragraphs": [
-            "Ein Kommentar-Konto mit Trump-Material sagte, es gebe nur zwei Geschlechter, und behauptete, Demokraten hätten Geschlechterideologie in Schulen und Recht gedrängt. Es stellte das als Kinderschutz dar.",
-            "Das ist parteiischer Kommentar, keine neue amtliche Anordnung oder bestätigte Politikänderung. Eine unabhängige Bestätigung einer neuen Regierungsmaßnahme fehlt."
+            "Nachrichtenzusammenfassungen nennen einen Bombenanschlag auf eine Beerdigung in Pakistan mit 27 Toten.",
+            "Die Übersichten nennen keine verantwortliche Gruppe."
           ],
-          "highlightParagraph": 1,
-          "trend": "US gender-policy commentary",
+          "highlightParagraph": 0,
+          "trend": "reported",
           "sources": [
             {
-              "label": "Trump Daily Posts on X",
-              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
+              "label": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Trump Daily Posts on X",
-              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
+              "text": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Sicherheit",
+          "headline": "Geheimdienst soll Russland mit Serbien-Explosion verknüpfen",
+          "paragraphs": [
+            "Die Analystin Carol J Williams zitiert westliche Dienste, die Russland mit einer tödlichen Explosion in einem serbischen Rüstungswerk in Verbindung bringen.",
+            "Die Behauptung ist ein berichteter Befund und hier nicht bestätigt."
+          ],
+          "highlightParagraph": 0,
+          "trend": "alleged",
+          "sources": [
+            {
+              "label": "Carol J Williams",
+              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Carol J Williams",
+              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
             }
           ]
         }
@@ -359,118 +407,134 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-24T06:31:20.356Z",
+      "updatedAt": "2026-12-26T06:30:13.050Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Indian election integrity debate",
-        "Ayodhya road accident",
-        "Rahul Gandhi Asansol row",
-        "US gender-policy commentary"
+        "policy",
+        "reported",
+        "disputed",
+        "reported",
+        "alleged"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Política",
-          "headline": "Denuncia de fraude electoral en Andhra",
+          "category": "Comercio",
+          "headline": "EE.UU. endurecerá exportaciones de chips IA a China",
           "paragraphs": [
-            "El abogado Prashant Bhushan compartió un informe que afirma que documentos internos de la ECI reconocen votos amañados en al menos dos escaños de Andhra Pradesh en 2024, sin nueva votación.",
-            "La afirmación se atribuye a The Reporters' Collective. Las autoridades no lo han confirmado aquí; es una alegación en disputa, no un hecho probado."
+            "Firstpost informa de un movimiento de Washington para endurecer las exportaciones de chips de IA a China.",
+            "Aparece en un resumen junto a otros temas globales."
           ],
           "highlightParagraph": 0,
-          "trend": "Indian election integrity debate",
+          "trend": "policy",
           "sources": [
             {
-              "label": "Prashant Bhushan on X",
-              "url": "https://x.com/pbhushan1/status/2135982696631542214"
-            },
-            {
-              "label": "The Reporters' Collective thread",
-              "url": "https://x.com/reporters_co/status/2135938995507056855"
+              "label": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Prashant Bhushan on X",
-              "url": "https://x.com/pbhushan1/status/2135982696631542214"
-            },
-            {
-              "id": "101-1",
-              "text": "The Reporters' Collective thread",
-              "url": "https://x.com/reporters_co/status/2135938995507056855"
+              "text": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ]
         },
         {
           "page": 102,
-          "category": "India",
-          "headline": "Accidente en Ayodhya: el CM da el pésame",
+          "category": "Desastre",
+          "headline": "Se reportan inundaciones mortales en el Congo",
           "paragraphs": [
-            "El ministro principal de Uttar Pradesh, Yogi Adityanath, dijo que un accidente de tráfico en Ayodhya causó muertes y heridos. Expresó condolencias y ordenó atención adecuada a los heridos.",
-            "El post no detalla el siniestro, el balance ni una investigación. Las cifras siguen sin confirmar hasta que las publiquen las autoridades."
+            "Un resumen de Firstpost incluye inundaciones mortales en el Congo entre los hechos del día.",
+            "La publicación no da más detalles sobre víctimas."
           ],
           "highlightParagraph": 0,
-          "trend": "Ayodhya road accident",
+          "trend": "reported",
           "sources": [
             {
-              "label": "Yogi Adityanath on X",
-              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
+              "label": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Yogi Adityanath on X",
-              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
+              "text": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Política",
-          "headline": "El Congreso critica al BJP por visita de Gandhi",
+          "category": "Conflicto",
+          "headline": "Rusia alega 3210 violaciones del alto el fuego",
           "paragraphs": [
-            "El Congreso de India dijo que simpatizantes del BJP hicieron un ritual de 'purificación' tras la visita del líder opositor Rahul Gandhi a familias de fallecidos en un accidente en Asansol.",
-            "El Congreso calificó la reacción de intolerante. Es un comunicado de partido; no incluye la versión del BJP."
+            "Los recuentos de cobertura señalan la afirmación de Rusia de 3.210 violaciones del alto el fuego por Ucrania.",
+            "Kiev y los aliados suelen disputar los conteos rusos."
           ],
           "highlightParagraph": 0,
-          "trend": "Rahul Gandhi Asansol row",
+          "trend": "disputed",
           "sources": [
             {
-              "label": "Indian National Congress on X",
-              "url": "https://x.com/INCIndia/status/2135981962284413117"
+              "label": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Indian National Congress on X",
-              "url": "https://x.com/INCIndia/status/2135981962284413117"
+              "text": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Política de EE. UU.",
-          "headline": "Cuenta reitera la línea de dos géneros",
+          "category": "Seguridad",
+          "headline": "Atentado en funeral de Pakistán mata a 27",
           "paragraphs": [
-            "Una cuenta de comentario que reproduce material de Trump dijo que solo hay dos géneros y afirmó que los demócratas impulsaron ideología de género en escuelas y leyes. Lo presentó como protección de menores.",
-            "Es comentario partidista, no una orden oficial nueva ni un cambio de política verificado. El post no aporta confirmación independiente de una acción gubernamental reciente."
+            "Los agregados de noticias citan un atentado en un funeral en Pakistán que dejó 27 muertos.",
+            "Los resúmenes no nombran a un grupo responsable."
           ],
-          "highlightParagraph": 1,
-          "trend": "US gender-policy commentary",
+          "highlightParagraph": 0,
+          "trend": "reported",
           "sources": [
             {
-              "label": "Trump Daily Posts on X",
-              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
+              "label": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Trump Daily Posts on X",
-              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
+              "text": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Seguridad",
+          "headline": "Inteligencia vincularía a Rusia con explosión en Serbia",
+          "paragraphs": [
+            "La analista Carol J Williams cita inteligencia occidental que vincula a Rusia con una explosión mortal en una planta de armas serbia.",
+            "La alegación es un hallazgo reportado y no se confirma aquí."
+          ],
+          "highlightParagraph": 0,
+          "trend": "alleged",
+          "sources": [
+            {
+              "label": "Carol J Williams",
+              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Carol J Williams",
+              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
             }
           ]
         }
@@ -478,118 +542,134 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-24T06:31:20.356Z",
+      "updatedAt": "2026-12-26T06:30:13.050Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Indian election integrity debate",
-        "Ayodhya road accident",
-        "Rahul Gandhi Asansol row",
-        "US gender-policy commentary"
+        "policy",
+        "reported",
+        "disputed",
+        "reported",
+        "alleged"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Politique",
-          "headline": "Allégation de fraude électorale en Andhra",
+          "category": "Commerce",
+          "headline": "Les USA vont resserrer l'export de puces IA vers la Chine",
           "paragraphs": [
-            "L'avocat Prashant Bhushan a partagé un rapport selon lequel des documents internes de l'ECI reconnaissent des votes truqués dans au moins deux sièges de l'Andhra Pradesh en 2024, sans nouveau scrutin.",
-            "L'affirmation est attribuée à The Reporters' Collective. Les autorités ne l'ont pas confirmée ici; c'est une allégation contestée, pas un fait établi."
+            "Firstpost rapporte une démarche de Washington pour resserrer les exportations de puces IA vers la Chine.",
+            "Elle figure dans un tour d'horizon avec d'autres sujets mondiaux."
           ],
           "highlightParagraph": 0,
-          "trend": "Indian election integrity debate",
+          "trend": "policy",
           "sources": [
             {
-              "label": "Prashant Bhushan on X",
-              "url": "https://x.com/pbhushan1/status/2135982696631542214"
-            },
-            {
-              "label": "The Reporters' Collective thread",
-              "url": "https://x.com/reporters_co/status/2135938995507056855"
+              "label": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Prashant Bhushan on X",
-              "url": "https://x.com/pbhushan1/status/2135982696631542214"
-            },
-            {
-              "id": "101-1",
-              "text": "The Reporters' Collective thread",
-              "url": "https://x.com/reporters_co/status/2135938995507056855"
+              "text": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Inde",
-          "headline": "Accident à Ayodhya: condoléances du CM",
+          "category": "Catastrophe",
+          "headline": "Inondations meurtrières signalées au Congo",
           "paragraphs": [
-            "Le ministre en chef de l'Uttar Pradesh, Yogi Adityanath, a dit qu'un accident de la route à Ayodhya avait fait des morts et des blessés. Il a présenté ses condoléances et demandé des soins aux blessés.",
-            "Le message ne précise ni le bilan ni une enquête. Les chiffres restent non confirmés tant que les autorités ne les publient pas."
+            "Un tour d'horizon de Firstpost cite des inondations meurtrières au Congo parmi les événements du jour.",
+            "Le message ne donne pas d'autres précisions sur les victimes."
           ],
           "highlightParagraph": 0,
-          "trend": "Ayodhya road accident",
+          "trend": "reported",
           "sources": [
             {
-              "label": "Yogi Adityanath on X",
-              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
+              "label": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Yogi Adityanath on X",
-              "url": "https://x.com/myogiadityanath/status/2135983653578768432"
+              "text": "Firstpost",
+              "url": "https://x.com/firstpost/status/2136277715661762644"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politique",
-          "headline": "Le Congrès critique le BJP après la visite de Gandhi",
+          "category": "Conflit",
+          "headline": "La Russie allègue 3210 violations du cessez-le-feu",
           "paragraphs": [
-            "Le Congrès indien a dit que des militants du BJP avaient tenu un rituel de 'purification' après la visite du chef de l'opposition Rahul Gandhi auprès de familles de victimes d'un accident à Asansol.",
-            "Le Congrès a jugé la réaction intolérante. C'est une déclaration de parti; la version du BJP n'y figure pas."
+            "Les synthèses de couverture notent l'affirmation russe de 3 210 violations du cessez-le-feu par l'Ukraine.",
+            "Kiev et les alliés contestent habituellement ces décomptes russes."
           ],
           "highlightParagraph": 0,
-          "trend": "Rahul Gandhi Asansol row",
+          "trend": "disputed",
           "sources": [
             {
-              "label": "Indian National Congress on X",
-              "url": "https://x.com/INCIndia/status/2135981962284413117"
+              "label": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Indian National Congress on X",
-              "url": "https://x.com/INCIndia/status/2135981962284413117"
+              "text": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Politique US",
-          "headline": "Un compte répète la ligne des deux genres",
+          "category": "Sécurité",
+          "headline": "Attentat à un enterrement au Pakistan : 27 morts",
           "paragraphs": [
-            "Un compte de commentaire reprenant des propos de Trump a dit qu'il n'y a que deux genres et a affirmé que les démocrates ont poussé l'idéologie de genre dans les écoles et la loi. Il l'a présenté comme une protection des enfants.",
-            "C'est un commentaire partisan, pas un nouvel ordre officiel ni un changement de politique vérifié. Le message n'apporte pas de confirmation indépendante d'une action gouvernementale nouvelle."
+            "Des synthèses citent un attentat lors d'un enterrement au Pakistan ayant fait 27 morts.",
+            "Les résumés ne désignent aucun groupe responsable."
           ],
-          "highlightParagraph": 1,
-          "trend": "US gender-policy commentary",
+          "highlightParagraph": 0,
+          "trend": "reported",
           "sources": [
             {
-              "label": "Trump Daily Posts on X",
-              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
+              "label": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Trump Daily Posts on X",
-              "url": "https://x.com/TrumpDailyPosts/status/2135982302543126850"
+              "text": "Coverage summary",
+              "url": "https://x.com/grok/status/2136512904706867518"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Sécurité",
+          "headline": "Le renseignement lierait la Russie à une explosion en Serbie",
+          "paragraphs": [
+            "L'analyste Carol J Williams cite le renseignement occidental reliant la Russie à une explosion mortelle dans une usine d'armes serbe.",
+            "L'allégation est un constat rapporté et n'est pas confirmée ici."
+          ],
+          "highlightParagraph": 0,
+          "trend": "alleged",
+          "sources": [
+            {
+              "label": "Carol J Williams",
+              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Carol J Williams",
+              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
             }
           ]
         }
