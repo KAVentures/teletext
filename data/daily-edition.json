@@ -1,135 +1,119 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-26T06:30:13.050Z",
+      "updatedAt": "2026-12-27T06:31:25.799Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "policy",
-        "reported",
-        "disputed",
-        "reported",
-        "alleged"
+        "Breaking",
+        "Reported",
+        "Unverified",
+        "Developing"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Trade",
-          "headline": "US to tighten AI chip exports to China",
+          "category": "Middle East",
+          "headline": "Hezbollah says top commander was killed",
           "paragraphs": [
-            "Firstpost reports a Washington move to tighten AI chip exports to China.",
-            "It appears in a roundup alongside other global items."
+            "Hezbollah says Bilal Abu Issa, a top military commander, was killed in an Israeli strike.",
+            "Posts on X cite Hezbollah and earlier Israeli official claims. Not independently verified here."
           ],
           "highlightParagraph": 0,
-          "trend": "policy",
+          "trend": "Breaking",
           "sources": [
             {
-              "label": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+            },
+            {
+              "label": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2137041336322974126"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+            },
+            {
+              "id": "101-1",
+              "text": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2137041336322974126"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Disaster",
-          "headline": "Deadly floods reported in the Congo",
+          "category": "Americas",
+          "headline": "Posts report US military drills near Cuba",
           "paragraphs": [
-            "A Firstpost roundup includes deadly floods in Congo among the day's events.",
-            "The post gives no further casualty details."
+            "An X account said US drills near Cuba include maritime interdiction and casualty evacuation.",
+            "Reported as a claim only. This search contains no official confirmation."
           ],
-          "highlightParagraph": 0,
-          "trend": "reported",
+          "highlightParagraph": 1,
+          "trend": "Reported",
           "sources": [
             {
-              "label": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "label": "Insider World News",
+              "url": "https://x.com/InsiderWN/status/2137050572154896735"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "text": "Insider World News",
+              "url": "https://x.com/InsiderWN/status/2137050572154896735"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Conflict",
-          "headline": "Russia claims 3210 Ukraine truce breaks",
+          "category": "Politics",
+          "headline": "Post claims McEntee leads Trump-nod odds",
           "paragraphs": [
-            "Coverage tallies note Russia's claim of 3,210 ceasefire violations by Ukraine.",
-            "Kyiv and allies typically dispute Russian violation counts."
+            "A post said John McEntee has a 36% chance of a Donald Trump endorsement, the highest figure shown.",
+            "Unverified social-media claim, not an official poll or campaign statement."
           ],
-          "highlightParagraph": 0,
-          "trend": "disputed",
+          "highlightParagraph": 1,
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "label": "ImperiumFirst",
+              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "text": "ImperiumFirst",
+              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Security",
-          "headline": "Funeral bombing in Pakistan kills 27",
+          "category": "Middle East",
+          "headline": "Earlier post: Israel targeted commander",
           "paragraphs": [
-            "News aggregates cite a Pakistan funeral bombing that left 27 dead.",
-            "The summaries do not name a responsible group."
+            "On 26 Dec a post said Israeli officials reported an IDF strike on Hezbollah's top commander.",
+            "Later posts said Hezbollah confirmed Abu Issa's death. Same incident; X claims only."
           ],
-          "highlightParagraph": 0,
-          "trend": "reported",
+          "highlightParagraph": 1,
+          "trend": "Developing",
           "sources": [
             {
-              "label": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "label": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2136929421458071574"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Security",
-          "headline": "Intel said to link Russia to Serbia blast",
-          "paragraphs": [
-            "Analyst Carol J Williams cites Western intel tying Russia to a deadly Serbian arms-plant blast.",
-            "The allegation is a reported finding and is not confirmed here."
-          ],
-          "highlightParagraph": 0,
-          "trend": "alleged",
-          "sources": [
-            {
-              "label": "Carol J Williams",
-              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "Carol J Williams",
-              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
+              "text": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2136929421458071574"
             }
           ]
         }
@@ -137,134 +121,118 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-26T06:30:13.050Z",
+      "updatedAt": "2026-12-27T06:31:25.799Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "policy",
-        "reported",
-        "disputed",
-        "reported",
-        "alleged"
+        "Breaking",
+        "Reported",
+        "Unverified",
+        "Developing"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Handel",
-          "headline": "USA ska skärpa AI-chipexport till Kina",
+          "category": "Mellanöstern",
+          "headline": "Hezbollah: toppchef uppges dödad",
           "paragraphs": [
-            "Firstpost rapporterar att Washington går vidare med att skärpa AI-chipexporten till Kina.",
-            "Det nämns i en översikt tillsammans med andra globala punkter."
+            "Hezbollah säger att Bilal Abu Issa, en hög militärchef, dödades i en israelisk attack.",
+            "Inlägg på X citerar Hezbollah och tidigare israeliska uppgifter. Ej oberoende verifierat här."
           ],
           "highlightParagraph": 0,
-          "trend": "policy",
+          "trend": "Breaking",
           "sources": [
             {
-              "label": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+            },
+            {
+              "label": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2137041336322974126"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+            },
+            {
+              "id": "101-1",
+              "text": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2137041336322974126"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Katastrof",
-          "headline": "Dödliga översvämningar rapporteras i Kongo",
+          "category": "Amerika",
+          "headline": "Inlägg: USA-övningar nära Kuba",
           "paragraphs": [
-            "En Firstpost-översikt tar upp dödliga översvämningar i Kongo bland dagens händelser.",
-            "Inlägget ger inga ytterligare uppgifter om offer."
+            "Ett X-konto sade att USA-övningar nära Kuba omfattar sjöinterdiktion och sjukvårdsevakuering.",
+            "Återges bara som påstående. Sökningen innehåller ingen officiell bekräftelse."
           ],
-          "highlightParagraph": 0,
-          "trend": "reported",
+          "highlightParagraph": 1,
+          "trend": "Reported",
           "sources": [
             {
-              "label": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "label": "Insider World News",
+              "url": "https://x.com/InsiderWN/status/2137050572154896735"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "text": "Insider World News",
+              "url": "https://x.com/InsiderWN/status/2137050572154896735"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Konflikt",
-          "headline": "Ryssland hävdar 3210 vapenvilobrott av Ukraina",
+          "category": "Politik",
+          "headline": "Inlägg: McEntee leder Trump-odds",
           "paragraphs": [
-            "Sammanställningar noterar Rysslands påstående om 3 210 vapenvilobrott från Ukraina.",
-            "Kiev och allierade bestrider vanligen ryska brottsräkningar."
+            "Ett inlägg sade att John McEntee har 36 procents chans till stöd från Donald Trump, högsta siffran.",
+            "Overifierat påstående i sociala medier, inte en officiell mätning eller kampanjuttalande."
           ],
-          "highlightParagraph": 0,
-          "trend": "disputed",
+          "highlightParagraph": 1,
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "label": "ImperiumFirst",
+              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "text": "ImperiumFirst",
+              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Säkerhet",
-          "headline": "Begravningsbombning i Pakistan dödar 27",
+          "category": "Mellanöstern",
+          "headline": "Tidigare: Israel ska ha slagit till",
           "paragraphs": [
-            "Nyhetssammanställningar nämner en begravningsbombning i Pakistan som dödade 27.",
-            "Sammanfattningarna namnger ingen ansvarig grupp."
+            "Den 26 dec sade ett inlägg att israeliska tjänstemän rapporterade ett IDF-anfall mot Hezbollahs toppchef.",
+            "Senare inlägg sade att Hezbollah bekräftade Abu Issas död. Samma händelse; bara X-uppgifter."
           ],
-          "highlightParagraph": 0,
-          "trend": "reported",
+          "highlightParagraph": 1,
+          "trend": "Developing",
           "sources": [
             {
-              "label": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "label": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2136929421458071574"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Säkerhet",
-          "headline": "Underrättelse sägs koppla Ryssland till Serbien-blast",
-          "paragraphs": [
-            "Analytikern Carol J Williams citerar västlig underrättelse som kopplar Ryssland till en dödlig explosion vid en serbisk vapenfabrik.",
-            "Påståendet är en rapporterad slutsats och bekräftas inte här."
-          ],
-          "highlightParagraph": 0,
-          "trend": "alleged",
-          "sources": [
-            {
-              "label": "Carol J Williams",
-              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "Carol J Williams",
-              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
+              "text": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2136929421458071574"
             }
           ]
         }
@@ -272,134 +240,118 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-26T06:30:13.050Z",
+      "updatedAt": "2026-12-27T06:31:25.799Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "policy",
-        "reported",
-        "disputed",
-        "reported",
-        "alleged"
+        "Breaking",
+        "Reported",
+        "Unverified",
+        "Developing"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Handel",
-          "headline": "USA will KI-Chip-Exporte nach China verschärfen",
+          "category": "Nahost",
+          "headline": "Hisbollah: Top-Kommandeur getötet",
           "paragraphs": [
-            "Firstpost berichtet von einem Schritt Washingtons, die Exporte von KI-Chips nach China zu verschärfen.",
-            "Er steht in einem Überblick neben anderen globalen Themen."
+            "Die Hisbollah sagt, Bilal Abu Issa, ein hoher Militärchef, sei bei einem israelischen Angriff getötet worden.",
+            "Beiträge auf X zitieren die Hisbollah und frühere israelische Angaben. Hier nicht unabhängig geprüft."
           ],
           "highlightParagraph": 0,
-          "trend": "policy",
+          "trend": "Breaking",
           "sources": [
             {
-              "label": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+            },
+            {
+              "label": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2137041336322974126"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+            },
+            {
+              "id": "101-1",
+              "text": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2137041336322974126"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Katastrophe",
-          "headline": "Tödliche Überschwemmungen im Kongo gemeldet",
+          "category": "Amerika",
+          "headline": "Posts: US-Manöver nahe Kuba",
           "paragraphs": [
-            "Ein Firstpost-Überblick nennt tödliche Überschwemmungen im Kongo unter den Tagesereignissen.",
-            "Der Beitrag nennt keine weiteren Opferzahlen."
+            "Ein X-Konto sagte, US-Übungen nahe Kuba umfassten See-Interdiktion und Verwundetenbergung.",
+            "Nur als Behauptung wiedergegeben. Diese Suche enthält keine amtliche Bestätigung."
           ],
-          "highlightParagraph": 0,
-          "trend": "reported",
+          "highlightParagraph": 1,
+          "trend": "Reported",
           "sources": [
             {
-              "label": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "label": "Insider World News",
+              "url": "https://x.com/InsiderWN/status/2137050572154896735"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "text": "Insider World News",
+              "url": "https://x.com/InsiderWN/status/2137050572154896735"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Konflikt",
-          "headline": "Russland behauptet 3210 Waffenstillstandsbrüche",
+          "category": "Politik",
+          "headline": "Post: McEntee führt bei Trump-Quote",
           "paragraphs": [
-            "Berichtsübersichten nennen Russlands Behauptung von 3.210 Waffenstillstandsverletzungen durch die Ukraine.",
-            "Kiew und Verbündete bestreiten russische Verstoßzahlen üblicherweise."
+            "Ein Post nannte für John McEntee 36 Prozent Chance auf eine Empfehlung von Donald Trump, den höchsten Wert.",
+            "Ungeprüfte Social-Media-Behauptung, keine amtliche Umfrage und keine Kampagnenaussage."
           ],
-          "highlightParagraph": 0,
-          "trend": "disputed",
+          "highlightParagraph": 1,
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "label": "ImperiumFirst",
+              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "text": "ImperiumFirst",
+              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Sicherheit",
-          "headline": "Bombenanschlag auf Beerdigung in Pakistan: 27 Tote",
+          "category": "Nahost",
+          "headline": "Zuvor: Israel zielte auf Kommandeur",
           "paragraphs": [
-            "Nachrichtenzusammenfassungen nennen einen Bombenanschlag auf eine Beerdigung in Pakistan mit 27 Toten.",
-            "Die Übersichten nennen keine verantwortliche Gruppe."
+            "Am 26. Dez. schrieb ein Post, israelische Stellen hätten einen IDF-Schlag gegen den Hisbollah-Chef gemeldet.",
+            "Spätere Posts: die Hisbollah bestätigte Abu Issas Tod. Derselbe Vorfall; nur Angaben von X."
           ],
-          "highlightParagraph": 0,
-          "trend": "reported",
+          "highlightParagraph": 1,
+          "trend": "Developing",
           "sources": [
             {
-              "label": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "label": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2136929421458071574"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Sicherheit",
-          "headline": "Geheimdienst soll Russland mit Serbien-Explosion verknüpfen",
-          "paragraphs": [
-            "Die Analystin Carol J Williams zitiert westliche Dienste, die Russland mit einer tödlichen Explosion in einem serbischen Rüstungswerk in Verbindung bringen.",
-            "Die Behauptung ist ein berichteter Befund und hier nicht bestätigt."
-          ],
-          "highlightParagraph": 0,
-          "trend": "alleged",
-          "sources": [
-            {
-              "label": "Carol J Williams",
-              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "Carol J Williams",
-              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
+              "text": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2136929421458071574"
             }
           ]
         }
@@ -407,134 +359,118 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-26T06:30:13.050Z",
+      "updatedAt": "2026-12-27T06:31:25.799Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "policy",
-        "reported",
-        "disputed",
-        "reported",
-        "alleged"
+        "Breaking",
+        "Reported",
+        "Unverified",
+        "Developing"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Comercio",
-          "headline": "EE.UU. endurecerá exportaciones de chips IA a China",
+          "category": "Oriente Medio",
+          "headline": "Hezbolá: murió un jefe militar",
           "paragraphs": [
-            "Firstpost informa de un movimiento de Washington para endurecer las exportaciones de chips de IA a China.",
-            "Aparece en un resumen junto a otros temas globales."
+            "Hezbolá dice que Bilal Abu Issa, un alto jefe militar, murió en un ataque israelí.",
+            "Publicaciones en X citan a Hezbolá y datos previos de Israel. No verificado aquí de forma independiente."
           ],
           "highlightParagraph": 0,
-          "trend": "policy",
+          "trend": "Breaking",
           "sources": [
             {
-              "label": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+            },
+            {
+              "label": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2137041336322974126"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+            },
+            {
+              "id": "101-1",
+              "text": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2137041336322974126"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Desastre",
-          "headline": "Se reportan inundaciones mortales en el Congo",
+          "category": "Américas",
+          "headline": "Posts: maniobras de EE.UU. cerca de Cuba",
           "paragraphs": [
-            "Un resumen de Firstpost incluye inundaciones mortales en el Congo entre los hechos del día.",
-            "La publicación no da más detalles sobre víctimas."
+            "Una cuenta de X dijo que ejercicios de EE.UU. cerca de Cuba incluyen interdicción marítima y evacuación sanitaria.",
+            "Se recoge solo como afirmación. Esta búsqueda no contiene confirmación oficial."
           ],
-          "highlightParagraph": 0,
-          "trend": "reported",
+          "highlightParagraph": 1,
+          "trend": "Reported",
           "sources": [
             {
-              "label": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "label": "Insider World News",
+              "url": "https://x.com/InsiderWN/status/2137050572154896735"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "text": "Insider World News",
+              "url": "https://x.com/InsiderWN/status/2137050572154896735"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Conflicto",
-          "headline": "Rusia alega 3210 violaciones del alto el fuego",
+          "category": "Política",
+          "headline": "Post: McEntee lidera opción Trump",
           "paragraphs": [
-            "Los recuentos de cobertura señalan la afirmación de Rusia de 3.210 violaciones del alto el fuego por Ucrania.",
-            "Kiev y los aliados suelen disputar los conteos rusos."
+            "Un post dijo que John McEntee tiene un 36% de opción de respaldo de Donald Trump, la cifra más alta citada.",
+            "Afirmación no verificada en redes, no una encuesta oficial ni un comunicado de campaña."
           ],
-          "highlightParagraph": 0,
-          "trend": "disputed",
+          "highlightParagraph": 1,
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "label": "ImperiumFirst",
+              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "text": "ImperiumFirst",
+              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Seguridad",
-          "headline": "Atentado en funeral de Pakistán mata a 27",
+          "category": "Oriente Medio",
+          "headline": "Antes: Israel habría atacado al jefe",
           "paragraphs": [
-            "Los agregados de noticias citan un atentado en un funeral en Pakistán que dejó 27 muertos.",
-            "Los resúmenes no nombran a un grupo responsable."
+            "El 26 dic un post dijo que funcionarios israelíes informaron de un ataque de las FDI al jefe de Hezbolá.",
+            "Posts posteriores: Hezbolá confirmó la muerte de Abu Issa. Mismo hecho; solo datos de X."
           ],
-          "highlightParagraph": 0,
-          "trend": "reported",
+          "highlightParagraph": 1,
+          "trend": "Developing",
           "sources": [
             {
-              "label": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "label": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2136929421458071574"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Seguridad",
-          "headline": "Inteligencia vincularía a Rusia con explosión en Serbia",
-          "paragraphs": [
-            "La analista Carol J Williams cita inteligencia occidental que vincula a Rusia con una explosión mortal en una planta de armas serbia.",
-            "La alegación es un hallazgo reportado y no se confirma aquí."
-          ],
-          "highlightParagraph": 0,
-          "trend": "alleged",
-          "sources": [
-            {
-              "label": "Carol J Williams",
-              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "Carol J Williams",
-              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
+              "text": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2136929421458071574"
             }
           ]
         }
@@ -542,134 +478,118 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-26T06:30:13.050Z",
+      "updatedAt": "2026-12-27T06:31:25.799Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "policy",
-        "reported",
-        "disputed",
-        "reported",
-        "alleged"
+        "Breaking",
+        "Reported",
+        "Unverified",
+        "Developing"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Commerce",
-          "headline": "Les USA vont resserrer l'export de puces IA vers la Chine",
+          "category": "Moyen-Orient",
+          "headline": "Hezbollah: un chef militaire tué",
           "paragraphs": [
-            "Firstpost rapporte une démarche de Washington pour resserrer les exportations de puces IA vers la Chine.",
-            "Elle figure dans un tour d'horizon avec d'autres sujets mondiaux."
+            "Le Hezbollah dit que Bilal Abu Issa, un haut chef militaire, a été tué dans une frappe israélienne.",
+            "Des posts sur X citent le Hezbollah et des propos israéliens antérieurs. Non vérifié ici."
           ],
           "highlightParagraph": 0,
-          "trend": "policy",
+          "trend": "Breaking",
           "sources": [
             {
-              "label": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+            },
+            {
+              "label": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2137041336322974126"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+            },
+            {
+              "id": "101-1",
+              "text": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2137041336322974126"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Catastrophe",
-          "headline": "Inondations meurtrières signalées au Congo",
+          "category": "Amériques",
+          "headline": "Posts: exercices US près de Cuba",
           "paragraphs": [
-            "Un tour d'horizon de Firstpost cite des inondations meurtrières au Congo parmi les événements du jour.",
-            "Le message ne donne pas d'autres précisions sur les victimes."
+            "Un compte X a dit que des exercices US près de Cuba incluent l'interception maritime et l'évacuation sanitaire.",
+            "Rapporté seulement comme affirmation. Cette recherche ne contient pas de confirmation officielle."
           ],
-          "highlightParagraph": 0,
-          "trend": "reported",
+          "highlightParagraph": 1,
+          "trend": "Reported",
           "sources": [
             {
-              "label": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "label": "Insider World News",
+              "url": "https://x.com/InsiderWN/status/2137050572154896735"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Firstpost",
-              "url": "https://x.com/firstpost/status/2136277715661762644"
+              "text": "Insider World News",
+              "url": "https://x.com/InsiderWN/status/2137050572154896735"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Conflit",
-          "headline": "La Russie allègue 3210 violations du cessez-le-feu",
+          "category": "Politique",
+          "headline": "Post: McEntee en tête pour Trump",
           "paragraphs": [
-            "Les synthèses de couverture notent l'affirmation russe de 3 210 violations du cessez-le-feu par l'Ukraine.",
-            "Kiev et les alliés contestent habituellement ces décomptes russes."
+            "Un post a dit que John McEntee a 36 % de chances d'un soutien de Donald Trump, le chiffre le plus élevé cité.",
+            "Affirmation non vérifiée sur les réseaux, ni sondage officiel ni communiqué de campagne."
           ],
-          "highlightParagraph": 0,
-          "trend": "disputed",
+          "highlightParagraph": 1,
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "label": "ImperiumFirst",
+              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "text": "ImperiumFirst",
+              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Sécurité",
-          "headline": "Attentat à un enterrement au Pakistan : 27 morts",
+          "category": "Moyen-Orient",
+          "headline": "Plus tôt: Israël aurait visé le chef",
           "paragraphs": [
-            "Des synthèses citent un attentat lors d'un enterrement au Pakistan ayant fait 27 morts.",
-            "Les résumés ne désignent aucun groupe responsable."
+            "Le 26 déc., un post disait que des officiels israéliens avaient signalé une frappe de Tsahal sur le chef du Hezbollah.",
+            "Des posts ultérieurs: le Hezbollah a confirmé la mort d'Abu Issa. Même fait; données X seulement."
           ],
-          "highlightParagraph": 0,
-          "trend": "reported",
+          "highlightParagraph": 1,
+          "trend": "Developing",
           "sources": [
             {
-              "label": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
+              "label": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2136929421458071574"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Coverage summary",
-              "url": "https://x.com/grok/status/2136512904706867518"
-            }
-          ]
-        },
-        {
-          "page": 105,
-          "category": "Sécurité",
-          "headline": "Le renseignement lierait la Russie à une explosion en Serbie",
-          "paragraphs": [
-            "L'analyste Carol J Williams cite le renseignement occidental reliant la Russie à une explosion mortelle dans une usine d'armes serbe.",
-            "L'allégation est un constat rapporté et n'est pas confirmée ici."
-          ],
-          "highlightParagraph": 0,
-          "trend": "alleged",
-          "sources": [
-            {
-              "label": "Carol J Williams",
-              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
-            }
-          ],
-          "sourcePosts": [
-            {
-              "id": "105-0",
-              "text": "Carol J Williams",
-              "url": "https://x.com/cjwilliamslat/status/2136542276226826398"
+              "text": "Barak Ravid",
+              "url": "https://x.com/BarakRavid/status/2136929421458071574"
             }
           ]
         }
