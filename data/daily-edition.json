@@ -1,119 +1,153 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-27T06:31:25.799Z",
+      "updatedAt": "2026-12-28T06:42:22.353Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Breaking",
-        "Reported",
-        "Unverified",
-        "Developing"
+        "Disputed buildup",
+        "Official claim",
+        "Reported stance",
+        "Tech debate",
+        "Framing dispute"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Middle East",
-          "headline": "Hezbollah says top commander was killed",
+          "category": "World",
+          "headline": "US aircraft nearer Cuba, posts claim",
           "paragraphs": [
-            "Hezbollah says Bilal Abu Issa, a top military commander, was killed in an Israeli strike.",
-            "Posts on X cite Hezbollah and earlier Israeli official claims. Not independently verified here."
+            "Posts say US tanker planes left Florida toward the Bahamas, closer to Cuba.",
+            "Accounts link the moves to Trump pressure. These are claims, not confirmed orders."
           ],
-          "highlightParagraph": 0,
-          "trend": "Breaking",
+          "highlightParagraph": 1,
+          "trend": "Disputed buildup",
           "sources": [
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+              "label": "MAGA Voice",
+              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
             },
             {
-              "label": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2137041336322974126"
+              "label": "La Derecha Diario",
+              "url": "https://x.com/laderechadiario/status/2137431386021646556"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+              "text": "MAGA Voice",
+              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
             },
             {
               "id": "101-1",
-              "text": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2137041336322974126"
+              "text": "La Derecha Diario",
+              "url": "https://x.com/laderechadiario/status/2137431386021646556"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Americas",
-          "headline": "Posts report US military drills near Cuba",
+          "category": "Middle East",
+          "headline": "IDF says Gaza militants were killed",
           "paragraphs": [
-            "An X account said US drills near Cuba include maritime interdiction and casualty evacuation.",
-            "Reported as a claim only. This search contains no official confirmation."
+            "The IDF says it killed Hamas and Islamic Jihad fighters in Gaza in recent days.",
+            "It says they planned attacks and rebuilt capacity in breach of an agreement. Not independently verified here."
           ],
           "highlightParagraph": 1,
-          "trend": "Reported",
+          "trend": "Official claim",
           "sources": [
             {
-              "label": "Insider World News",
-              "url": "https://x.com/InsiderWN/status/2137050572154896735"
+              "label": "Israel Defense Forces",
+              "url": "https://x.com/IDF/status/2137432199385219521"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Insider World News",
-              "url": "https://x.com/InsiderWN/status/2137050572154896735"
+              "text": "Israel Defense Forces",
+              "url": "https://x.com/IDF/status/2137432199385219521"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politics",
-          "headline": "Post claims McEntee leads Trump-nod odds",
+          "category": "Europe",
+          "headline": "Lavrov said to reject lasting ceasefire",
           "paragraphs": [
-            "A post said John McEntee has a 36% chance of a Donald Trump endorsement, the highest figure shown.",
-            "Unverified social-media claim, not an official poll or campaign statement."
+            "The Spectator Index reports Lavrov said Moscow will not agree to a permanent ceasefire in Ukraine.",
+            "The post gives no official transcript. Treat it as a reported claim, not proof."
           ],
           "highlightParagraph": 1,
-          "trend": "Unverified",
+          "trend": "Reported stance",
           "sources": [
             {
-              "label": "ImperiumFirst",
-              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137431501386240391"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "ImperiumFirst",
-              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137431501386240391"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Middle East",
-          "headline": "Earlier post: Israel targeted commander",
+          "category": "Tech",
+          "headline": "Export bill linked to China risk claim",
           "paragraphs": [
-            "On 26 Dec a post said Israeli officials reported an IDF strike on Hezbollah's top commander.",
-            "Later posts said Hezbollah confirmed Abu Issa's death. Same incident; X claims only."
+            "A developer says Anthropic backed a US exports bill he warns could raise conflict risk with China.",
+            "He cites a resource 60 miles off China's coast. That is his argument, not a government finding."
           ],
           "highlightParagraph": 1,
-          "trend": "Developing",
+          "trend": "Tech debate",
           "sources": [
             {
-              "label": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2136929421458071574"
+              "label": "dax",
+              "url": "https://x.com/thdxr/status/2137428144738988251"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2136929421458071574"
+              "text": "dax",
+              "url": "https://x.com/thdxr/status/2137428144738988251"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Politics",
+          "headline": "French MP faults Cuba interview framing",
+          "paragraphs": [
+            "MP Manuel Bompard says BFMTV aired a Cuban novelist on a US intervention without key context.",
+            "He says she is a former Vox candidate who backs Trump. BFMTV quoted her saying exiles had long waited."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Framing dispute",
+          "sources": [
+            {
+              "label": "Manuel Bompard",
+              "url": "https://x.com/mbompard/status/2137432612104777739"
+            },
+            {
+              "label": "BFMTV",
+              "url": "https://x.com/BFMTV/status/2137264086073090239"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Manuel Bompard",
+              "url": "https://x.com/mbompard/status/2137432612104777739"
+            },
+            {
+              "id": "105-1",
+              "text": "BFMTV",
+              "url": "https://x.com/BFMTV/status/2137264086073090239"
             }
           ]
         }
@@ -121,118 +155,152 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-27T06:31:25.799Z",
+      "updatedAt": "2026-12-28T06:42:22.353Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Breaking",
-        "Reported",
-        "Unverified",
-        "Developing"
+        "Disputed buildup",
+        "Official claim",
+        "Reported stance",
+        "Tech debate",
+        "Framing dispute"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Mellanöstern",
-          "headline": "Hezbollah: toppchef uppges dödad",
+          "category": "Världen",
+          "headline": "USA-plan närmare Kuba, enligt inlägg",
           "paragraphs": [
-            "Hezbollah säger att Bilal Abu Issa, en hög militärchef, dödades i en israelisk attack.",
-            "Inlägg på X citerar Hezbollah och tidigare israeliska uppgifter. Ej oberoende verifierat här."
+            "Inlägg säger att USA-tankplan lämnat Florida mot Bahamas, närmare Kuba.",
+            "Konton kopplar det till Trumps press. Det är påståenden, inte bekräftade order."
           ],
-          "highlightParagraph": 0,
-          "trend": "Breaking",
+          "highlightParagraph": 1,
+          "trend": "Disputed buildup",
           "sources": [
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+              "label": "MAGA Voice",
+              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
             },
             {
-              "label": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2137041336322974126"
+              "label": "La Derecha Diario",
+              "url": "https://x.com/laderechadiario/status/2137431386021646556"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+              "text": "MAGA Voice",
+              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
             },
             {
               "id": "101-1",
-              "text": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2137041336322974126"
+              "text": "La Derecha Diario",
+              "url": "https://x.com/laderechadiario/status/2137431386021646556"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Amerika",
-          "headline": "Inlägg: USA-övningar nära Kuba",
+          "category": "Mellanöstern",
+          "headline": "IDF: stridande i Gaza dödades",
           "paragraphs": [
-            "Ett X-konto sade att USA-övningar nära Kuba omfattar sjöinterdiktion och sjukvårdsevakuering.",
-            "Återges bara som påstående. Sökningen innehåller ingen officiell bekräftelse."
+            "IDF säger att man dödat Hamas- och Islamiska jihad-stridande i Gaza de senaste dagarna.",
+            "De ska ha planerat attacker och återuppbyggt kapacitet i strid med ett avtal. Inte verifierat här."
           ],
           "highlightParagraph": 1,
-          "trend": "Reported",
+          "trend": "Official claim",
           "sources": [
             {
-              "label": "Insider World News",
-              "url": "https://x.com/InsiderWN/status/2137050572154896735"
+              "label": "Israel Defense Forces",
+              "url": "https://x.com/IDF/status/2137432199385219521"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Insider World News",
-              "url": "https://x.com/InsiderWN/status/2137050572154896735"
+              "text": "Israel Defense Forces",
+              "url": "https://x.com/IDF/status/2137432199385219521"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politik",
-          "headline": "Inlägg: McEntee leder Trump-odds",
+          "category": "Europa",
+          "headline": "Lavrov sägs avvisa varaktig vapenvila",
           "paragraphs": [
-            "Ett inlägg sade att John McEntee har 36 procents chans till stöd från Donald Trump, högsta siffran.",
-            "Overifierat påstående i sociala medier, inte en officiell mätning eller kampanjuttalande."
+            "Spectator Index rapporterar att Lavrov sagt att Moskva inte godtar en permanent vapenvila i Ukraina.",
+            "Inlägget visar ingen officiell text. Se det som ett rapporterat påstående, inte bevis."
           ],
           "highlightParagraph": 1,
-          "trend": "Unverified",
+          "trend": "Reported stance",
           "sources": [
             {
-              "label": "ImperiumFirst",
-              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137431501386240391"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "ImperiumFirst",
-              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137431501386240391"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Mellanöstern",
-          "headline": "Tidigare: Israel ska ha slagit till",
+          "category": "Teknik",
+          "headline": "Exportlag kopplas till påstådd Kinorisk",
           "paragraphs": [
-            "Den 26 dec sade ett inlägg att israeliska tjänstemän rapporterade ett IDF-anfall mot Hezbollahs toppchef.",
-            "Senare inlägg sade att Hezbollah bekräftade Abu Issas död. Samma händelse; bara X-uppgifter."
+            "En utvecklare säger att Anthropic stött en USA-exportlag som han varnar kan öka konfliktrisken med Kina.",
+            "Han pekar på en resurs 60 miles från Kinas kust. Det är hans argument, inte ett myndighetsbeslut."
           ],
           "highlightParagraph": 1,
-          "trend": "Developing",
+          "trend": "Tech debate",
           "sources": [
             {
-              "label": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2136929421458071574"
+              "label": "dax",
+              "url": "https://x.com/thdxr/status/2137428144738988251"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2136929421458071574"
+              "text": "dax",
+              "url": "https://x.com/thdxr/status/2137428144738988251"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Politik",
+          "headline": "Fransk ledamot kritiserar Kuba-inslag",
+          "paragraphs": [
+            "Ledamoten Manuel Bompard säger att BFMTV sände en kubansk författare om ett USA-ingripande utan viktig kontext.",
+            "Han säger att hon är tidigare Vox-kandidat som stöder Trump. BFMTV citerade att exilen länge väntat."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Framing dispute",
+          "sources": [
+            {
+              "label": "Manuel Bompard",
+              "url": "https://x.com/mbompard/status/2137432612104777739"
+            },
+            {
+              "label": "BFMTV",
+              "url": "https://x.com/BFMTV/status/2137264086073090239"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Manuel Bompard",
+              "url": "https://x.com/mbompard/status/2137432612104777739"
+            },
+            {
+              "id": "105-1",
+              "text": "BFMTV",
+              "url": "https://x.com/BFMTV/status/2137264086073090239"
             }
           ]
         }
@@ -240,118 +308,152 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-27T06:31:25.799Z",
+      "updatedAt": "2026-12-28T06:42:22.353Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Breaking",
-        "Reported",
-        "Unverified",
-        "Developing"
+        "Disputed buildup",
+        "Official claim",
+        "Reported stance",
+        "Tech debate",
+        "Framing dispute"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Nahost",
-          "headline": "Hisbollah: Top-Kommandeur getötet",
+          "category": "Welt",
+          "headline": "US-Flugzeuge näher an Kuba, laut Posts",
           "paragraphs": [
-            "Die Hisbollah sagt, Bilal Abu Issa, ein hoher Militärchef, sei bei einem israelischen Angriff getötet worden.",
-            "Beiträge auf X zitieren die Hisbollah und frühere israelische Angaben. Hier nicht unabhängig geprüft."
+            "Posts sagen, US-Tankflugzeuge seien von Florida zu den Bahamas geflogen, näher an Kuba.",
+            "Konten verknüpfen das mit Trumps Druck. Es sind Behauptungen, keine bestätigten Befehle."
           ],
-          "highlightParagraph": 0,
-          "trend": "Breaking",
+          "highlightParagraph": 1,
+          "trend": "Disputed buildup",
           "sources": [
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+              "label": "MAGA Voice",
+              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
             },
             {
-              "label": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2137041336322974126"
+              "label": "La Derecha Diario",
+              "url": "https://x.com/laderechadiario/status/2137431386021646556"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+              "text": "MAGA Voice",
+              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
             },
             {
               "id": "101-1",
-              "text": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2137041336322974126"
+              "text": "La Derecha Diario",
+              "url": "https://x.com/laderechadiario/status/2137431386021646556"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Amerika",
-          "headline": "Posts: US-Manöver nahe Kuba",
+          "category": "Nahost",
+          "headline": "IDF: Kämpfer im Gazastreifen getötet",
           "paragraphs": [
-            "Ein X-Konto sagte, US-Übungen nahe Kuba umfassten See-Interdiktion und Verwundetenbergung.",
-            "Nur als Behauptung wiedergegeben. Diese Suche enthält keine amtliche Bestätigung."
+            "Die IDF sagt, sie habe in den letzten Tagen Hamas- und Islamischer-Dschihad-Kämpfer in Gaza getötet.",
+            "Sie hätten Angriffe geplant und Fähigkeiten entgegen einer Vereinbarung aufgebaut. Hier nicht unabhängig geprüft."
           ],
           "highlightParagraph": 1,
-          "trend": "Reported",
+          "trend": "Official claim",
           "sources": [
             {
-              "label": "Insider World News",
-              "url": "https://x.com/InsiderWN/status/2137050572154896735"
+              "label": "Israel Defense Forces",
+              "url": "https://x.com/IDF/status/2137432199385219521"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Insider World News",
-              "url": "https://x.com/InsiderWN/status/2137050572154896735"
+              "text": "Israel Defense Forces",
+              "url": "https://x.com/IDF/status/2137432199385219521"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politik",
-          "headline": "Post: McEntee führt bei Trump-Quote",
+          "category": "Europa",
+          "headline": "Lawrow soll dauerhafte Feuerpause ablehnen",
           "paragraphs": [
-            "Ein Post nannte für John McEntee 36 Prozent Chance auf eine Empfehlung von Donald Trump, den höchsten Wert.",
-            "Ungeprüfte Social-Media-Behauptung, keine amtliche Umfrage und keine Kampagnenaussage."
+            "Der Spectator Index berichtet, Lawrow habe eine dauerhafte Feuerpause in der Ukraine abgelehnt.",
+            "Der Post zeigt kein offizielles Protokoll. Als berichtete Behauptung lesen, nicht als Beweis."
           ],
           "highlightParagraph": 1,
-          "trend": "Unverified",
+          "trend": "Reported stance",
           "sources": [
             {
-              "label": "ImperiumFirst",
-              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137431501386240391"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "ImperiumFirst",
-              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137431501386240391"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Nahost",
-          "headline": "Zuvor: Israel zielte auf Kommandeur",
+          "category": "Technik",
+          "headline": "Exportgesetz an China-Risiko-These geknüpft",
           "paragraphs": [
-            "Am 26. Dez. schrieb ein Post, israelische Stellen hätten einen IDF-Schlag gegen den Hisbollah-Chef gemeldet.",
-            "Spätere Posts: die Hisbollah bestätigte Abu Issas Tod. Derselbe Vorfall; nur Angaben von X."
+            "Ein Entwickler sagt, Anthropic habe ein US-Exportgesetz gestützt, das er mit Konfliktrisiko gegenüber China verbindet.",
+            "Er nennt eine Ressource 60 Meilen vor Chinas Küste. Das ist sein Argument, kein Behördenbefund."
           ],
           "highlightParagraph": 1,
-          "trend": "Developing",
+          "trend": "Tech debate",
           "sources": [
             {
-              "label": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2136929421458071574"
+              "label": "dax",
+              "url": "https://x.com/thdxr/status/2137428144738988251"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2136929421458071574"
+              "text": "dax",
+              "url": "https://x.com/thdxr/status/2137428144738988251"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Politik",
+          "headline": "Abgeordneter kritisiert Kuba-Interview",
+          "paragraphs": [
+            "Der Abgeordnete Manuel Bompard sagt, BFMTV habe eine kubanische Autorin zu einem US-Eingriff ohne wichtigen Kontext gezeigt.",
+            "Er sagt, sie sei frühere Vox-Kandidatin und Trump-Unterstützerin. BFMTV zitierte, Exilierte hätten lange gewartet."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Framing dispute",
+          "sources": [
+            {
+              "label": "Manuel Bompard",
+              "url": "https://x.com/mbompard/status/2137432612104777739"
+            },
+            {
+              "label": "BFMTV",
+              "url": "https://x.com/BFMTV/status/2137264086073090239"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Manuel Bompard",
+              "url": "https://x.com/mbompard/status/2137432612104777739"
+            },
+            {
+              "id": "105-1",
+              "text": "BFMTV",
+              "url": "https://x.com/BFMTV/status/2137264086073090239"
             }
           ]
         }
@@ -359,118 +461,152 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-27T06:31:25.799Z",
+      "updatedAt": "2026-12-28T06:42:22.353Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Breaking",
-        "Reported",
-        "Unverified",
-        "Developing"
+        "Disputed buildup",
+        "Official claim",
+        "Reported stance",
+        "Tech debate",
+        "Framing dispute"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Oriente Medio",
-          "headline": "Hezbolá: murió un jefe militar",
+          "category": "Mundo",
+          "headline": "Aviones de EEUU más cerca de Cuba, según posts",
           "paragraphs": [
-            "Hezbolá dice que Bilal Abu Issa, un alto jefe militar, murió en un ataque israelí.",
-            "Publicaciones en X citan a Hezbolá y datos previos de Israel. No verificado aquí de forma independiente."
+            "Posts dicen que aviones cisterna de EEUU salieron de Florida hacia Bahamas, más cerca de Cuba.",
+            "Cuentas lo ligan a la presión de Trump. Son afirmaciones, no órdenes confirmadas."
           ],
-          "highlightParagraph": 0,
-          "trend": "Breaking",
+          "highlightParagraph": 1,
+          "trend": "Disputed buildup",
           "sources": [
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+              "label": "MAGA Voice",
+              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
             },
             {
-              "label": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2137041336322974126"
+              "label": "La Derecha Diario",
+              "url": "https://x.com/laderechadiario/status/2137431386021646556"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+              "text": "MAGA Voice",
+              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
             },
             {
               "id": "101-1",
-              "text": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2137041336322974126"
+              "text": "La Derecha Diario",
+              "url": "https://x.com/laderechadiario/status/2137431386021646556"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Américas",
-          "headline": "Posts: maniobras de EE.UU. cerca de Cuba",
+          "category": "Oriente Medio",
+          "headline": "FDI dice que mató a milicianos en Gaza",
           "paragraphs": [
-            "Una cuenta de X dijo que ejercicios de EE.UU. cerca de Cuba incluyen interdicción marítima y evacuación sanitaria.",
-            "Se recoge solo como afirmación. Esta búsqueda no contiene confirmación oficial."
+            "Las FDI dicen que mataron a combatientes de Hamás y la Yihad Islámica en Gaza en días recientes.",
+            "Afirman que planeaban ataques y reconstruían capacidad en violación de un acuerdo. No verificado aquí."
           ],
           "highlightParagraph": 1,
-          "trend": "Reported",
+          "trend": "Official claim",
           "sources": [
             {
-              "label": "Insider World News",
-              "url": "https://x.com/InsiderWN/status/2137050572154896735"
+              "label": "Israel Defense Forces",
+              "url": "https://x.com/IDF/status/2137432199385219521"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Insider World News",
-              "url": "https://x.com/InsiderWN/status/2137050572154896735"
+              "text": "Israel Defense Forces",
+              "url": "https://x.com/IDF/status/2137432199385219521"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Política",
-          "headline": "Post: McEntee lidera opción Trump",
+          "category": "Europa",
+          "headline": "Lavrov habría rechazado un alto el fuego duradero",
           "paragraphs": [
-            "Un post dijo que John McEntee tiene un 36% de opción de respaldo de Donald Trump, la cifra más alta citada.",
-            "Afirmación no verificada en redes, no una encuesta oficial ni un comunicado de campaña."
+            "Spectator Index informa que Lavrov dijo que Moscú no aceptará un alto el fuego permanente en Ucrania.",
+            "El post no aporta transcripción oficial. Trátelo como una afirmación reportada, no como prueba."
           ],
           "highlightParagraph": 1,
-          "trend": "Unverified",
+          "trend": "Reported stance",
           "sources": [
             {
-              "label": "ImperiumFirst",
-              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137431501386240391"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "ImperiumFirst",
-              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137431501386240391"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Oriente Medio",
-          "headline": "Antes: Israel habría atacado al jefe",
+          "category": "Tecnología",
+          "headline": "Ley de exportación ligada a riesgo con China",
           "paragraphs": [
-            "El 26 dic un post dijo que funcionarios israelíes informaron de un ataque de las FDI al jefe de Hezbolá.",
-            "Posts posteriores: Hezbolá confirmó la muerte de Abu Issa. Mismo hecho; solo datos de X."
+            "Un desarrollador dice que Anthropic respaldó una ley de exportaciones de EEUU que, según él, eleva el riesgo de conflicto con China.",
+            "Cita un recurso a 60 millas de la costa china. Es su argumento, no un hallazgo oficial."
           ],
           "highlightParagraph": 1,
-          "trend": "Developing",
+          "trend": "Tech debate",
           "sources": [
             {
-              "label": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2136929421458071574"
+              "label": "dax",
+              "url": "https://x.com/thdxr/status/2137428144738988251"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2136929421458071574"
+              "text": "dax",
+              "url": "https://x.com/thdxr/status/2137428144738988251"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Política",
+          "headline": "Diputado francés critica entrevista sobre Cuba",
+          "paragraphs": [
+            "El diputado Manuel Bompard dice que BFMTV emitió a una novelista cubana sobre una intervención de EEUU sin contexto clave.",
+            "Dice que fue candidata de Vox y apoya a Trump. BFMTV citó que el exilio llevaba mucho tiempo esperando."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Framing dispute",
+          "sources": [
+            {
+              "label": "Manuel Bompard",
+              "url": "https://x.com/mbompard/status/2137432612104777739"
+            },
+            {
+              "label": "BFMTV",
+              "url": "https://x.com/BFMTV/status/2137264086073090239"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Manuel Bompard",
+              "url": "https://x.com/mbompard/status/2137432612104777739"
+            },
+            {
+              "id": "105-1",
+              "text": "BFMTV",
+              "url": "https://x.com/BFMTV/status/2137264086073090239"
             }
           ]
         }
@@ -478,118 +614,152 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-27T06:31:25.799Z",
+      "updatedAt": "2026-12-28T06:42:22.353Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Breaking",
-        "Reported",
-        "Unverified",
-        "Developing"
+        "Disputed buildup",
+        "Official claim",
+        "Reported stance",
+        "Tech debate",
+        "Framing dispute"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Moyen-Orient",
-          "headline": "Hezbollah: un chef militaire tué",
+          "category": "Monde",
+          "headline": "Avions US plus près de Cuba, selon des posts",
           "paragraphs": [
-            "Le Hezbollah dit que Bilal Abu Issa, un haut chef militaire, a été tué dans une frappe israélienne.",
-            "Des posts sur X citent le Hezbollah et des propos israéliens antérieurs. Non vérifié ici."
+            "Des posts disent que des avions ravitailleurs US ont quitté la Floride vers les Bahamas, plus près de Cuba.",
+            "Des comptes lient cela à la pression de Trump. Ce sont des affirmations, pas des ordres confirmés."
           ],
-          "highlightParagraph": 0,
-          "trend": "Breaking",
+          "highlightParagraph": 1,
+          "trend": "Disputed buildup",
           "sources": [
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+              "label": "MAGA Voice",
+              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
             },
             {
-              "label": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2137041336322974126"
+              "label": "La Derecha Diario",
+              "url": "https://x.com/laderechadiario/status/2137431386021646556"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137041658369991155"
+              "text": "MAGA Voice",
+              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
             },
             {
               "id": "101-1",
-              "text": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2137041336322974126"
+              "text": "La Derecha Diario",
+              "url": "https://x.com/laderechadiario/status/2137431386021646556"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Amériques",
-          "headline": "Posts: exercices US près de Cuba",
+          "category": "Proche-Orient",
+          "headline": "Tsahal dit avoir tué des militants à Gaza",
           "paragraphs": [
-            "Un compte X a dit que des exercices US près de Cuba incluent l'interception maritime et l'évacuation sanitaire.",
-            "Rapporté seulement comme affirmation. Cette recherche ne contient pas de confirmation officielle."
+            "Tsahal dit avoir tué ces derniers jours des combattants du Hamas et du Jihad islamique à Gaza.",
+            "Ils auraient préparé des attaques et rétabli des capacités en violation d'un accord. Non vérifié ici."
           ],
           "highlightParagraph": 1,
-          "trend": "Reported",
+          "trend": "Official claim",
           "sources": [
             {
-              "label": "Insider World News",
-              "url": "https://x.com/InsiderWN/status/2137050572154896735"
+              "label": "Israel Defense Forces",
+              "url": "https://x.com/IDF/status/2137432199385219521"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Insider World News",
-              "url": "https://x.com/InsiderWN/status/2137050572154896735"
+              "text": "Israel Defense Forces",
+              "url": "https://x.com/IDF/status/2137432199385219521"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politique",
-          "headline": "Post: McEntee en tête pour Trump",
+          "category": "Europe",
+          "headline": "Lavrov aurait refusé un cessez-le-feu durable",
           "paragraphs": [
-            "Un post a dit que John McEntee a 36 % de chances d'un soutien de Donald Trump, le chiffre le plus élevé cité.",
-            "Affirmation non vérifiée sur les réseaux, ni sondage officiel ni communiqué de campagne."
+            "Spectator Index rapporte que Lavrov a dit que Moscou n'acceptera pas de cessez-le-feu permanent en Ukraine.",
+            "Le post ne donne pas de transcription officielle. À lire comme une affirmation rapportée, pas une preuve."
           ],
           "highlightParagraph": 1,
-          "trend": "Unverified",
+          "trend": "Reported stance",
           "sources": [
             {
-              "label": "ImperiumFirst",
-              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
+              "label": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137431501386240391"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "ImperiumFirst",
-              "url": "https://x.com/ImperiumFirst/status/2137051670303424656"
+              "text": "The Spectator Index",
+              "url": "https://x.com/spectatorindex/status/2137431501386240391"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Moyen-Orient",
-          "headline": "Plus tôt: Israël aurait visé le chef",
+          "category": "Tech",
+          "headline": "Loi d'export liée à un risque allégué avec la Chine",
           "paragraphs": [
-            "Le 26 déc., un post disait que des officiels israéliens avaient signalé une frappe de Tsahal sur le chef du Hezbollah.",
-            "Des posts ultérieurs: le Hezbollah a confirmé la mort d'Abu Issa. Même fait; données X seulement."
+            "Un développeur dit qu'Anthropic a soutenu une loi américaine sur les exportations qu'il relie à un risque de conflit avec la Chine.",
+            "Il cite une ressource à 60 miles des côtes chinoises. C'est son argument, pas une conclusion officielle."
           ],
           "highlightParagraph": 1,
-          "trend": "Developing",
+          "trend": "Tech debate",
           "sources": [
             {
-              "label": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2136929421458071574"
+              "label": "dax",
+              "url": "https://x.com/thdxr/status/2137428144738988251"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Barak Ravid",
-              "url": "https://x.com/BarakRavid/status/2136929421458071574"
+              "text": "dax",
+              "url": "https://x.com/thdxr/status/2137428144738988251"
+            }
+          ]
+        },
+        {
+          "page": 105,
+          "category": "Politique",
+          "headline": "Un député critique un entretien sur Cuba",
+          "paragraphs": [
+            "Le député Manuel Bompard dit que BFMTV a diffusé une romancière cubaine sur une intervention US sans contexte clé.",
+            "Il dit qu'elle est une ex-candidate de Vox qui soutient Trump. BFMTV l'a citée disant que l'exil attendait depuis longtemps."
+          ],
+          "highlightParagraph": 1,
+          "trend": "Framing dispute",
+          "sources": [
+            {
+              "label": "Manuel Bompard",
+              "url": "https://x.com/mbompard/status/2137432612104777739"
+            },
+            {
+              "label": "BFMTV",
+              "url": "https://x.com/BFMTV/status/2137264086073090239"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "105-0",
+              "text": "Manuel Bompard",
+              "url": "https://x.com/mbompard/status/2137432612104777739"
+            },
+            {
+              "id": "105-1",
+              "text": "BFMTV",
+              "url": "https://x.com/BFMTV/status/2137264086073090239"
             }
           ]
         }
