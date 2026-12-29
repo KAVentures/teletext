@@ -1,153 +1,252 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-28T06:42:22.353Z",
+      "updatedAt": "2026-12-29T06:33:15.012Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Disputed buildup",
-        "Official claim",
-        "Reported stance",
-        "Tech debate",
-        "Framing dispute"
+        "Disputed",
+        "Unverified",
+        "Split",
+        "Contested",
+        "Watch"
       ],
       "stories": [
         {
           "page": 101,
           "category": "World",
-          "headline": "US aircraft nearer Cuba, posts claim",
+          "headline": "Cuba strike claims split posts on X",
           "paragraphs": [
-            "Posts say US tanker planes left Florida toward the Bahamas, closer to Cuba.",
-            "Accounts link the moves to Trump pressure. These are claims, not confirmed orders."
+            "Users on X say Trump claims US forces hit a military site in Havana and may go further.",
+            "Other posts say only tanker aircraft moved and no strike is confirmed. Both are unverified claims."
           ],
           "highlightParagraph": 1,
-          "trend": "Disputed buildup",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "MAGA Voice",
-              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
             },
             {
-              "label": "La Derecha Diario",
-              "url": "https://x.com/laderechadiario/status/2137431386021646556"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "MAGA Voice",
-              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
             },
             {
               "id": "101-1",
-              "text": "La Derecha Diario",
-              "url": "https://x.com/laderechadiario/status/2137431386021646556"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "101-2",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "101-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Middle East",
-          "headline": "IDF says Gaza militants were killed",
+          "category": "Europe",
+          "headline": "Ukraine strikes and NATO air claims",
           "paragraphs": [
-            "The IDF says it killed Hamas and Islamic Jihad fighters in Gaza in recent days.",
-            "It says they planned attacks and rebuilt capacity in breach of an agreement. Not independently verified here."
+            "Posts say Russia resumed attacks on Ukraine after a Christmas ceasefire expired.",
+            "Accounts also claim Finland intercepted a Russian missile and Poland saw a drone. Neither claim is confirmed here."
           ],
           "highlightParagraph": 1,
-          "trend": "Official claim",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "Israel Defense Forces",
-              "url": "https://x.com/IDF/status/2137432199385219521"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Israel Defense Forces",
-              "url": "https://x.com/IDF/status/2137432199385219521"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "102-1",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "102-2",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europe",
-          "headline": "Lavrov said to reject lasting ceasefire",
+          "category": "Trade",
+          "headline": "US-China truce and chip-rule clash",
           "paragraphs": [
-            "The Spectator Index reports Lavrov said Moscow will not agree to a permanent ceasefire in Ukraine.",
-            "The post gives no official transcript. Treat it as a reported claim, not proof."
+            "Roundups say the US and China extended a trade truce by six months amid tech tensions.",
+            "On AI chips, posts conflict: some cite new Congress curbs, others say Trump will not sign them."
           ],
           "highlightParagraph": 1,
-          "trend": "Reported stance",
+          "trend": "Split",
           "sources": [
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137431501386240391"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137431501386240391"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "103-1",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "103-2",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Tech",
-          "headline": "Export bill linked to China risk claim",
+          "category": "Asia",
+          "headline": "Hasina return claims unsettle Dhaka",
           "paragraphs": [
-            "A developer says Anthropic backed a US exports bill he warns could raise conflict risk with China.",
-            "He cites a resource 60 miles off China's coast. That is his argument, not a government finding."
+            "Posts say ex-PM Sheikh Hasina tried to return from India and faced a Bangladesh border standoff.",
+            "Claims she landed in Kolkata, and of fresh violence, are disputed. Arrival details remain unconfirmed."
           ],
           "highlightParagraph": 1,
-          "trend": "Tech debate",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "dax",
-              "url": "https://x.com/thdxr/status/2137428144738988251"
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "label": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "dax",
-              "url": "https://x.com/thdxr/status/2137428144738988251"
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "id": "104-1",
+              "text": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "id": "104-2",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "104-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Politics",
-          "headline": "French MP faults Cuba interview framing",
+          "category": "Mideast",
+          "headline": "Beirut strike reports renew tension",
           "paragraphs": [
-            "MP Manuel Bompard says BFMTV aired a Cuban novelist on a US intervention without key context.",
-            "He says she is a former Vox candidate who backs Trump. BFMTV quoted her saying exiles had long waited."
+            "Accounts report an Israeli strike and a large fire in Beirut's suburbs, the first in months by their count.",
+            "They link targets to Hezbollah. These posts do not prove a wider escalation."
           ],
           "highlightParagraph": 1,
-          "trend": "Framing dispute",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "Manuel Bompard",
-              "url": "https://x.com/mbompard/status/2137432612104777739"
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
             },
             {
-              "label": "BFMTV",
-              "url": "https://x.com/BFMTV/status/2137264086073090239"
+              "label": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Manuel Bompard",
-              "url": "https://x.com/mbompard/status/2137432612104777739"
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
             },
             {
               "id": "105-1",
-              "text": "BFMTV",
-              "url": "https://x.com/BFMTV/status/2137264086073090239"
+              "text": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "id": "105-2",
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "id": "105-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         }
@@ -155,152 +254,251 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-28T06:42:22.353Z",
+      "updatedAt": "2026-12-29T06:33:15.012Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Disputed buildup",
-        "Official claim",
-        "Reported stance",
-        "Tech debate",
-        "Framing dispute"
+        "Disputed",
+        "Unverified",
+        "Split",
+        "Contested",
+        "Watch"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Världen",
-          "headline": "USA-plan närmare Kuba, enligt inlägg",
+          "headline": "Kubapåståenden splittrar inlägg på X",
           "paragraphs": [
-            "Inlägg säger att USA-tankplan lämnat Florida mot Bahamas, närmare Kuba.",
-            "Konton kopplar det till Trumps press. Det är påståenden, inte bekräftade order."
+            "Användare på X säger att Trump hävdar att USA träffat en militär anläggning i Havanna och kan gå längre.",
+            "Andra inlägg säger att bara tankflyg flyttats och att ingen attack är bekräftad. Båda är obekräftade påståenden."
           ],
           "highlightParagraph": 1,
-          "trend": "Disputed buildup",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "MAGA Voice",
-              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
             },
             {
-              "label": "La Derecha Diario",
-              "url": "https://x.com/laderechadiario/status/2137431386021646556"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "MAGA Voice",
-              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
             },
             {
               "id": "101-1",
-              "text": "La Derecha Diario",
-              "url": "https://x.com/laderechadiario/status/2137431386021646556"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "101-2",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "101-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Mellanöstern",
-          "headline": "IDF: stridande i Gaza dödades",
+          "category": "Europa",
+          "headline": "Ukraina och Nato-larm på X",
           "paragraphs": [
-            "IDF säger att man dödat Hamas- och Islamiska jihad-stridande i Gaza de senaste dagarna.",
-            "De ska ha planerat attacker och återuppbyggt kapacitet i strid med ett avtal. Inte verifierat här."
+            "Inlägg säger att Ryssland återupptog attacker mot Ukraina efter att en julvapenvila löpte ut.",
+            "Konton hävdar också att Finland stoppade en rysk robot och att Polen såg en drönare. Inget är bekräftat här."
           ],
           "highlightParagraph": 1,
-          "trend": "Official claim",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "Israel Defense Forces",
-              "url": "https://x.com/IDF/status/2137432199385219521"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Israel Defense Forces",
-              "url": "https://x.com/IDF/status/2137432199385219521"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "102-1",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "102-2",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europa",
-          "headline": "Lavrov sägs avvisa varaktig vapenvila",
+          "category": "Handel",
+          "headline": "USA-Kina-paus och chipbråk",
           "paragraphs": [
-            "Spectator Index rapporterar att Lavrov sagt att Moskva inte godtar en permanent vapenvila i Ukraina.",
-            "Inlägget visar ingen officiell text. Se det som ett rapporterat påstående, inte bevis."
+            "Sammanfattningar säger att USA och Kina förlängde en handelsvapenvila med sex månader mitt i teknikspänningar.",
+            "Om AI-chip går inläggen isär: vissa nämner nya kongressregler, andra att Trump inte skriver under."
           ],
           "highlightParagraph": 1,
-          "trend": "Reported stance",
+          "trend": "Split",
           "sources": [
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137431501386240391"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137431501386240391"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "103-1",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "103-2",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Teknik",
-          "headline": "Exportlag kopplas till påstådd Kinorisk",
+          "category": "Asien",
+          "headline": "Hasina-återkomst oroar Dhaka",
           "paragraphs": [
-            "En utvecklare säger att Anthropic stött en USA-exportlag som han varnar kan öka konfliktrisken med Kina.",
-            "Han pekar på en resurs 60 miles från Kinas kust. Det är hans argument, inte ett myndighetsbeslut."
+            "Inlägg säger att ex-premiärminister Sheikh Hasina försökte återvända från Indien och möttes vid gränsen.",
+            "Påståenden om landning i Kolkata och nytt våld är omstridda. Ankomstuppgifter är obekräftade."
           ],
           "highlightParagraph": 1,
-          "trend": "Tech debate",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "dax",
-              "url": "https://x.com/thdxr/status/2137428144738988251"
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "label": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "dax",
-              "url": "https://x.com/thdxr/status/2137428144738988251"
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "id": "104-1",
+              "text": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "id": "104-2",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "104-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Politik",
-          "headline": "Fransk ledamot kritiserar Kuba-inslag",
+          "category": "Mellanöstern",
+          "headline": "Beirut-rapporter höjer spänning",
           "paragraphs": [
-            "Ledamoten Manuel Bompard säger att BFMTV sände en kubansk författare om ett USA-ingripande utan viktig kontext.",
-            "Han säger att hon är tidigare Vox-kandidat som stöder Trump. BFMTV citerade att exilen länge väntat."
+            "Konton rapporterar en israelisk attack och en stor brand i Beiruts förorter, den första på månader enligt dem.",
+            "De kopplar målen till Hizbollah. Inläggen bevisar inte en bredare upptrappning."
           ],
           "highlightParagraph": 1,
-          "trend": "Framing dispute",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "Manuel Bompard",
-              "url": "https://x.com/mbompard/status/2137432612104777739"
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
             },
             {
-              "label": "BFMTV",
-              "url": "https://x.com/BFMTV/status/2137264086073090239"
+              "label": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Manuel Bompard",
-              "url": "https://x.com/mbompard/status/2137432612104777739"
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
             },
             {
               "id": "105-1",
-              "text": "BFMTV",
-              "url": "https://x.com/BFMTV/status/2137264086073090239"
+              "text": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "id": "105-2",
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "id": "105-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         }
@@ -308,152 +506,251 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-28T06:42:22.353Z",
+      "updatedAt": "2026-12-29T06:33:15.012Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Disputed buildup",
-        "Official claim",
-        "Reported stance",
-        "Tech debate",
-        "Framing dispute"
+        "Disputed",
+        "Unverified",
+        "Split",
+        "Contested",
+        "Watch"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Welt",
-          "headline": "US-Flugzeuge näher an Kuba, laut Posts",
+          "headline": "Kuba-Schlag: Posts widersprechen sich",
           "paragraphs": [
-            "Posts sagen, US-Tankflugzeuge seien von Florida zu den Bahamas geflogen, näher an Kuba.",
-            "Konten verknüpfen das mit Trumps Druck. Es sind Behauptungen, keine bestätigten Befehle."
+            "Nutzer auf X sagen, Trump behaupte, US-Kräfte hätten ein Militärziel in Havanna getroffen und könnten weitergehen.",
+            "Andere Posts sagen, nur Tankflugzeuge seien verlegt worden und kein Schlag sei bestätigt. Beides ist unbestätigt."
           ],
           "highlightParagraph": 1,
-          "trend": "Disputed buildup",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "MAGA Voice",
-              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
             },
             {
-              "label": "La Derecha Diario",
-              "url": "https://x.com/laderechadiario/status/2137431386021646556"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "MAGA Voice",
-              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
             },
             {
               "id": "101-1",
-              "text": "La Derecha Diario",
-              "url": "https://x.com/laderechadiario/status/2137431386021646556"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "101-2",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "101-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Nahost",
-          "headline": "IDF: Kämpfer im Gazastreifen getötet",
+          "category": "Europa",
+          "headline": "Ukraine-Angriffe und Nato-Vorwürfe",
           "paragraphs": [
-            "Die IDF sagt, sie habe in den letzten Tagen Hamas- und Islamischer-Dschihad-Kämpfer in Gaza getötet.",
-            "Sie hätten Angriffe geplant und Fähigkeiten entgegen einer Vereinbarung aufgebaut. Hier nicht unabhängig geprüft."
+            "Posts sagen, Russland habe Angriffe auf die Ukraine nach Ablauf einer Weihnachtsruhe wieder aufgenommen.",
+            "Konten behaupten auch, Finnland habe eine russische Rakete abgefangen und Polen eine Drohne gesehen. Hier nicht bestätigt."
           ],
           "highlightParagraph": 1,
-          "trend": "Official claim",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "Israel Defense Forces",
-              "url": "https://x.com/IDF/status/2137432199385219521"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Israel Defense Forces",
-              "url": "https://x.com/IDF/status/2137432199385219521"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "102-1",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "102-2",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europa",
-          "headline": "Lawrow soll dauerhafte Feuerpause ablehnen",
+          "category": "Handel",
+          "headline": "US-China-Pause und Chipstreit",
           "paragraphs": [
-            "Der Spectator Index berichtet, Lawrow habe eine dauerhafte Feuerpause in der Ukraine abgelehnt.",
-            "Der Post zeigt kein offizielles Protokoll. Als berichtete Behauptung lesen, nicht als Beweis."
+            "Zusammenfassungen sagen, die USA und China hätten eine Handelspause um sechs Monate verlängert.",
+            "Bei KI-Chips widersprechen sich die Posts: neue Kongressregeln oder keine Unterschrift von Trump."
           ],
           "highlightParagraph": 1,
-          "trend": "Reported stance",
+          "trend": "Split",
           "sources": [
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137431501386240391"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137431501386240391"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "103-1",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "103-2",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Technik",
-          "headline": "Exportgesetz an China-Risiko-These geknüpft",
+          "category": "Asien",
+          "headline": "Hasina-Rückkehr beunruhigt Dhaka",
           "paragraphs": [
-            "Ein Entwickler sagt, Anthropic habe ein US-Exportgesetz gestützt, das er mit Konfliktrisiko gegenüber China verbindet.",
-            "Er nennt eine Ressource 60 Meilen vor Chinas Küste. Das ist sein Argument, kein Behördenbefund."
+            "Posts sagen, Ex-Premierministerin Sheikh Hasina habe eine Rückkehr aus Indien versucht und sei an der Grenze aufgehalten worden.",
+            "Angaben zu einer Landung in Kalkutta und neuer Gewalt sind umstritten. Die Ankunft bleibt unbestätigt."
           ],
           "highlightParagraph": 1,
-          "trend": "Tech debate",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "dax",
-              "url": "https://x.com/thdxr/status/2137428144738988251"
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "label": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "dax",
-              "url": "https://x.com/thdxr/status/2137428144738988251"
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "id": "104-1",
+              "text": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "id": "104-2",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "104-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Politik",
-          "headline": "Abgeordneter kritisiert Kuba-Interview",
+          "category": "Nahost",
+          "headline": "Beirut-Meldungen schüren Spannung",
           "paragraphs": [
-            "Der Abgeordnete Manuel Bompard sagt, BFMTV habe eine kubanische Autorin zu einem US-Eingriff ohne wichtigen Kontext gezeigt.",
-            "Er sagt, sie sei frühere Vox-Kandidatin und Trump-Unterstützerin. BFMTV zitierte, Exilierte hätten lange gewartet."
+            "Konten melden einen israelischen Schlag und ein großes Feuer in Beiruts Vororten, den ersten seit Monaten laut ihnen.",
+            "Sie verbinden die Ziele mit der Hisbollah. Die Posts belegen keine breitere Eskalation."
           ],
           "highlightParagraph": 1,
-          "trend": "Framing dispute",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "Manuel Bompard",
-              "url": "https://x.com/mbompard/status/2137432612104777739"
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
             },
             {
-              "label": "BFMTV",
-              "url": "https://x.com/BFMTV/status/2137264086073090239"
+              "label": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Manuel Bompard",
-              "url": "https://x.com/mbompard/status/2137432612104777739"
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
             },
             {
               "id": "105-1",
-              "text": "BFMTV",
-              "url": "https://x.com/BFMTV/status/2137264086073090239"
+              "text": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "id": "105-2",
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "id": "105-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         }
@@ -461,152 +758,251 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-28T06:42:22.353Z",
+      "updatedAt": "2026-12-29T06:33:15.012Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Disputed buildup",
-        "Official claim",
-        "Reported stance",
-        "Tech debate",
-        "Framing dispute"
+        "Disputed",
+        "Unverified",
+        "Split",
+        "Contested",
+        "Watch"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Mundo",
-          "headline": "Aviones de EEUU más cerca de Cuba, según posts",
+          "headline": "Cuba: versiones enfrentadas en X",
           "paragraphs": [
-            "Posts dicen que aviones cisterna de EEUU salieron de Florida hacia Bahamas, más cerca de Cuba.",
-            "Cuentas lo ligan a la presión de Trump. Son afirmaciones, no órdenes confirmadas."
+            "Usuarios en X dicen que Trump afirma que fuerzas de EE.UU. golpearon un sitio militar en La Habana y podrían ir más lejos.",
+            "Otros posts dicen que solo se movieron aviones cisterna y que no hay ataque confirmado. Ambas versiones no están verificadas."
           ],
           "highlightParagraph": 1,
-          "trend": "Disputed buildup",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "MAGA Voice",
-              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
             },
             {
-              "label": "La Derecha Diario",
-              "url": "https://x.com/laderechadiario/status/2137431386021646556"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "MAGA Voice",
-              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
             },
             {
               "id": "101-1",
-              "text": "La Derecha Diario",
-              "url": "https://x.com/laderechadiario/status/2137431386021646556"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "101-2",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "101-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Oriente Medio",
-          "headline": "FDI dice que mató a milicianos en Gaza",
+          "category": "Europa",
+          "headline": "Ucrania y alertas aéreas de la OTAN",
           "paragraphs": [
-            "Las FDI dicen que mataron a combatientes de Hamás y la Yihad Islámica en Gaza en días recientes.",
-            "Afirman que planeaban ataques y reconstruían capacidad en violación de un acuerdo. No verificado aquí."
+            "Posts dicen que Rusia reanudó ataques a Ucrania tras expirar una tregua navideña.",
+            "Cuentas también afirman que Finlandia interceptó un misil ruso y que Polonia vio un dron. No está confirmado aquí."
           ],
           "highlightParagraph": 1,
-          "trend": "Official claim",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "Israel Defense Forces",
-              "url": "https://x.com/IDF/status/2137432199385219521"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Israel Defense Forces",
-              "url": "https://x.com/IDF/status/2137432199385219521"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "102-1",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "102-2",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europa",
-          "headline": "Lavrov habría rechazado un alto el fuego duradero",
+          "category": "Comercio",
+          "headline": "Tregua EE.UU.-China y pelea de chips",
           "paragraphs": [
-            "Spectator Index informa que Lavrov dijo que Moscú no aceptará un alto el fuego permanente en Ucrania.",
-            "El post no aporta transcripción oficial. Trátelo como una afirmación reportada, no como prueba."
+            "Resúmenes dicen que EE.UU. y China ampliaron una tregua comercial seis meses en medio de tensiones tecnológicas.",
+            "Sobre chips de IA, los posts chocan: unos citan límites del Congreso y otros que Trump no los firmará."
           ],
           "highlightParagraph": 1,
-          "trend": "Reported stance",
+          "trend": "Split",
           "sources": [
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137431501386240391"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137431501386240391"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "103-1",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "103-2",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Tecnología",
-          "headline": "Ley de exportación ligada a riesgo con China",
+          "category": "Asia",
+          "headline": "Retorno de Hasina inquieta a Daca",
           "paragraphs": [
-            "Un desarrollador dice que Anthropic respaldó una ley de exportaciones de EEUU que, según él, eleva el riesgo de conflicto con China.",
-            "Cita un recurso a 60 millas de la costa china. Es su argumento, no un hallazgo oficial."
+            "Posts dicen que la ex primera ministra Sheikh Hasina intentó volver desde India y hubo un bloqueo fronterizo.",
+            "Las versiones de un aterrizaje en Calcuta y de nueva violencia están en disputa. La llegada no está confirmada."
           ],
           "highlightParagraph": 1,
-          "trend": "Tech debate",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "dax",
-              "url": "https://x.com/thdxr/status/2137428144738988251"
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "label": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "dax",
-              "url": "https://x.com/thdxr/status/2137428144738988251"
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "id": "104-1",
+              "text": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "id": "104-2",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "104-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Política",
-          "headline": "Diputado francés critica entrevista sobre Cuba",
+          "category": "Oriente Medio",
+          "headline": "Informes de Beirut elevan tensión",
           "paragraphs": [
-            "El diputado Manuel Bompard dice que BFMTV emitió a una novelista cubana sobre una intervención de EEUU sin contexto clave.",
-            "Dice que fue candidata de Vox y apoya a Trump. BFMTV citó que el exilio llevaba mucho tiempo esperando."
+            "Cuentas reportan un ataque israelí y un gran incendio en suburbios de Beirut, el primero en meses según ellas.",
+            "Los vinculan con Hezbolá. Estos posts no prueban una escalada más amplia."
           ],
           "highlightParagraph": 1,
-          "trend": "Framing dispute",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "Manuel Bompard",
-              "url": "https://x.com/mbompard/status/2137432612104777739"
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
             },
             {
-              "label": "BFMTV",
-              "url": "https://x.com/BFMTV/status/2137264086073090239"
+              "label": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Manuel Bompard",
-              "url": "https://x.com/mbompard/status/2137432612104777739"
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
             },
             {
               "id": "105-1",
-              "text": "BFMTV",
-              "url": "https://x.com/BFMTV/status/2137264086073090239"
+              "text": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "id": "105-2",
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "id": "105-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         }
@@ -614,152 +1010,251 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-28T06:42:22.353Z",
+      "updatedAt": "2026-12-29T06:33:15.012Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Disputed buildup",
-        "Official claim",
-        "Reported stance",
-        "Tech debate",
-        "Framing dispute"
+        "Disputed",
+        "Unverified",
+        "Split",
+        "Contested",
+        "Watch"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Monde",
-          "headline": "Avions US plus près de Cuba, selon des posts",
+          "headline": "Cuba: versions opposées sur X",
           "paragraphs": [
-            "Des posts disent que des avions ravitailleurs US ont quitté la Floride vers les Bahamas, plus près de Cuba.",
-            "Des comptes lient cela à la pression de Trump. Ce sont des affirmations, pas des ordres confirmés."
+            "Des utilisateurs sur X disent que Trump affirme que des forces US ont frappé un site militaire à La Havane et pourraient aller plus loin.",
+            "D'autres posts disent que seuls des avions ravitailleurs ont bougé et qu'aucune frappe n'est confirmée. Les deux restent non vérifiés."
           ],
           "highlightParagraph": 1,
-          "trend": "Disputed buildup",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "MAGA Voice",
-              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
             },
             {
-              "label": "La Derecha Diario",
-              "url": "https://x.com/laderechadiario/status/2137431386021646556"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "MAGA Voice",
-              "url": "https://x.com/MAGAVoice/status/2137432279245017527"
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
             },
             {
               "id": "101-1",
-              "text": "La Derecha Diario",
-              "url": "https://x.com/laderechadiario/status/2137431386021646556"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "101-2",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "101-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Proche-Orient",
-          "headline": "Tsahal dit avoir tué des militants à Gaza",
+          "category": "Europe",
+          "headline": "Ukraine et alertes aériennes OTAN",
           "paragraphs": [
-            "Tsahal dit avoir tué ces derniers jours des combattants du Hamas et du Jihad islamique à Gaza.",
-            "Ils auraient préparé des attaques et rétabli des capacités en violation d'un accord. Non vérifié ici."
+            "Des posts disent que la Russie a repris ses frappes sur l'Ukraine après une trêve de Noël.",
+            "Des comptes affirment aussi qu'un missile russe a été intercepté par la Finlande et qu'un drone a visé la Pologne. Non confirmé ici."
           ],
           "highlightParagraph": 1,
-          "trend": "Official claim",
+          "trend": "Unverified",
           "sources": [
             {
-              "label": "Israel Defense Forces",
-              "url": "https://x.com/IDF/status/2137432199385219521"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Israel Defense Forces",
-              "url": "https://x.com/IDF/status/2137432199385219521"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "102-1",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "102-2",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Europe",
-          "headline": "Lavrov aurait refusé un cessez-le-feu durable",
+          "category": "Commerce",
+          "headline": "Trêve USA-Chine et conflit sur les puces",
           "paragraphs": [
-            "Spectator Index rapporte que Lavrov a dit que Moscou n'acceptera pas de cessez-le-feu permanent en Ukraine.",
-            "Le post ne donne pas de transcription officielle. À lire comme une affirmation rapportée, pas une preuve."
+            "Des synthèses disent que les USA et la Chine ont prolongé une trêve commerciale de six mois malgré les tensions tech.",
+            "Sur les puces IA, les posts divergent: restrictions du Congrès ou refus de signature par Trump."
           ],
           "highlightParagraph": 1,
-          "trend": "Reported stance",
+          "trend": "Split",
           "sources": [
             {
-              "label": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137431501386240391"
+              "label": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "The Spectator Index",
-              "url": "https://x.com/spectatorindex/status/2137431501386240391"
+              "text": "Predera",
+              "url": "https://x.com/Predera_app/status/2137532233934078085"
+            },
+            {
+              "id": "103-1",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "103-2",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Tech",
-          "headline": "Loi d'export liée à un risque allégué avec la Chine",
+          "category": "Asie",
+          "headline": "Retour d'Hasina: Dacca sous tension",
           "paragraphs": [
-            "Un développeur dit qu'Anthropic a soutenu une loi américaine sur les exportations qu'il relie à un risque de conflit avec la Chine.",
-            "Il cite une ressource à 60 miles des côtes chinoises. C'est son argument, pas une conclusion officielle."
+            "Des posts disent que l'ex-Première ministre Sheikh Hasina a tenté de revenir d'Inde et a été bloquée à la frontière.",
+            "Un atterrissage à Calcutta et de nouvelles violences sont contestés. L'arrivée reste non confirmée."
           ],
           "highlightParagraph": 1,
-          "trend": "Tech debate",
+          "trend": "Contested",
           "sources": [
             {
-              "label": "dax",
-              "url": "https://x.com/thdxr/status/2137428144738988251"
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "label": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "dax",
-              "url": "https://x.com/thdxr/status/2137428144738988251"
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "id": "104-1",
+              "text": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "id": "104-2",
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
+            },
+            {
+              "id": "104-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Politique",
-          "headline": "Un député critique un entretien sur Cuba",
+          "category": "Moyen-Orient",
+          "headline": "Beyrouth: frappes signalées, tension",
           "paragraphs": [
-            "Le député Manuel Bompard dit que BFMTV a diffusé une romancière cubaine sur une intervention US sans contexte clé.",
-            "Il dit qu'elle est une ex-candidate de Vox qui soutient Trump. BFMTV l'a citée disant que l'exil attendait depuis longtemps."
+            "Des comptes signalent une frappe israélienne et un vaste incendie dans la banlieue de Beyrouth, la première depuis des mois selon eux.",
+            "Ils lient les cibles au Hezbollah. Ces posts ne prouvent pas une escalade plus large."
           ],
           "highlightParagraph": 1,
-          "trend": "Framing dispute",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "Manuel Bompard",
-              "url": "https://x.com/mbompard/status/2137432612104777739"
+              "label": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
             },
             {
-              "label": "BFMTV",
-              "url": "https://x.com/BFMTV/status/2137264086073090239"
+              "label": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "label": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "label": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Manuel Bompard",
-              "url": "https://x.com/mbompard/status/2137432612104777739"
+              "text": "FAULTLINE",
+              "url": "https://x.com/faultline123/status/2137405528116744329"
             },
             {
               "id": "105-1",
-              "text": "BFMTV",
-              "url": "https://x.com/BFMTV/status/2137264086073090239"
+              "text": "Vinny",
+              "url": "https://x.com/vinaykhurana85/status/2137351527685554297"
+            },
+            {
+              "id": "105-2",
+              "text": "India Today Global",
+              "url": "https://x.com/ITGGlobal/status/2137514783419301893"
+            },
+            {
+              "id": "105-3",
+              "text": "@japhethmasanda",
+              "url": "https://x.com/japhethmasanda/status/2137637599036539317"
             }
           ]
         }
