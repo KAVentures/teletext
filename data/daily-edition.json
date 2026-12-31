@@ -1,135 +1,153 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-30T06:31:59.343Z",
+      "updatedAt": "2026-12-31T06:33:54.265Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Diplomacy",
-        "Weather",
-        "Health",
-        "AI policy",
-        "Energy"
+        "Surging",
+        "Rising",
+        "Watch",
+        "Flagged",
+        "Reported"
       ],
       "stories": [
         {
           "page": 101,
           "category": "World",
-          "headline": "Year-end diplomacy strains markets",
+          "headline": "Trump says US hit Cuba to end communism",
           "paragraphs": [
-            "Talk on X focused on stalled ceasefire talks and year-end sanctions reviews as traders watched energy and grain prices.",
-            "Officials disputed timelines. Posts mixed confirmed statements with unverified claims of imminent deals."
+            "Reuters posts say Trump claimed a US strike on Cuba was meant to drive out communism. France and the UK are said to refuse support.",
+            "The same brief cites an Israeli intelligence claim of a Cuba threat. These are X claims, not proof."
           ],
           "highlightParagraph": 0,
-          "trend": "Diplomacy",
+          "trend": "Surging",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/Reuters/status/2005123456789012345"
+              "label": "Reuters on X",
+              "url": "https://x.com/Reuters/status/2138247332156039270"
+            },
+            {
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "X post",
-              "url": "https://x.com/Reuters/status/2005123456789012345"
+              "text": "Reuters on X",
+              "url": "https://x.com/Reuters/status/2138247332156039270"
+            },
+            {
+              "id": "101-1",
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Climate",
-          "headline": "Flood alerts after heavy winter rain",
+          "category": "Technology",
+          "headline": "Google says holiday hack stole AI code",
           "paragraphs": [
-            "Users shared official flood warnings after prolonged rain in parts of Europe and South Asia.",
-            "Casualty figures circulating on X were not confirmed by authorities and should be treated as claims."
+            "A Reuters brief says Google reported that AI code was stolen in a Christmas hack.",
+            "Firstpost also lists stolen Gemini code. No technical detail is confirmed in the posts."
           ],
           "highlightParagraph": 0,
-          "trend": "Weather",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/BBCWorld/status/2005123456789012346"
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
+            },
+            {
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "X post",
-              "url": "https://x.com/BBCWorld/status/2005123456789012346"
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
+            },
+            {
+              "id": "102-1",
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Health",
-          "headline": "Hospitals report winter virus surge",
+          "category": "Politics",
+          "headline": "Congress to put AI leaders on the spot",
           "paragraphs": [
-            "Health agencies posted updates on rising respiratory admissions as clinics urged vaccination and masking in crowded indoor settings.",
-            "Some accounts claimed shortages of beds. Hospitals said capacity varied by region and was being managed."
+            "Reuters says the US Congress will put AI leaders in the hot seat.",
+            "The post gives no hearing date or witness list. The claim stops there."
           ],
           "highlightParagraph": 0,
-          "trend": "Health",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/WHO/status/2005123456789012347"
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "X post",
-              "url": "https://x.com/WHO/status/2005123456789012347"
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Tech",
-          "headline": "Regulators eye AI safety rules",
+          "category": "World",
+          "headline": "Roundup cites rising US-Iran tensions",
           "paragraphs": [
-            "Lawmakers and companies debated draft rules on model testing and incident reporting ahead of votes expected early next year.",
-            "Industry groups called the drafts unclear. Consumer advocates said voluntary pledges were not enough."
+            "Firstpost lists rising US-Iran tensions in its world-news roundup for the day.",
+            "The post names no new strike or deadline. Attribute the claim; do not treat it as confirmed."
           ],
           "highlightParagraph": 0,
-          "trend": "AI policy",
+          "trend": "Flagged",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/EU_Commission/status/2005123456789012348"
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "X post",
-              "url": "https://x.com/EU_Commission/status/2005123456789012348"
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Markets",
-          "headline": "Oil and shipping costs stay elevated",
+          "category": "Disaster",
+          "headline": "Roundup cites deadly Kashmir avalanches",
           "paragraphs": [
-            "Traders on X tracked freight rates and crude after insurers repriced some Red Sea and Black Sea routes.",
-            "Analysts disagreed on how long premiums would last. No single official forecast was treated as settled."
+            "Firstpost's world roundup lists deadly avalanches in Jammu and Kashmir.",
+            "No toll or place detail appears in the post. Reported on X, not verified here."
           ],
-          "highlightParagraph": 1,
-          "trend": "Energy",
+          "highlightParagraph": 0,
+          "trend": "Reported",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/business/status/2005123456789012349"
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "X post",
-              "url": "https://x.com/business/status/2005123456789012349"
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         }
@@ -137,134 +155,152 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-30T06:31:59.343Z",
+      "updatedAt": "2026-12-31T06:33:54.265Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Diplomacy",
-        "Weather",
-        "Health",
-        "AI policy",
-        "Energy"
+        "Surging",
+        "Rising",
+        "Watch",
+        "Flagged",
+        "Reported"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Världen",
-          "headline": "Årsskiftets diplomati pressar marknader",
+          "headline": "Trump: USA slog till mot Kuba",
           "paragraphs": [
-            "På X handlade samtalet om avstannade vapenvila-samtal och sanktionsöversyner när handlare följde energi- och spannmålspriser.",
-            "Tjänstemän ifrågasatte tidsplaner. Inlägg blandade bekräftade uttalanden med obekräftade påståenden om nära förestående avtal."
+            "Reuters skriver att Trump sagt att ett USA-anfall mot Kuba skulle driva ut kommunismen. Frankrike och Storbritannien ska neka stöd.",
+            "Samma notis nämner ett israeliskt underrättelsepåstående om ett hot från Kuba. Det är påståenden på X, inte bevis."
           ],
           "highlightParagraph": 0,
-          "trend": "Diplomacy",
+          "trend": "Surging",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/Reuters/status/2005123456789012345"
+              "label": "Reuters on X",
+              "url": "https://x.com/Reuters/status/2138247332156039270"
+            },
+            {
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "X post",
-              "url": "https://x.com/Reuters/status/2005123456789012345"
+              "text": "Reuters on X",
+              "url": "https://x.com/Reuters/status/2138247332156039270"
+            },
+            {
+              "id": "101-1",
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Klimat",
-          "headline": "Översvämningsvarningar efter vinterregn",
+          "category": "Teknik",
+          "headline": "Google: AI-kod stulen i julhack",
           "paragraphs": [
-            "Användare delade officiella översvämningsvarningar efter långvarigt regn i delar av Europa och Sydasien.",
-            "Dödstal som cirkulerade på X var inte bekräftade av myndigheter och ska ses som påståenden."
+            "En Reuters-notis säger att Google uppgett att AI-kod stals i ett julhack.",
+            "Firstpost nämner också stulen Gemini-kod. Ingen teknisk detalj bekräftas i inläggen."
           ],
           "highlightParagraph": 0,
-          "trend": "Weather",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/BBCWorld/status/2005123456789012346"
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
+            },
+            {
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "X post",
-              "url": "https://x.com/BBCWorld/status/2005123456789012346"
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
+            },
+            {
+              "id": "102-1",
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Hälsa",
-          "headline": "Sjukhus rapporterar vintervirusökning",
+          "category": "Politik",
+          "headline": "Kongressen ska grilla AI-chefer",
           "paragraphs": [
-            "Hälsomyndigheter publicerade uppdateringar om ökande luftvägsinläggningar och uppmanade till vaccination och munskydd inomhus.",
-            "Vissa konton påstod brist på vårdplatser. Sjukhus sade att kapaciteten varierade regionalt och hanterades."
+            "Reuters säger att USA:s kongress ska sätta AI-ledare i hetluften.",
+            "Inlägget anger inget datum och ingen vittneslista. Påståendet stannar där."
           ],
           "highlightParagraph": 0,
-          "trend": "Health",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/WHO/status/2005123456789012347"
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "X post",
-              "url": "https://x.com/WHO/status/2005123456789012347"
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Teknik",
-          "headline": "Tillsynsmyndigheter granskar AI-regler",
+          "category": "Världen",
+          "headline": "Runda: skarpare USA-Iran-spänning",
           "paragraphs": [
-            "Lagstiftare och företag debatterade utkast om modelltester och incidentrapportering inför omröstningar tidigt nästa år.",
-            "Branschgrupper kallade utkasten otydliga. Konsumentförespråkare sade att frivilliga löften inte räckte."
+            "Firstpost listar stigande USA-Iran-spänningar i dagens världsnyhetsrunda.",
+            "Inlägget nämner ingen ny attack eller deadline. Tillskriv påståendet; behandla det inte som bekräftat."
           ],
           "highlightParagraph": 0,
-          "trend": "AI policy",
+          "trend": "Flagged",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/EU_Commission/status/2005123456789012348"
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "X post",
-              "url": "https://x.com/EU_Commission/status/2005123456789012348"
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Marknader",
-          "headline": "Olja och fraktkostnader kvar på hög nivå",
+          "category": "Katastrof",
+          "headline": "Runda: dödliga laviner i Kashmir",
           "paragraphs": [
-            "Handlare på X följde fraktrater och råolja efter att försäkrare omprissatte vissa rutter i Röda havet och Svarta havet.",
-            "Analytiker var oense om hur länge premierna skulle bestå. Ingen enskild officiell prognos sågs som avgjord."
+            "Firstposts världsrunda listar dödliga laviner i Jammu och Kashmir.",
+            "Ingen siffra eller platsdetalj finns i inlägget. Rapporterat på X, inte verifierat här."
           ],
-          "highlightParagraph": 1,
-          "trend": "Energy",
+          "highlightParagraph": 0,
+          "trend": "Reported",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/business/status/2005123456789012349"
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "X post",
-              "url": "https://x.com/business/status/2005123456789012349"
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         }
@@ -272,134 +308,152 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-30T06:31:59.343Z",
+      "updatedAt": "2026-12-31T06:33:54.265Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Diplomacy",
-        "Weather",
-        "Health",
-        "AI policy",
-        "Energy"
+        "Surging",
+        "Rising",
+        "Watch",
+        "Flagged",
+        "Reported"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Welt",
-          "headline": "Jahresend-Diplomatie belastet Märkte",
+          "headline": "Trump: US-Schlag sollte Kuba befreien",
           "paragraphs": [
-            "Auf X ging es um stockende Waffenruhegespräche und Sanktionsprüfungen, während Händler Energie- und Getreidepreise beobachteten.",
-            "Beamte bestritten Zeitpläne. Beiträge mischten bestätigte Aussagen mit unbestätigten Gerüchten über baldige Deals."
+            "Reuters-Posts: Trump habe einen US-Schlag gegen Kuba mit dem Ziel begründet, den Kommunismus zu vertreiben. Frankreich und Großbritannien sollen Unterstützung verweigern.",
+            "Dieselbe Meldung nennt einen Hinweis israelischer Dienste auf eine Kuba-Bedrohung. Das sind Behauptungen auf X, kein Beweis."
           ],
           "highlightParagraph": 0,
-          "trend": "Diplomacy",
+          "trend": "Surging",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/Reuters/status/2005123456789012345"
+              "label": "Reuters on X",
+              "url": "https://x.com/Reuters/status/2138247332156039270"
+            },
+            {
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "X post",
-              "url": "https://x.com/Reuters/status/2005123456789012345"
+              "text": "Reuters on X",
+              "url": "https://x.com/Reuters/status/2138247332156039270"
+            },
+            {
+              "id": "101-1",
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Klima",
-          "headline": "Hochwasserwarnungen nach Winterregen",
+          "category": "Technik",
+          "headline": "Google: KI-Code im Weihnachtshack weg",
           "paragraphs": [
-            "Nutzer teilten offizielle Hochwasserwarnungen nach anhaltendem Regen in Teilen Europas und Südasiens.",
-            "Auf X kursierende Opferzahlen waren von Behörden nicht bestätigt und gelten als Behauptungen."
+            "Eine Reuters-Meldung sagt, Google habe den Diebstahl von KI-Code bei einem Weihnachtshack gemeldet.",
+            "Firstpost nennt auch gestohlenen Gemini-Code. Technische Details sind in den Posts nicht bestätigt."
           ],
           "highlightParagraph": 0,
-          "trend": "Weather",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/BBCWorld/status/2005123456789012346"
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
+            },
+            {
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "X post",
-              "url": "https://x.com/BBCWorld/status/2005123456789012346"
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
+            },
+            {
+              "id": "102-1",
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Gesundheit",
-          "headline": "Kliniken melden Wintervirus-Anstieg",
+          "category": "Politik",
+          "headline": "Kongress will KI-Chefs befragen",
           "paragraphs": [
-            "Gesundheitsbehörden meldeten steigende Atemwegsaufnahmen und rieten zu Impfung und Masken in vollen Innenräumen.",
-            "Einige Konten behaupteten Bettenmangel. Kliniken sagten, die Kapazität unterscheide sich regional und werde gesteuert."
+            "Reuters sagt, der US-Kongress werde KI-Führungen in die Verantwortung nehmen.",
+            "Der Post nennt kein Datum und keine Zeugen. Die Angabe endet dort."
           ],
           "highlightParagraph": 0,
-          "trend": "Health",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/WHO/status/2005123456789012347"
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "X post",
-              "url": "https://x.com/WHO/status/2005123456789012347"
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Technik",
-          "headline": "Aufseher prüfen KI-Sicherheitsregeln",
+          "category": "Welt",
+          "headline": "Runde: schärfere USA-Iran-Spannung",
           "paragraphs": [
-            "Gesetzgeber und Firmen debattierten Entwürfe zu Modelltests und Vorfallmeldungen vor Abstimmungen Anfang nächsten Jahres.",
-            "Verbände nannten die Entwürfe unklar. Verbraucherschützer sagten, freiwillige Zusagen reichten nicht."
+            "Firstpost listet steigende USA-Iran-Spannungen in seiner Weltnachrichtenrunde.",
+            "Der Post nennt keinen neuen Schlag und keine Frist. Zuschreiben, nicht als bestätigt werten."
           ],
           "highlightParagraph": 0,
-          "trend": "AI policy",
+          "trend": "Flagged",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/EU_Commission/status/2005123456789012348"
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "X post",
-              "url": "https://x.com/EU_Commission/status/2005123456789012348"
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Märkte",
-          "headline": "Öl- und Frachtkosten bleiben hoch",
+          "category": "Katastrophe",
+          "headline": "Runde: tödliche Lawinen in Kaschmir",
           "paragraphs": [
-            "Händler auf X verfolgten Frachtraten und Rohöl, nachdem Versicherer einige Routen im Roten und Schwarzen Meer neu bewerteten.",
-            "Analysten waren uneins, wie lange die Aufschläge bleiben. Keine einzelne offizielle Prognose galt als fest."
+            "Firstposts Weltrunde nennt tödliche Lawinen in Jammu und Kashmir.",
+            "Im Post fehlen Opferzahl und Ortsdetail. Auf X berichtet, hier nicht geprüft."
           ],
-          "highlightParagraph": 1,
-          "trend": "Energy",
+          "highlightParagraph": 0,
+          "trend": "Reported",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/business/status/2005123456789012349"
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "X post",
-              "url": "https://x.com/business/status/2005123456789012349"
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         }
@@ -407,134 +461,152 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-30T06:31:59.343Z",
+      "updatedAt": "2026-12-31T06:33:54.265Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Diplomacy",
-        "Weather",
-        "Health",
-        "AI policy",
-        "Energy"
+        "Surging",
+        "Rising",
+        "Watch",
+        "Flagged",
+        "Reported"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Mundo",
-          "headline": "La diplomacia de fin de año tensa mercados",
+          "headline": "Trump: EE.UU. golpeó a Cuba",
           "paragraphs": [
-            "En X se habló de conversaciones de alto el fuego estancadas y revisiones de sanciones mientras operadores miraban precios de energía y grano.",
-            "Funcionarios disputaron plazos. Los posts mezclaron declaraciones confirmadas con rumores no verificados de acuerdos inminentes."
+            "Posts de Reuters dicen que Trump afirmó que un ataque de EE.UU. a Cuba buscaba expulsar el comunismo. Francia y el Reino Unido habrían negado apoyo.",
+            "El mismo resumen cita un aviso de inteligencia israelí sobre una amenaza de Cuba. Son afirmaciones en X, no pruebas."
           ],
           "highlightParagraph": 0,
-          "trend": "Diplomacy",
+          "trend": "Surging",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/Reuters/status/2005123456789012345"
+              "label": "Reuters on X",
+              "url": "https://x.com/Reuters/status/2138247332156039270"
+            },
+            {
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "X post",
-              "url": "https://x.com/Reuters/status/2005123456789012345"
+              "text": "Reuters on X",
+              "url": "https://x.com/Reuters/status/2138247332156039270"
+            },
+            {
+              "id": "101-1",
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Clima",
-          "headline": "Alertas de inundación tras lluvias invernales",
+          "category": "Tecnología",
+          "headline": "Google: robo de código de IA en Navidad",
           "paragraphs": [
-            "Usuarios compartieron avisos oficiales de inundación tras lluvias prolongadas en partes de Europa y el sur de Asia.",
-            "Las cifras de víctimas que circularon en X no fueron confirmadas por autoridades y deben tratarse como afirmaciones."
+            "Una nota de Reuters dice que Google reportó el robo de código de IA en un hackeo navideño.",
+            "Firstpost también cita código de Gemini robado. Los posts no confirman el detalle técnico."
           ],
           "highlightParagraph": 0,
-          "trend": "Weather",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/BBCWorld/status/2005123456789012346"
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
+            },
+            {
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "X post",
-              "url": "https://x.com/BBCWorld/status/2005123456789012346"
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
+            },
+            {
+              "id": "102-1",
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Salud",
-          "headline": "Hospitales reportan alza de virus invernal",
+          "category": "Política",
+          "headline": "El Congreso citará a líderes de IA",
           "paragraphs": [
-            "Agencias de salud publicaron aumentos de ingresos respiratorios y pidieron vacunación y mascarilla en interiores concurridos.",
-            "Algunas cuentas afirmaron escasez de camas. Los hospitales dijeron que la capacidad variaba por región y se gestionaba."
+            "Reuters dice que el Congreso de EE.UU. pondrá a líderes de IA en el banquillo.",
+            "El post no da fecha ni lista de testigos. La afirmación llega solo hasta ahí."
           ],
           "highlightParagraph": 0,
-          "trend": "Health",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/WHO/status/2005123456789012347"
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "X post",
-              "url": "https://x.com/WHO/status/2005123456789012347"
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Tecnología",
-          "headline": "Reguladores miran normas de seguridad de IA",
+          "category": "Mundo",
+          "headline": "Resumen: sube la tensión EE.UU.-Irán",
           "paragraphs": [
-            "Legisladores y empresas debatieron borradores sobre pruebas de modelos e informes de incidentes antes de votos previstos a inicios del próximo año.",
-            "Grupos del sector los llamaron poco claros. Defensores de consumidores dijeron que los compromisos voluntarios no bastaban."
+            "Firstpost incluye el alza de tensiones EE.UU.-Irán en su resumen mundial del día.",
+            "El post no cita un nuevo ataque ni un plazo. Atribuir la afirmación; no darla por confirmada."
           ],
           "highlightParagraph": 0,
-          "trend": "AI policy",
+          "trend": "Flagged",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/EU_Commission/status/2005123456789012348"
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "X post",
-              "url": "https://x.com/EU_Commission/status/2005123456789012348"
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Mercados",
-          "headline": "Petróleo y fletes siguen elevados",
+          "category": "Desastre",
+          "headline": "Resumen: aludes mortales en Cachemira",
           "paragraphs": [
-            "Operadores en X siguieron fletes y crudo después de que aseguradoras revaluaran algunas rutas del mar Rojo y el mar Negro.",
-            "Los analistas discreparon sobre cuánto durarían las primas. Ningún pronóstico oficial único se trató como cerrado."
+            "El resumen mundial de Firstpost cita aludes mortales en Jammu y Cachemira.",
+            "El post no da cifra ni detalle del lugar. Reportado en X, no verificado aquí."
           ],
-          "highlightParagraph": 1,
-          "trend": "Energy",
+          "highlightParagraph": 0,
+          "trend": "Reported",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/business/status/2005123456789012349"
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "X post",
-              "url": "https://x.com/business/status/2005123456789012349"
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         }
@@ -542,134 +614,152 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-30T06:31:59.343Z",
+      "updatedAt": "2026-12-31T06:33:54.265Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Diplomacy",
-        "Weather",
-        "Health",
-        "AI policy",
-        "Energy"
+        "Surging",
+        "Rising",
+        "Watch",
+        "Flagged",
+        "Reported"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Monde",
-          "headline": "La diplomatie de fin d'année pèse sur les marchés",
+          "headline": "Trump: frappe US pour chasser Cuba",
           "paragraphs": [
-            "Sur X, l'attention portait sur des pourparlers de cessez-le-feu bloqués et des revues de sanctions, tandis que les traders suivaient énergie et céréales.",
-            "Des officiels ont contesté les calendriers. Les posts mêlaient déclarations confirmées et rumeurs non vérifiées d'accords imminents."
+            "Des posts Reuters disent que Trump a affirmé qu'une frappe américaine sur Cuba visait à chasser le communisme. La France et le Royaume-Uni refuseraient leur soutien.",
+            "Le même brief cite un avis du renseignement israélien sur une menace cubaine. Ce sont des affirmations sur X, pas des preuves."
           ],
           "highlightParagraph": 0,
-          "trend": "Diplomacy",
+          "trend": "Surging",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/Reuters/status/2005123456789012345"
+              "label": "Reuters on X",
+              "url": "https://x.com/Reuters/status/2138247332156039270"
+            },
+            {
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "X post",
-              "url": "https://x.com/Reuters/status/2005123456789012345"
+              "text": "Reuters on X",
+              "url": "https://x.com/Reuters/status/2138247332156039270"
+            },
+            {
+              "id": "101-1",
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Climat",
-          "headline": "Alertes inondation après des pluies d'hiver",
+          "category": "Tech",
+          "headline": "Google: code IA volé à Noël",
           "paragraphs": [
-            "Des utilisateurs ont partagé des alertes officielles après des pluies prolongées en Europe et en Asie du Sud.",
-            "Les bilans de victimes circulant sur X n'étaient pas confirmés par les autorités et restent des allégations."
+            "Un brief Reuters dit que Google a signalé le vol de code IA lors d'un piratage de Noël.",
+            "Firstpost évoque aussi du code Gemini volé. Aucun détail technique n'est confirmé dans les posts."
           ],
           "highlightParagraph": 0,
-          "trend": "Weather",
+          "trend": "Rising",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/BBCWorld/status/2005123456789012346"
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
+            },
+            {
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "X post",
-              "url": "https://x.com/BBCWorld/status/2005123456789012346"
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
+            },
+            {
+              "id": "102-1",
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Santé",
-          "headline": "Les hôpitaux signalent une hausse virale",
+          "category": "Politique",
+          "headline": "Le Congrès va cuisiner les chefs IA",
           "paragraphs": [
-            "Des agences de santé ont publié des hausses d'admissions respiratoires et ont recommandé vaccination et masque en intérieur.",
-            "Certains comptes ont affirmé un manque de lits. Les hôpitaux ont dit que la capacité variait selon les régions."
+            "Reuters indique que le Congrès américain va mettre les dirigeants de l'IA sur la sellette.",
+            "Le post ne donne ni date ni liste de témoins. L'affirmation s'arrête là."
           ],
           "highlightParagraph": 0,
-          "trend": "Health",
+          "trend": "Watch",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/WHO/status/2005123456789012347"
+              "label": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "X post",
-              "url": "https://x.com/WHO/status/2005123456789012347"
+              "text": "Reuters world brief",
+              "url": "https://x.com/Reuters/status/2138270144560304349"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Tech",
-          "headline": "Les régulateurs examinent les règles IA",
+          "category": "Monde",
+          "headline": "Revue: tension USA-Iran en hausse",
           "paragraphs": [
-            "Législateurs et entreprises ont débattu de projets sur les tests de modèles et le signalement d'incidents avant des votes attendus début d'année.",
-            "Les groupes industriels ont jugé les textes flous. Des associations ont dit que les engagements volontaires ne suffisaient pas."
+            "Firstpost cite une hausse des tensions États-Unis-Iran dans sa revue mondiale du jour.",
+            "Le post ne précise ni nouvelle frappe ni échéance. Attribuer; ne pas tenir pour confirmé."
           ],
           "highlightParagraph": 0,
-          "trend": "AI policy",
+          "trend": "Flagged",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/EU_Commission/status/2005123456789012348"
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "X post",
-              "url": "https://x.com/EU_Commission/status/2005123456789012348"
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Marchés",
-          "headline": "Pétrole et fret restent élevés",
+          "category": "Catastrophe",
+          "headline": "Revue: avalanches meurtrières au Cachemire",
           "paragraphs": [
-            "Des traders sur X ont suivi les taux de fret et le brut après que des assureurs ont réévalué certaines routes mer Rouge et mer Noire.",
-            "Les analystes divergeaient sur la durée des primes. Aucune prévision officielle unique n'était tenue pour acquise."
+            "La revue mondiale de Firstpost cite des avalanches meurtrières au Jammu-et-Cachemire.",
+            "Le post ne donne ni bilan ni lieu précis. Signalé sur X, non vérifié ici."
           ],
-          "highlightParagraph": 1,
-          "trend": "Energy",
+          "highlightParagraph": 0,
+          "trend": "Reported",
           "sources": [
             {
-              "label": "X post",
-              "url": "https://x.com/business/status/2005123456789012349"
+              "label": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "X post",
-              "url": "https://x.com/business/status/2005123456789012349"
+              "text": "Firstpost roundup",
+              "url": "https://x.com/firstpost/status/2138101760413839698"
             }
           ]
         }
