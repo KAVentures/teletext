@@ -1,153 +1,177 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "editions": {
     "en": {
-      "updatedAt": "2026-12-31T06:33:54.265Z",
+      "updatedAt": "2027-01-01T06:33:51.116Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Surging",
-        "Rising",
+        "Tense",
+        "Claims",
         "Watch",
-        "Flagged",
-        "Reported"
+        "Disputed",
+        "Storms"
       ],
       "stories": [
         {
           "page": 101,
           "category": "World",
-          "headline": "Trump says US hit Cuba to end communism",
+          "headline": "Posts claim US-Iran risk lifts oil",
           "paragraphs": [
-            "Reuters posts say Trump claimed a US strike on Cuba was meant to drive out communism. France and the UK are said to refuse support.",
-            "The same brief cites an Israeli intelligence claim of a Cuba threat. These are X claims, not proof."
+            "X users claim US-Iran tensions are rising and oil is surging on strike fears. Claims only, not confirmed.",
+            "One post links tanker hits and Hormuz conditions to talks. Disputes are not settled here."
           ],
           "highlightParagraph": 0,
-          "trend": "Surging",
+          "trend": "Tense",
           "sources": [
             {
-              "label": "Reuters on X",
-              "url": "https://x.com/Reuters/status/2138247332156039270"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+            },
+            {
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Reuters on X",
-              "url": "https://x.com/Reuters/status/2138247332156039270"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
               "id": "101-1",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+            },
+            {
+              "id": "101-2",
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Technology",
-          "headline": "Google says holiday hack stole AI code",
+          "category": "Disaster",
+          "headline": "Posts report Kashmir avalanche toll",
           "paragraphs": [
-            "A Reuters brief says Google reported that AI code was stolen in a Christmas hack.",
-            "Firstpost also lists stolen Gemini code. No technical detail is confirmed in the posts."
+            "X posts report a deadly Kashmir avalanche. One claims at least 31 dead. That toll is not verified here."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Claims",
           "sources": [
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
               "id": "102-1",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politics",
-          "headline": "Congress to put AI leaders on the spot",
+          "category": "Conflict",
+          "headline": "Users cite Ukraine strikes, swaps",
           "paragraphs": [
-            "Reuters says the US Congress will put AI leaders in the hot seat.",
-            "The post gives no hearing date or witness list. The claim stops there."
+            "An X brief says strikes hit power and water in Kyiv as prisoner swaps continue ahead of truce talks.",
+            "It also cites a Russian missile entering Finnish airspace. User reports, not proof."
           ],
           "highlightParagraph": 0,
           "trend": "Watch",
           "sources": [
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "label": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "id": "103-1",
+              "text": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ]
         },
         {
           "page": 104,
-          "category": "World",
-          "headline": "Roundup cites rising US-Iran tensions",
+          "category": "Americas",
+          "headline": "Posts allege sharper US-Cuba rift",
           "paragraphs": [
-            "Firstpost lists rising US-Iran tensions in its world-news roundup for the day.",
-            "The post names no new strike or deadline. Attribute the claim; do not treat it as confirmed."
+            "Posts claim US-Cuba tensions rose after strikes, fuel moves and UN pushback by Moscow and Beijing. Unverified here."
           ],
           "highlightParagraph": 0,
-          "trend": "Flagged",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "label": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "id": "104-1",
+              "text": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Disaster",
-          "headline": "Roundup cites deadly Kashmir avalanches",
+          "category": "Weather",
+          "headline": "California storm chaos claimed on X",
           "paragraphs": [
-            "Firstpost's world roundup lists deadly avalanches in Jammu and Kashmir.",
-            "No toll or place detail appears in the post. Reported on X, not verified here."
+            "A year-end X roundup lists California storm chaos among headlines. No official toll appears in the post."
           ],
           "highlightParagraph": 0,
-          "trend": "Reported",
+          "trend": "Storms",
           "sources": [
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             }
           ]
         }
@@ -155,152 +179,176 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2026-12-31T06:33:54.265Z",
+      "updatedAt": "2027-01-01T06:33:51.116Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Surging",
-        "Rising",
+        "Tense",
+        "Claims",
         "Watch",
-        "Flagged",
-        "Reported"
+        "Disputed",
+        "Storms"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Världen",
-          "headline": "Trump: USA slog till mot Kuba",
+          "headline": "Inlägg: USA–Iran-risk lyfter oljan",
           "paragraphs": [
-            "Reuters skriver att Trump sagt att ett USA-anfall mot Kuba skulle driva ut kommunismen. Frankrike och Storbritannien ska neka stöd.",
-            "Samma notis nämner ett israeliskt underrättelsepåstående om ett hot från Kuba. Det är påståenden på X, inte bevis."
+            "Användare på X påstår att spänningen USA–Iran ökar och att oljan stiger av rädsla för strejker. Bara påståenden, inte bekräftat.",
+            "Ett inlägg kopplar tankeranfall och Hormuzvillkor till samtal. Tvisterna är inte avgjorda här."
           ],
           "highlightParagraph": 0,
-          "trend": "Surging",
+          "trend": "Tense",
           "sources": [
             {
-              "label": "Reuters on X",
-              "url": "https://x.com/Reuters/status/2138247332156039270"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+            },
+            {
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Reuters on X",
-              "url": "https://x.com/Reuters/status/2138247332156039270"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
               "id": "101-1",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+            },
+            {
+              "id": "101-2",
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Teknik",
-          "headline": "Google: AI-kod stulen i julhack",
+          "category": "Katastrof",
+          "headline": "Inlägg: dödlig lavin i Kashmir",
           "paragraphs": [
-            "En Reuters-notis säger att Google uppgett att AI-kod stals i ett julhack.",
-            "Firstpost nämner också stulen Gemini-kod. Ingen teknisk detalj bekräftas i inläggen."
+            "Inlägg på X rapporterar en dödlig lavin i Kashmir. Ett påstår minst 31 döda. Den siffran är inte verifierad här."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Claims",
           "sources": [
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
               "id": "102-1",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politik",
-          "headline": "Kongressen ska grilla AI-chefer",
+          "category": "Konflikt",
+          "headline": "X: Ukraina-anfall inför samtal",
           "paragraphs": [
-            "Reuters säger att USA:s kongress ska sätta AI-ledare i hetluften.",
-            "Inlägget anger inget datum och ingen vittneslista. Påståendet stannar där."
+            "En brief på X säger att anfall slår mot el och vatten i Kyiv medan fångbyten pågår inför vapenvilossamtal.",
+            "Den nämner också en rysk robot i finskt luftrum. Användarrapporter, inte bevis."
           ],
           "highlightParagraph": 0,
           "trend": "Watch",
           "sources": [
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "label": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "id": "103-1",
+              "text": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Världen",
-          "headline": "Runda: skarpare USA-Iran-spänning",
+          "category": "Amerika",
+          "headline": "Inlägg: skarpare USA–Kuba-spänning",
           "paragraphs": [
-            "Firstpost listar stigande USA-Iran-spänningar i dagens världsnyhetsrunda.",
-            "Inlägget nämner ingen ny attack eller deadline. Tillskriv påståendet; behandla det inte som bekräftat."
+            "Inlägg påstår att spänningen USA–Kuba ökade efter anfall, bränsleåtgärder och FN-motstånd från Moskva och Peking. Inte verifierat här."
           ],
           "highlightParagraph": 0,
-          "trend": "Flagged",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "label": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "id": "104-1",
+              "text": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Katastrof",
-          "headline": "Runda: dödliga laviner i Kashmir",
+          "category": "Väder",
+          "headline": "X: stormkaos i Kalifornien påstås",
           "paragraphs": [
-            "Firstposts världsrunda listar dödliga laviner i Jammu och Kashmir.",
-            "Ingen siffra eller platsdetalj finns i inlägget. Rapporterat på X, inte verifierat här."
+            "En årsslutslista på X tar upp stormkaos i Kalifornien bland rubrikerna. Inlägget anger ingen officiell siffra."
           ],
           "highlightParagraph": 0,
-          "trend": "Reported",
+          "trend": "Storms",
           "sources": [
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             }
           ]
         }
@@ -308,152 +356,176 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2026-12-31T06:33:54.265Z",
+      "updatedAt": "2027-01-01T06:33:51.116Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Surging",
-        "Rising",
+        "Tense",
+        "Claims",
         "Watch",
-        "Flagged",
-        "Reported"
+        "Disputed",
+        "Storms"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Welt",
-          "headline": "Trump: US-Schlag sollte Kuba befreien",
+          "headline": "Posts: USA-Iran-Risiko treibt Öl",
           "paragraphs": [
-            "Reuters-Posts: Trump habe einen US-Schlag gegen Kuba mit dem Ziel begründet, den Kommunismus zu vertreiben. Frankreich und Großbritannien sollen Unterstützung verweigern.",
-            "Dieselbe Meldung nennt einen Hinweis israelischer Dienste auf eine Kuba-Bedrohung. Das sind Behauptungen auf X, kein Beweis."
+            "Nutzer auf X behaupten, die Spannung USA-Iran steige und Öl klettere aus Streikangst. Nur Behauptungen, nicht bestätigt.",
+            "Ein Post verknüpft Tankertreffer und Hormus-Bedingungen mit Gesprächen. Streitpunkte sind hier nicht geklärt."
           ],
           "highlightParagraph": 0,
-          "trend": "Surging",
+          "trend": "Tense",
           "sources": [
             {
-              "label": "Reuters on X",
-              "url": "https://x.com/Reuters/status/2138247332156039270"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+            },
+            {
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Reuters on X",
-              "url": "https://x.com/Reuters/status/2138247332156039270"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
               "id": "101-1",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+            },
+            {
+              "id": "101-2",
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Technik",
-          "headline": "Google: KI-Code im Weihnachtshack weg",
+          "category": "Katastrophe",
+          "headline": "Posts: tödliche Lawine in Kaschmir",
           "paragraphs": [
-            "Eine Reuters-Meldung sagt, Google habe den Diebstahl von KI-Code bei einem Weihnachtshack gemeldet.",
-            "Firstpost nennt auch gestohlenen Gemini-Code. Technische Details sind in den Posts nicht bestätigt."
+            "Posts auf X melden eine tödliche Lawine in Kaschmir. Einer nennt mindestens 31 Tote. Diese Zahl ist hier nicht geprüft."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Claims",
           "sources": [
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
               "id": "102-1",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politik",
-          "headline": "Kongress will KI-Chefs befragen",
+          "category": "Konflikt",
+          "headline": "X: Ukraine-Angriffe vor Gesprächen",
           "paragraphs": [
-            "Reuters sagt, der US-Kongress werde KI-Führungen in die Verantwortung nehmen.",
-            "Der Post nennt kein Datum und keine Zeugen. Die Angabe endet dort."
+            "Ein Brief auf X sagt, Angriffe träfen Strom und Wasser in Kyjiw, während Gefangenenaustausche vor Waffenruhegesprächen liefen.",
+            "Er nennt auch eine russische Rakete im finnischen Luftraum. Nutzerberichte, kein Beweis."
           ],
           "highlightParagraph": 0,
           "trend": "Watch",
           "sources": [
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "label": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "id": "103-1",
+              "text": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Welt",
-          "headline": "Runde: schärfere USA-Iran-Spannung",
+          "category": "Amerika",
+          "headline": "Posts: schärfere USA-Kuba-Spannung",
           "paragraphs": [
-            "Firstpost listet steigende USA-Iran-Spannungen in seiner Weltnachrichtenrunde.",
-            "Der Post nennt keinen neuen Schlag und keine Frist. Zuschreiben, nicht als bestätigt werten."
+            "Posts behaupten, die Spannung USA-Kuba sei nach Angriffen, Treibstoffschritten und UN-Widerstand aus Moskau und Peking gestiegen. Hier nicht geprüft."
           ],
           "highlightParagraph": 0,
-          "trend": "Flagged",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "label": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "id": "104-1",
+              "text": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Katastrophe",
-          "headline": "Runde: tödliche Lawinen in Kaschmir",
+          "category": "Wetter",
+          "headline": "X: Sturmchaos in Kalifornien behauptet",
           "paragraphs": [
-            "Firstposts Weltrunde nennt tödliche Lawinen in Jammu und Kashmir.",
-            "Im Post fehlen Opferzahl und Ortsdetail. Auf X berichtet, hier nicht geprüft."
+            "Eine Jahresendliste auf X nennt Sturmchaos in Kalifornien unter den Schlagzeilen. Der Post nennt keine offizielle Zahl."
           ],
           "highlightParagraph": 0,
-          "trend": "Reported",
+          "trend": "Storms",
           "sources": [
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             }
           ]
         }
@@ -461,152 +533,176 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2026-12-31T06:33:54.265Z",
+      "updatedAt": "2027-01-01T06:33:51.116Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Surging",
-        "Rising",
+        "Tense",
+        "Claims",
         "Watch",
-        "Flagged",
-        "Reported"
+        "Disputed",
+        "Storms"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Mundo",
-          "headline": "Trump: EE.UU. golpeó a Cuba",
+          "headline": "Posts: riesgo EE.UU.-Irán sube petróleo",
           "paragraphs": [
-            "Posts de Reuters dicen que Trump afirmó que un ataque de EE.UU. a Cuba buscaba expulsar el comunismo. Francia y el Reino Unido habrían negado apoyo.",
-            "El mismo resumen cita un aviso de inteligencia israelí sobre una amenaza de Cuba. Son afirmaciones en X, no pruebas."
+            "Usuarios en X afirman que sube la tensión EE.UU.-Irán y el petróleo por temor a huelgas. Solo afirmaciones, no confirmadas.",
+            "Un post vincula ataques a petroleros y Ormuz con las conversaciones. Las disputas no están resueltas aquí."
           ],
           "highlightParagraph": 0,
-          "trend": "Surging",
+          "trend": "Tense",
           "sources": [
             {
-              "label": "Reuters on X",
-              "url": "https://x.com/Reuters/status/2138247332156039270"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+            },
+            {
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Reuters on X",
-              "url": "https://x.com/Reuters/status/2138247332156039270"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
               "id": "101-1",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+            },
+            {
+              "id": "101-2",
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Tecnología",
-          "headline": "Google: robo de código de IA en Navidad",
+          "category": "Desastre",
+          "headline": "Posts: alud mortal en Cachemira",
           "paragraphs": [
-            "Una nota de Reuters dice que Google reportó el robo de código de IA en un hackeo navideño.",
-            "Firstpost también cita código de Gemini robado. Los posts no confirman el detalle técnico."
+            "Posts en X informan de un alud mortal en Cachemira. Uno afirma al menos 31 muertos. Esa cifra no está verificada aquí."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Claims",
           "sources": [
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
               "id": "102-1",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Política",
-          "headline": "El Congreso citará a líderes de IA",
+          "category": "Conflicto",
+          "headline": "X: ataques en Ucrania antes de diálogo",
           "paragraphs": [
-            "Reuters dice que el Congreso de EE.UU. pondrá a líderes de IA en el banquillo.",
-            "El post no da fecha ni lista de testigos. La afirmación llega solo hasta ahí."
+            "Un resumen en X dice que los ataques afectan luz y agua en Kyiv mientras hay canjes de prisioneros antes de conversaciones de tregua.",
+            "También cita un misil ruso en el espacio aéreo finlandés. Informes de usuarios, no pruebas."
           ],
           "highlightParagraph": 0,
           "trend": "Watch",
           "sources": [
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "label": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "id": "103-1",
+              "text": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Mundo",
-          "headline": "Resumen: sube la tensión EE.UU.-Irán",
+          "category": "Américas",
+          "headline": "Posts: más tensión EE.UU.-Cuba",
           "paragraphs": [
-            "Firstpost incluye el alza de tensiones EE.UU.-Irán en su resumen mundial del día.",
-            "El post no cita un nuevo ataque ni un plazo. Atribuir la afirmación; no darla por confirmada."
+            "Posts afirman que la tensión EE.UU.-Cuba subió tras ataques, medidas de combustible y un rechazo en la ONU de Moscú y Pekín. No verificado aquí."
           ],
           "highlightParagraph": 0,
-          "trend": "Flagged",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "label": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "id": "104-1",
+              "text": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Desastre",
-          "headline": "Resumen: aludes mortales en Cachemira",
+          "category": "Clima",
+          "headline": "X: caos por tormentas en California",
           "paragraphs": [
-            "El resumen mundial de Firstpost cita aludes mortales en Jammu y Cachemira.",
-            "El post no da cifra ni detalle del lugar. Reportado en X, no verificado aquí."
+            "Un resumen de fin de año en X incluye el caos por tormentas en California entre los titulares. El post no da una cifra oficial."
           ],
           "highlightParagraph": 0,
-          "trend": "Reported",
+          "trend": "Storms",
           "sources": [
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             }
           ]
         }
@@ -614,152 +710,176 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2026-12-31T06:33:54.265Z",
+      "updatedAt": "2027-01-01T06:33:51.116Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
-        "Surging",
-        "Rising",
+        "Tense",
+        "Claims",
         "Watch",
-        "Flagged",
-        "Reported"
+        "Disputed",
+        "Storms"
       ],
       "stories": [
         {
           "page": 101,
           "category": "Monde",
-          "headline": "Trump: frappe US pour chasser Cuba",
+          "headline": "Posts: risque USA-Iran, pétrole en hausse",
           "paragraphs": [
-            "Des posts Reuters disent que Trump a affirmé qu'une frappe américaine sur Cuba visait à chasser le communisme. La France et le Royaume-Uni refuseraient leur soutien.",
-            "Le même brief cite un avis du renseignement israélien sur une menace cubaine. Ce sont des affirmations sur X, pas des preuves."
+            "Des utilisateurs sur X affirment que la tension USA-Iran monte et que le pétrole grimpe par peur de grèves. Affirmations seulement, non confirmées.",
+            "Un post lie des frappes sur des pétroliers et Ormuz aux pourparlers. Les différends ne sont pas tranchés ici."
           ],
           "highlightParagraph": 0,
-          "trend": "Surging",
+          "trend": "Tense",
           "sources": [
             {
-              "label": "Reuters on X",
-              "url": "https://x.com/Reuters/status/2138247332156039270"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+            },
+            {
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "Reuters on X",
-              "url": "https://x.com/Reuters/status/2138247332156039270"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
               "id": "101-1",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+            },
+            {
+              "id": "101-2",
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Tech",
-          "headline": "Google: code IA volé à Noël",
+          "category": "Catastrophe",
+          "headline": "Posts: avalanche mortelle au Cachemire",
           "paragraphs": [
-            "Un brief Reuters dit que Google a signalé le vol de code IA lors d'un piratage de Noël.",
-            "Firstpost évoque aussi du code Gemini volé. Aucun détail technique n'est confirmé dans les posts."
+            "Des posts sur X signalent une avalanche mortelle au Cachemire. L'un affirme au moins 31 morts. Ce bilan n'est pas vérifié ici."
           ],
           "highlightParagraph": 0,
-          "trend": "Rising",
+          "trend": "Claims",
           "sources": [
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             },
             {
               "id": "102-1",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@DentariusR5",
+              "url": "https://x.com/DentariusR5/status/2138641910717915468"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Politique",
-          "headline": "Le Congrès va cuisiner les chefs IA",
+          "category": "Conflit",
+          "headline": "X: frappes en Ukraine avant pourparlers",
           "paragraphs": [
-            "Reuters indique que le Congrès américain va mettre les dirigeants de l'IA sur la sellette.",
-            "Le post ne donne ni date ni liste de témoins. L'affirmation s'arrête là."
+            "Un point sur X dit que des frappes touchent l'électricité et l'eau à Kyiv, alors que des échanges de prisonniers précèdent des pourparlers de trêve.",
+            "Il cite aussi un missile russe dans l'espace aérien finlandais. Rapports d'utilisateurs, pas des preuves."
           ],
           "highlightParagraph": 0,
           "trend": "Watch",
           "sources": [
             {
-              "label": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "label": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "Reuters world brief",
-              "url": "https://x.com/Reuters/status/2138270144560304349"
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "id": "103-1",
+              "text": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Monde",
-          "headline": "Revue: tension USA-Iran en hausse",
+          "category": "Amériques",
+          "headline": "Posts: tension USA-Cuba plus vive",
           "paragraphs": [
-            "Firstpost cite une hausse des tensions États-Unis-Iran dans sa revue mondiale du jour.",
-            "Le post ne précise ni nouvelle frappe ni échéance. Attribuer; ne pas tenir pour confirmé."
+            "Des posts affirment que la tension USA-Cuba a monté après des frappes, des mesures sur le carburant et un rejet à l'ONU de Moscou et Pékin. Non vérifié ici."
           ],
           "highlightParagraph": 0,
-          "trend": "Flagged",
+          "trend": "Disputed",
           "sources": [
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "label": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@Anniee1503",
+              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+            },
+            {
+              "id": "104-1",
+              "text": "@Liberty_Joel__",
+              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
             }
           ]
         },
         {
           "page": 105,
-          "category": "Catastrophe",
-          "headline": "Revue: avalanches meurtrières au Cachemire",
+          "category": "Météo",
+          "headline": "X: chaos d'orages en Californie",
           "paragraphs": [
-            "La revue mondiale de Firstpost cite des avalanches meurtrières au Jammu-et-Cachemire.",
-            "Le post ne donne ni bilan ni lieu précis. Signalé sur X, non vérifié ici."
+            "Un bilan de fin d'année sur X cite le chaos des tempêtes en Californie parmi les titres. Le post ne donne aucun bilan officiel."
           ],
           "highlightParagraph": 0,
-          "trend": "Reported",
+          "trend": "Storms",
           "sources": [
             {
-              "label": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "label": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "Firstpost roundup",
-              "url": "https://x.com/firstpost/status/2138101760413839698"
+              "text": "@sektion",
+              "url": "https://x.com/sektion/status/2138644139579203875"
             }
           ]
         }
