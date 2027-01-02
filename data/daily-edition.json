@@ -1,177 +1,230 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "editions": {
     "en": {
-      "updatedAt": "2027-01-01T06:33:51.116Z",
+      "updatedAt": "2027-01-02T06:29:48.097Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
+        "Strained",
         "Tense",
-        "Claims",
-        "Watch",
-        "Disputed",
-        "Storms"
+        "Buildup",
+        "Deadly",
+        "Severe",
+        "Disputed"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "World",
-          "headline": "Posts claim US-Iran risk lifts oil",
+          "category": "Conflict",
+          "headline": "Ukraine truce strained by violation claims",
           "paragraphs": [
-            "X users claim US-Iran tensions are rising and oil is surging on strike fears. Claims only, not confirmed.",
-            "One post links tanker hits and Hormuz conditions to talks. Disputes are not settled here."
+            "X posts say a US-brokered New Year ceasefire is under strain after reported pre-truce strikes. Both sides accuse each other of breaches.",
+            "A large prisoner exchange is also reported to have begun, with more talks said to be planned."
           ],
           "highlightParagraph": 0,
-          "trend": "Tense",
+          "trend": "Strained",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
-              "label": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "label": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
+            },
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
               "id": "101-1",
-              "text": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "text": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
               "id": "101-2",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
+            },
+            {
+              "id": "101-3",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Disaster",
-          "headline": "Posts report Kashmir avalanche toll",
+          "category": "Geopolitics",
+          "headline": "Iran said ready if US weighs new strikes",
           "paragraphs": [
-            "X posts report a deadly Kashmir avalanche. One claims at least 31 dead. That toll is not verified here."
+            "Roundups on X say Tehran is prepared for war if Washington orders further strikes. Oil is reported up more than 5%.",
+            "Claims of active strikes or assassinations remain unverified in these posts."
           ],
           "highlightParagraph": 0,
-          "trend": "Claims",
+          "trend": "Tense",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
-              "label": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "label": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
+            },
+            {
+              "label": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
               "id": "102-1",
-              "text": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "text": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
+            },
+            {
+              "id": "102-2",
+              "text": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Conflict",
-          "headline": "Users cite Ukraine strikes, swaps",
+          "category": "Security",
+          "headline": "Cited report: China options on Taiwan grow",
           "paragraphs": [
-            "An X brief says strikes hit power and water in Kyiv as prisoner swaps continue ahead of truce talks.",
-            "It also cites a Russian missile entering Finnish airspace. User reports, not proof."
+            "A post citing a Pentagon report says China has strengthened forces that could seize Taiwan, with more drills and a larger arsenal.",
+            "US intelligence is said to see no fixed plan to invade in 2027."
           ],
           "highlightParagraph": 0,
-          "trend": "Watch",
+          "trend": "Buildup",
           "sources": [
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
-              "label": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
               "id": "103-1",
-              "text": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Americas",
-          "headline": "Posts allege sharper US-Cuba rift",
+          "category": "Disaster",
+          "headline": "Kashmir avalanche deaths reported on X",
           "paragraphs": [
-            "Posts claim US-Cuba tensions rose after strikes, fuel moves and UN pushback by Moscow and Beijing. Unverified here."
+            "Posts report a deadly avalanche in India's Kashmir. Figures cited range from dozens killed to at least 65, with people still missing."
           ],
           "highlightParagraph": 0,
-          "trend": "Disputed",
+          "trend": "Deadly",
           "sources": [
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             },
             {
-              "label": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "label": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             },
             {
               "id": "104-1",
-              "text": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "text": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
             }
           ]
         },
         {
           "page": 105,
           "category": "Weather",
-          "headline": "California storm chaos claimed on X",
+          "headline": "Storms flood California, delay parade",
           "paragraphs": [
-            "A year-end X roundup lists California storm chaos among headlines. No official toll appears in the post."
+            "A news roundup citing NBC says an atmospheric river caused flooding in California and the first postponement of the Rose Parade."
           ],
           "highlightParagraph": 0,
-          "trend": "Storms",
+          "trend": "Severe",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Africa",
+          "headline": "Sudan accuses Ethiopia; denial is cited",
+          "paragraphs": [
+            "A cited report says Sudan's army accuses Ethiopia of letting RSF forces attack from its territory. Ethiopia is said to deny this.",
+            "Posts note growing fear the civil war could spread regionally."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Disputed",
+          "sources": [
+            {
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            },
+            {
+              "label": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            },
+            {
+              "id": "106-1",
+              "text": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             }
           ]
         }
@@ -179,176 +232,229 @@
       "language": "en"
     },
     "sv": {
-      "updatedAt": "2027-01-01T06:33:51.116Z",
+      "updatedAt": "2027-01-02T06:29:48.097Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
+        "Strained",
         "Tense",
-        "Claims",
-        "Watch",
-        "Disputed",
-        "Storms"
+        "Buildup",
+        "Deadly",
+        "Severe",
+        "Disputed"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Världen",
-          "headline": "Inlägg: USA–Iran-risk lyfter oljan",
+          "category": "Konflikt",
+          "headline": "Ukrainas vapenvila pressas av påståenden",
           "paragraphs": [
-            "Användare på X påstår att spänningen USA–Iran ökar och att oljan stiger av rädsla för strejker. Bara påståenden, inte bekräftat.",
-            "Ett inlägg kopplar tankeranfall och Hormuzvillkor till samtal. Tvisterna är inte avgjorda här."
+            "Inlägg på X säger att en USA-förmedlad nyårsvapenvila är ansträngd efter rapporterade anfall före vapenvilan. Båda sidor anklagar varandra för brott.",
+            "Ett stort fångutbyte uppges också ha inletts, och fler samtal sägs vara planerade."
           ],
           "highlightParagraph": 0,
-          "trend": "Tense",
+          "trend": "Strained",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
-              "label": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "label": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
+            },
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
               "id": "101-1",
-              "text": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "text": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
               "id": "101-2",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
+            },
+            {
+              "id": "101-3",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Katastrof",
-          "headline": "Inlägg: dödlig lavin i Kashmir",
+          "category": "Geopolitik",
+          "headline": "Iran uppges redo om USA överväger anfall",
           "paragraphs": [
-            "Inlägg på X rapporterar en dödlig lavin i Kashmir. Ett påstår minst 31 döda. Den siffran är inte verifierad här."
+            "Sammanfattningar på X säger att Teheran är berett på krig om Washington beordrar fler anfall. Oljan uppges ha stigit mer än 5 %.",
+            "Påståenden om pågående anfall eller attentat förblir overifierade i dessa inlägg."
           ],
           "highlightParagraph": 0,
-          "trend": "Claims",
+          "trend": "Tense",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
-              "label": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "label": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
+            },
+            {
+              "label": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
               "id": "102-1",
-              "text": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "text": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
+            },
+            {
+              "id": "102-2",
+              "text": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Konflikt",
-          "headline": "X: Ukraina-anfall inför samtal",
+          "category": "Säkerhet",
+          "headline": "Citerad rapport: Kina stärker Taiwan-läge",
           "paragraphs": [
-            "En brief på X säger att anfall slår mot el och vatten i Kyiv medan fångbyten pågår inför vapenvilossamtal.",
-            "Den nämner också en rysk robot i finskt luftrum. Användarrapporter, inte bevis."
+            "Ett inlägg som citerar en Pentagonrapport säger att Kina har stärkt styrkor som kan ta Taiwan, med fler övningar och större arsenal.",
+            "USA:s underrättelsetjänst uppges inte se någon fast invasionsplan för 2027."
           ],
           "highlightParagraph": 0,
-          "trend": "Watch",
+          "trend": "Buildup",
           "sources": [
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
-              "label": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
               "id": "103-1",
-              "text": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Amerika",
-          "headline": "Inlägg: skarpare USA–Kuba-spänning",
+          "category": "Katastrof",
+          "headline": "Kashmir-lavin: dödstal rapporteras på X",
           "paragraphs": [
-            "Inlägg påstår att spänningen USA–Kuba ökade efter anfall, bränsleåtgärder och FN-motstånd från Moskva och Peking. Inte verifierat här."
+            "Inlägg rapporterar en dödlig lavin i Indiens Kashmir. Angivna siffror går från dussintals döda till minst 65, med saknade kvar."
           ],
           "highlightParagraph": 0,
-          "trend": "Disputed",
+          "trend": "Deadly",
           "sources": [
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             },
             {
-              "label": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "label": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             },
             {
               "id": "104-1",
-              "text": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "text": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
             }
           ]
         },
         {
           "page": 105,
           "category": "Väder",
-          "headline": "X: stormkaos i Kalifornien påstås",
+          "headline": "Stormar översvämmar Kalifornien, parad sen",
           "paragraphs": [
-            "En årsslutslista på X tar upp stormkaos i Kalifornien bland rubrikerna. Inlägget anger ingen officiell siffra."
+            "En nyhetssammanfattning som citerar NBC säger att en atmosfärisk flod orsakade översvämningar i Kalifornien och det första uppskjutandet av Rose Parade."
           ],
           "highlightParagraph": 0,
-          "trend": "Storms",
+          "trend": "Severe",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Afrika",
+          "headline": "Sudan anklagar Etiopien; förnekande citeras",
+          "paragraphs": [
+            "En citerad rapport säger att Sudans armé anklagar Etiopien för att låta RSF-styrkor anfalla från dess territorium. Etiopien uppges förneka det.",
+            "Inlägg noterar växande oro för att inbördeskriget kan spridas regionalt."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Disputed",
+          "sources": [
+            {
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            },
+            {
+              "label": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            },
+            {
+              "id": "106-1",
+              "text": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             }
           ]
         }
@@ -356,176 +462,229 @@
       "language": "sv"
     },
     "de": {
-      "updatedAt": "2027-01-01T06:33:51.116Z",
+      "updatedAt": "2027-01-02T06:29:48.097Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
+        "Strained",
         "Tense",
-        "Claims",
-        "Watch",
-        "Disputed",
-        "Storms"
+        "Buildup",
+        "Deadly",
+        "Severe",
+        "Disputed"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Welt",
-          "headline": "Posts: USA-Iran-Risiko treibt Öl",
+          "category": "Konflikt",
+          "headline": "Ukraine-Waffenruhe unter Bruchvorwürfen",
           "paragraphs": [
-            "Nutzer auf X behaupten, die Spannung USA-Iran steige und Öl klettere aus Streikangst. Nur Behauptungen, nicht bestätigt.",
-            "Ein Post verknüpft Tankertreffer und Hormus-Bedingungen mit Gesprächen. Streitpunkte sind hier nicht geklärt."
+            "X-Beiträge sagen, eine von den USA vermittelte Neujahrswaffenruhe stehe nach gemeldeten Angriffen vor der Ruhe unter Druck. Beide Seiten werfen sich Brüche vor.",
+            "Ein großer Gefangenenaustausch soll ebenfalls begonnen haben; weitere Gespräche seien geplant."
           ],
           "highlightParagraph": 0,
-          "trend": "Tense",
+          "trend": "Strained",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
-              "label": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "label": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
+            },
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
               "id": "101-1",
-              "text": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "text": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
               "id": "101-2",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
+            },
+            {
+              "id": "101-3",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Katastrophe",
-          "headline": "Posts: tödliche Lawine in Kaschmir",
+          "category": "Geopolitik",
+          "headline": "Iran laut Posts bereit bei US-Schlagplänen",
           "paragraphs": [
-            "Posts auf X melden eine tödliche Lawine in Kaschmir. Einer nennt mindestens 31 Tote. Diese Zahl ist hier nicht geprüft."
+            "X-Überblicke sagen, Teheran sei auf Krieg vorbereitet, falls Washington weitere Schläge anordnet. Öl sei um mehr als 5 % gestiegen.",
+            "Behauptungen über aktive Angriffe oder Attentate bleiben in diesen Posts unbestätigt."
           ],
           "highlightParagraph": 0,
-          "trend": "Claims",
+          "trend": "Tense",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
-              "label": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "label": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
+            },
+            {
+              "label": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
               "id": "102-1",
-              "text": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "text": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
+            },
+            {
+              "id": "102-2",
+              "text": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Konflikt",
-          "headline": "X: Ukraine-Angriffe vor Gesprächen",
+          "category": "Sicherheit",
+          "headline": "Zitierter Bericht: China baut Taiwan-Optionen",
           "paragraphs": [
-            "Ein Brief auf X sagt, Angriffe träfen Strom und Wasser in Kyjiw, während Gefangenenaustausche vor Waffenruhegesprächen liefen.",
-            "Er nennt auch eine russische Rakete im finnischen Luftraum. Nutzerberichte, kein Beweis."
+            "Ein Post, der einen Pentagon-Bericht zitiert, sagt, China habe Kräfte gestärkt, die Taiwan einnehmen könnten, mit mehr Übungen und größerem Arsenal.",
+            "US-Geheimdienste sollen keinen festen Invasionsplan für 2027 sehen."
           ],
           "highlightParagraph": 0,
-          "trend": "Watch",
+          "trend": "Buildup",
           "sources": [
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
-              "label": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
               "id": "103-1",
-              "text": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Amerika",
-          "headline": "Posts: schärfere USA-Kuba-Spannung",
+          "category": "Katastrophe",
+          "headline": "Kaschmir-Lawine: Todeszahlen auf X",
           "paragraphs": [
-            "Posts behaupten, die Spannung USA-Kuba sei nach Angriffen, Treibstoffschritten und UN-Widerstand aus Moskau und Peking gestiegen. Hier nicht geprüft."
+            "Posts melden eine tödliche Lawine im indischen Kaschmir. Genannte Zahlen reichen von Dutzenden Toten bis mindestens 65, weitere werden vermisst."
           ],
           "highlightParagraph": 0,
-          "trend": "Disputed",
+          "trend": "Deadly",
           "sources": [
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             },
             {
-              "label": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "label": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             },
             {
               "id": "104-1",
-              "text": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "text": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
             }
           ]
         },
         {
           "page": 105,
           "category": "Wetter",
-          "headline": "X: Sturmchaos in Kalifornien behauptet",
+          "headline": "Stürme fluten Kalifornien, Parade verschoben",
           "paragraphs": [
-            "Eine Jahresendliste auf X nennt Sturmchaos in Kalifornien unter den Schlagzeilen. Der Post nennt keine offizielle Zahl."
+            "Ein Nachrichtenüberblick, der NBC zitiert, sagt, ein atmosphärischer Fluss habe Überschwemmungen in Kalifornien verursacht und die Rose Parade erstmals verschoben."
           ],
           "highlightParagraph": 0,
-          "trend": "Storms",
+          "trend": "Severe",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Afrika",
+          "headline": "Sudan beschuldigt Äthiopien; Dementi zitiert",
+          "paragraphs": [
+            "Ein zitierter Bericht sagt, Sudans Armee werfe Äthiopien vor, RSF-Angriffe von seinem Gebiet aus zuzulassen. Äthiopien soll dies bestreiten.",
+            "Posts nennen wachsende Sorge, der Bürgerkrieg könnte sich regional ausweiten."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Disputed",
+          "sources": [
+            {
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            },
+            {
+              "label": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            },
+            {
+              "id": "106-1",
+              "text": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             }
           ]
         }
@@ -533,176 +692,229 @@
       "language": "de"
     },
     "es": {
-      "updatedAt": "2027-01-01T06:33:51.116Z",
+      "updatedAt": "2027-01-02T06:29:48.097Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
+        "Strained",
         "Tense",
-        "Claims",
-        "Watch",
-        "Disputed",
-        "Storms"
+        "Buildup",
+        "Deadly",
+        "Severe",
+        "Disputed"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Mundo",
-          "headline": "Posts: riesgo EE.UU.-Irán sube petróleo",
+          "category": "Conflicto",
+          "headline": "Tregua de Ucrania con denuncias de violación",
           "paragraphs": [
-            "Usuarios en X afirman que sube la tensión EE.UU.-Irán y el petróleo por temor a huelgas. Solo afirmaciones, no confirmadas.",
-            "Un post vincula ataques a petroleros y Ormuz con las conversaciones. Las disputas no están resueltas aquí."
+            "Publicaciones en X dicen que una tregua de Año Nuevo mediada por EE.UU. está tensionada tras ataques previos. Ambos lados se acusan de incumplimientos.",
+            "También se informa que comenzó un gran intercambio de prisioneros y que hay más conversaciones previstas."
           ],
           "highlightParagraph": 0,
-          "trend": "Tense",
+          "trend": "Strained",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
-              "label": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "label": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
+            },
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
               "id": "101-1",
-              "text": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "text": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
               "id": "101-2",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
+            },
+            {
+              "id": "101-3",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Desastre",
-          "headline": "Posts: alud mortal en Cachemira",
+          "category": "Geopolítica",
+          "headline": "Irán se dice listo si EE.UU. sopesa ataques",
           "paragraphs": [
-            "Posts en X informan de un alud mortal en Cachemira. Uno afirma al menos 31 muertos. Esa cifra no está verificada aquí."
+            "Resúmenes en X dicen que Teherán está preparado para la guerra si Washington ordena más ataques. El petróleo habría subido más del 5 %.",
+            "Las afirmaciones de ataques o asesinatos en curso siguen sin verificar en estos posts."
           ],
           "highlightParagraph": 0,
-          "trend": "Claims",
+          "trend": "Tense",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
-              "label": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "label": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
+            },
+            {
+              "label": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
               "id": "102-1",
-              "text": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "text": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
+            },
+            {
+              "id": "102-2",
+              "text": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Conflicto",
-          "headline": "X: ataques en Ucrania antes de diálogo",
+          "category": "Seguridad",
+          "headline": "Informe citado: China refuerza opciones en Taiwán",
           "paragraphs": [
-            "Un resumen en X dice que los ataques afectan luz y agua en Kyiv mientras hay canjes de prisioneros antes de conversaciones de tregua.",
-            "También cita un misil ruso en el espacio aéreo finlandés. Informes de usuarios, no pruebas."
+            "Un post que cita un informe del Pentágono dice que China ha reforzado fuerzas que podrían tomar Taiwán, con más ejercicios y un arsenal mayor.",
+            "La inteligencia de EE.UU. no vería un plan fijo de invasión en 2027."
           ],
           "highlightParagraph": 0,
-          "trend": "Watch",
+          "trend": "Buildup",
           "sources": [
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
-              "label": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
               "id": "103-1",
-              "text": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Américas",
-          "headline": "Posts: más tensión EE.UU.-Cuba",
+          "category": "Desastre",
+          "headline": "Alud en Cachemira: cifras de muertos en X",
           "paragraphs": [
-            "Posts afirman que la tensión EE.UU.-Cuba subió tras ataques, medidas de combustible y un rechazo en la ONU de Moscú y Pekín. No verificado aquí."
+            "Publicaciones reportan un alud mortal en Cachemira, India. Las cifras citadas van de decenas de muertos a al menos 65, con personas aún desaparecidas."
           ],
           "highlightParagraph": 0,
-          "trend": "Disputed",
+          "trend": "Deadly",
           "sources": [
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             },
             {
-              "label": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "label": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             },
             {
               "id": "104-1",
-              "text": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "text": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
             }
           ]
         },
         {
           "page": 105,
           "category": "Clima",
-          "headline": "X: caos por tormentas en California",
+          "headline": "Tormentas inundan California y retrasan desfile",
           "paragraphs": [
-            "Un resumen de fin de año en X incluye el caos por tormentas en California entre los titulares. El post no da una cifra oficial."
+            "Un resumen que cita a NBC dice que un río atmosférico causó inundaciones en California y el primer aplazamiento del Rose Parade."
           ],
           "highlightParagraph": 0,
-          "trend": "Storms",
+          "trend": "Severe",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "África",
+          "headline": "Sudán acusa a Etiopía; se cita una negación",
+          "paragraphs": [
+            "Un informe citado dice que el ejército sudanés acusa a Etiopía de permitir ataques de las RSF desde su territorio. Etiopía lo negaría.",
+            "Los posts señalan un temor creciente de que la guerra civil se extienda en la región."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Disputed",
+          "sources": [
+            {
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            },
+            {
+              "label": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            },
+            {
+              "id": "106-1",
+              "text": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             }
           ]
         }
@@ -710,176 +922,229 @@
       "language": "es"
     },
     "fr": {
-      "updatedAt": "2027-01-01T06:33:51.116Z",
+      "updatedAt": "2027-01-02T06:29:48.097Z",
       "mode": "live",
       "basis": "Worldwide X-derived bulletin. One scheduled update per UTC day.",
       "trends": [
+        "Strained",
         "Tense",
-        "Claims",
-        "Watch",
-        "Disputed",
-        "Storms"
+        "Buildup",
+        "Deadly",
+        "Severe",
+        "Disputed"
       ],
       "stories": [
         {
           "page": 101,
-          "category": "Monde",
-          "headline": "Posts: risque USA-Iran, pétrole en hausse",
+          "category": "Conflit",
+          "headline": "Trêve ukrainienne sous accusations de violation",
           "paragraphs": [
-            "Des utilisateurs sur X affirment que la tension USA-Iran monte et que le pétrole grimpe par peur de grèves. Affirmations seulement, non confirmées.",
-            "Un post lie des frappes sur des pétroliers et Ormuz aux pourparlers. Les différends ne sont pas tranchés ici."
+            "Des posts sur X disent qu'une trêve du Nouvel An négociée par les États-Unis est sous tension après des frappes signalées. Les deux camps s'accusent de violations.",
+            "Un large échange de prisonniers aurait aussi commencé, et d'autres pourparlers seraient prévus."
           ],
           "highlightParagraph": 0,
-          "trend": "Tense",
+          "trend": "Strained",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
-              "label": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "label": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
+            },
+            {
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ],
           "sourcePosts": [
             {
               "id": "101-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
               "id": "101-1",
-              "text": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "text": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
               "id": "101-2",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
+            },
+            {
+              "id": "101-3",
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ]
         },
         {
           "page": 102,
-          "category": "Catastrophe",
-          "headline": "Posts: avalanche mortelle au Cachemire",
+          "category": "Géopolitique",
+          "headline": "L'Iran se dit prêt si les États-Unis frappent",
           "paragraphs": [
-            "Des posts sur X signalent une avalanche mortelle au Cachemire. L'un affirme au moins 31 morts. Ce bilan n'est pas vérifié ici."
+            "Des synthèses sur X disent que Téhéran est prêt à la guerre si Washington ordonne de nouvelles frappes. Le pétrole aurait gagné plus de 5 %.",
+            "Les allégations de frappes ou d'assassinats en cours restent non vérifiées dans ces posts."
           ],
           "highlightParagraph": 0,
-          "trend": "Claims",
+          "trend": "Tense",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
-              "label": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "label": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
+            },
+            {
+              "label": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
             }
           ],
           "sourcePosts": [
             {
               "id": "102-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@TheSanooj",
+              "url": "https://x.com/TheSanooj/status/2138912971535335842"
             },
             {
               "id": "102-1",
-              "text": "@DentariusR5",
-              "url": "https://x.com/DentariusR5/status/2138641910717915468"
+              "text": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
+            },
+            {
+              "id": "102-2",
+              "text": "@AmericaNEW1776",
+              "url": "https://x.com/AmericaNEW1776/status/2139084480237224327"
             }
           ]
         },
         {
           "page": 103,
-          "category": "Conflit",
-          "headline": "X: frappes en Ukraine avant pourparlers",
+          "category": "Sécurité",
+          "headline": "Rapport cité : la Chine renforce ses options",
           "paragraphs": [
-            "Un point sur X dit que des frappes touchent l'électricité et l'eau à Kyiv, alors que des échanges de prisonniers précèdent des pourparlers de trêve.",
-            "Il cite aussi un missile russe dans l'espace aérien finlandais. Rapports d'utilisateurs, pas des preuves."
+            "Un post citant un rapport du Pentagone dit que la Chine a renforcé des forces capables de prendre Taïwan, avec plus d'exercices et un arsenal plus grand.",
+            "Le renseignement américain ne verrait pas de plan fixe d'invasion en 2027."
           ],
           "highlightParagraph": 0,
-          "trend": "Watch",
+          "trend": "Buildup",
           "sources": [
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
-              "label": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "label": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ],
           "sourcePosts": [
             {
               "id": "103-0",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             },
             {
               "id": "103-1",
-              "text": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "text": "@News_v2_App",
+              "url": "https://x.com/News_v2_App/status/2138990171647365465"
             }
           ]
         },
         {
           "page": 104,
-          "category": "Amériques",
-          "headline": "Posts: tension USA-Cuba plus vive",
+          "category": "Catastrophe",
+          "headline": "Avalanche au Cachemire : bilan sur X",
           "paragraphs": [
-            "Des posts affirment que la tension USA-Cuba a monté après des frappes, des mesures sur le carburant et un rejet à l'ONU de Moscou et Pékin. Non vérifié ici."
+            "Des posts signalent une avalanche mortelle au Cachemire indien. Les chiffres cités vont de dizaines de morts à au moins 65, des personnes manquant encore."
           ],
           "highlightParagraph": 0,
-          "trend": "Disputed",
+          "trend": "Deadly",
           "sources": [
             {
-              "label": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "label": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             },
             {
-              "label": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "label": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
             }
           ],
           "sourcePosts": [
             {
               "id": "104-0",
-              "text": "@Anniee1503",
-              "url": "https://x.com/Anniee1503/status/2138428169304879374"
+              "text": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             },
             {
               "id": "104-1",
-              "text": "@Liberty_Joel__",
-              "url": "https://x.com/Liberty_Joel__/status/2138746522506265043"
+              "text": "@zaptrapped",
+              "url": "https://x.com/zaptrapped/status/2139011476538917298"
             }
           ]
         },
         {
           "page": 105,
           "category": "Météo",
-          "headline": "X: chaos d'orages en Californie",
+          "headline": "Tempêtes inondent la Californie, parade reportée",
           "paragraphs": [
-            "Un bilan de fin d'année sur X cite le chaos des tempêtes en Californie parmi les titres. Le post ne donne aucun bilan officiel."
+            "Une synthèse citant NBC dit qu'une rivière atmosphérique a provoqué des inondations en Californie et le premier report de la Rose Parade."
           ],
           "highlightParagraph": 0,
-          "trend": "Storms",
+          "trend": "Severe",
           "sources": [
             {
-              "label": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
             }
           ],
           "sourcePosts": [
             {
               "id": "105-0",
-              "text": "@sektion",
-              "url": "https://x.com/sektion/status/2138644139579203875"
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            }
+          ]
+        },
+        {
+          "page": 106,
+          "category": "Afrique",
+          "headline": "Le Soudan accuse l'Éthiopie ; un démenti est cité",
+          "paragraphs": [
+            "Un rapport cité dit que l'armée soudanaise accuse l'Éthiopie de laisser les forces RSF attaquer depuis son territoire. L'Éthiopie le nierait.",
+            "Des posts notent une crainte croissante que la guerre civile s'étende dans la région."
+          ],
+          "highlightParagraph": 0,
+          "trend": "Disputed",
+          "sources": [
+            {
+              "label": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            },
+            {
+              "label": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
+            }
+          ],
+          "sourcePosts": [
+            {
+              "id": "106-0",
+              "text": "@weldon1717",
+              "url": "https://x.com/weldon1717/status/2138861276663013842"
+            },
+            {
+              "id": "106-1",
+              "text": "@Geopol21",
+              "url": "https://x.com/Geopol21/status/2138878674388533314"
             }
           ]
         }
